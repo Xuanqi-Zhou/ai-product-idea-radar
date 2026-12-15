@@ -1,0 +1,3811 @@
+{
+  "version": "current",
+  "source": "AI-idea-rader",
+  "generated_at": "2026-12-15T17:00:16",
+  "date_key": "2026-12-15",
+  "date_title": "2026年12月15日",
+  "briefing_path": "briefings/2026-12-15.md",
+  "ideas_path": "ideas/2026-12-15.md",
+  "briefing": {
+    "version": "v5",
+    "date_key": "2026-12-15",
+    "date_title": "2026年12月15日",
+    "theme_threads": [
+      {
+        "id": "浏览器操作层成为执行主战场",
+        "label": "浏览器操作层成为执行主战场",
+        "thesis": "agent 正从「给建议」下沉到「替你点鼠标」，谁握着已登录的浏览器会话，谁就握着执行入口，适配器覆盖广度直接决定能接多少真实任务。",
+        "value_tag": "工具可集成",
+        "action_hint": "把浏览器适配器接进自有 agent，补齐最后一公里",
+        "evidence_note": "两个 repo 都在补浏览器与系统级操作能力，三个实践都是让 agent 代用户完成点击级动作，只是渠道从 Chrome 到 Safari、从桌面到电商页面不同。",
+        "member_count": 5,
+        "repo_count": 2,
+        "product_count": 0,
+        "practice_count": 3,
+        "score": 281.19,
+        "repos": [
+          {
+            "repo": "OpenCLI",
+            "url": "https://github.com/jackwener/OpenCLI",
+            "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+            "stars": 33463,
+            "score": 250.825,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "浏览器自动化"
+            ],
+            "one_liner": "让 AI 直接操作你已登录的 Chrome",
+            "value_tag": "工具可集成",
+            "reuse": "把网站封装成 CLI 命令、复用浏览器现有登录态交给 Agent 调用的机制，可直接迁移到需要让 AI 操作后台系统或内部网页的场景。",
+            "mvp": "先挑 1 个高频站点写适配器，用本地 Chrome 已登录会话跑通「Agent 下发命令→执行页面操作→返回结构化结果」的最小流程。"
+          },
+          {
+            "repo": "safari-mcp",
+            "url": "https://github.com/achiya-automation/safari-mcp",
+            "summary": "Native Safari browser automation for AI agents. 98 tools via AppleScript — zero overhead, keeps logins, runs silently in background. Drop-in alternative to Chrome DevTools MCP with 40-60% less CPU/hea",
+            "stars": 256,
+            "score": 30.3651,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "浏览器自动化"
+            ],
+            "one_liner": "Safari 原生自动化，省四到六成 CPU",
+            "value_tag": "可迁移机制",
+            "reuse": "用系统自带脚本桥（AppleScript）替代 CDP 接管浏览器的做法，可以迁移到任何需要沿用用户登录态、又不愿常驻重型进程的桌面应用自动化场景。",
+            "mvp": "第一版只做打开与切换标签、读取页面内容、执行 JS 三类 AppleScript 动作，让 agent 在已登录的 Safari 里跑通一次从抓取到操作的最小链路。"
+          }
+        ],
+        "products": [],
+        "practices": [
+          {
+            "title": "借 AI agent 卸载 Adobe 创意云全家桶",
+            "category": "生活家务",
+            "tools": [],
+            "url": "https://news.ycombinator.com/item?id=50796676"
+          },
+          {
+            "title": "用灵光 Agent 盯京东淘宝算 iPhone 到手价",
+            "category": "购物跑腿",
+            "tools": [
+              "灵光 Agent"
+            ],
+            "url": "https://www.tmtpost.com/8196807.html"
+          },
+          {
+            "title": "用 ChatGPT Agent 自动找附近徒步路线",
+            "category": "生活家务",
+            "tools": [
+              "ChatGPT Agent"
+            ],
+            "url": "https://www.reddit.com/r/ChatGPT/comments/1mfpmv7"
+          }
+        ]
+      },
+      {
+        "id": "编码-agent-走向多-agent-协作台",
+        "label": "编码 agent 走向多 agent 协作台",
+        "thesis": "单 agent 对话已不够用，跨 harness、跨机器的编排台与可装 Skill 包正在成为新交付形态，团队共享一个 agent 比每人一个更有黏性。",
+        "value_tag": "可迁移机制",
+        "action_hint": "参考其编排层设计，把多 agent 委派接进自研工具链",
+        "evidence_note": "三个 repo 都在做多 agent、多模型编排与可复用 Skill 包，DFIRST 把共享 agent 推进团队场景；需求侧 C 组暂无对应实践，属供给先行。",
+        "member_count": 4,
+        "repo_count": 3,
+        "product_count": 1,
+        "practice_count": 0,
+        "score": 749.73,
+        "repos": [
+          {
+            "repo": "codex-host",
+            "url": "https://github.com/BytePioneer-AI/codex-host",
+            "summary": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+            "stars": 4116,
+            "score": 240.25,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "桌面工作台"
+            ],
+            "one_liner": "多 Agent 群聊，跨机接力写代码",
+            "value_tag": "可迁移机制",
+            "reuse": "把多个编码 Agent 放进同一会话并互相接手任务的调度方式，可迁移到需要多个代理接力完成长链任务的工具里。",
+            "mvp": "第一版先做单机双 Agent 群聊：在一个会话里点名不同 Harness 的 Agent，让它读取上一个 Agent 的改动继续改代码，跑通一次接力改造。"
+          },
+          {
+            "repo": "khazix-skills",
+            "url": "https://github.com/KKKKhazix/khazix-skills",
+            "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+            "stars": 23816,
+            "score": 233.225,
+            "tags": [
+              "开发者工具",
+              "知识检索/RAG"
+            ],
+            "one_liner": "多模型协作打头的可装 Skills 合集",
+            "value_tag": "可迁移机制",
+            "reuse": "可借鉴 agent-cast 的多模型分工编排思路，把写作、存储分析、情报聚合等单点能力各自封装成独立 skill，供不同 agent 按需调用而不绑定单一客户端。",
+            "mvp": "第一版先挑 agent-cast 或 khazix-writer 单个 skill，在 Claude Code 里跑通一条指令触发并产出结果的完整路径。"
+          },
+          {
+            "repo": "genoffice",
+            "url": "https://github.com/genspark-ai/genoffice",
+            "summary": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and",
+            "stars": 14879,
+            "score": 235.85,
+            "tags": [
+              "开发者工具",
+              "桌面工作台",
+              "文档处理"
+            ],
+            "one_liner": "让编码 Agent 直接写出真实的 Office 文件",
+            "value_tag": "可迁移机制",
+            "reuse": "把文档编辑能力封装成 CLI 和 agent skill，让 Claude Code、Codex、Cursor 这类编码 Agent 直接产出可交付的 .docx/.xlsx/.pptx，而不是先输出 Markdown 再让用户手动转换格式。",
+            "mvp": "先只跑通 `genoffice` CLI 的一条链路：让 Agent 打开一个 .docx、按指令改几段文字并原地保存，确认文件在 Word 里打开不报错，再扩展到 xlsx 和 pptx。"
+          }
+        ],
+        "products": [
+          {
+            "product": "DFIRST",
+            "url": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "One shared Claude Code agent for marketing teams",
+            "votes": 252,
+            "score": 40.4,
+            "tags": [
+              "开发者工具",
+              "图像/设计生成"
+            ],
+            "one_liner": "营销团队共享品牌记忆 Agent",
+            "value_tag": "可迁移机制",
+            "reuse": "把品牌规范与语气沉淀成 Agent 的常驻记忆，让营销团队共用一个代理而不是每人各自调教提示词。",
+            "mvp": "先做一个共享工作区，把品牌语气和视觉规范写入记忆，团队成员在同一画布上生成并修改营销文案与配图。"
+          }
+        ],
+        "practices": []
+      },
+      {
+        "id": "销售与增长动作被-agent-端到端外包",
+        "label": "销售与增长动作被 agent 端到端外包",
+        "thesis": "从找线索、抓社媒数据到打电话、管 CRM，增长链路正被切成可自动化环节，卖「整段流程」比卖「单个功能」更容易收费。",
+        "value_tag": "趋势信号",
+        "action_hint": "把冷邮件到 CRM 的链路拆开，挑一段做成自有模块",
+        "evidence_note": "供给端已从数据采集、外呼连到 CRM，链条基本闭合，但 C 组实践里还没有成型的销售用例，说明工具先行、买家仍在观望。",
+        "member_count": 4,
+        "repo_count": 2,
+        "product_count": 2,
+        "practice_count": 0,
+        "score": 543.74,
+        "repos": [
+          {
+            "repo": "sellbird",
+            "url": "https://github.com/ethanplusai/sellbird",
+            "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and h",
+            "stars": 11303,
+            "score": 237.625,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "效率办公"
+            ],
+            "one_liner": "用现有 Claude 订阅跑完整冷邮件外呼",
+            "value_tag": "可迁移机制",
+            "reuse": "把“找公司→找决策人→验邮箱→写个性化冷邮件→发送→接回复”串成一条后端模型可替换的销售动作链，可迁移到任何需要批量精准触达的获客场景。",
+            "mvp": "第一版只锁定一个细分行业，抓取公司名单与决策人联系方式，先验证邮箱有效性，再用 Claude 生成个性化首封邮件草稿，人工确认后发送并把回复收进同一处。"
+          },
+          {
+            "repo": "wacrm",
+            "url": "https://github.com/ArnasDon/wacrm",
+            "summary": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+            "stars": 4775,
+            "score": 233.225,
+            "tags": [
+              "工作流自动化"
+            ],
+            "one_liner": "把 WhatsApp 变成团队收件箱与销售漏斗",
+            "value_tag": "可迁移机制",
+            "reuse": "值得借鉴的是它把 WhatsApp 这一个渠道拆成共享收件箱、联系人归属、销售漏斗和无代码触发器四层的方式，可以照这个结构做垂直行业的客服模板。",
+            "mvp": "第一版先只做共享收件箱和联系人归属：接入 WhatsApp Cloud API 收消息，把客户分派给成员，并记录跟进状态。"
+          }
+        ],
+        "products": [
+          {
+            "product": "Mina 2.0",
+            "url": "https://www.producthunt.com/products/mina-meeting-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "AI sales teammate that works the whole call with your reps",
+            "votes": 136,
+            "score": 32.118,
+            "tags": [
+              "效率办公"
+            ],
+            "one_liner": "陪销售打完整通电话的 AI 队友",
+            "value_tag": "可迁移机制",
+            "reuse": "把 AI 从通话后的纪要工具提前到通话中实时介入，并让通话内容直接驱动提案生成与 CRM 字段更新；这条“通话中辅助—通话后自动落库”的链路，可以迁移到客服、面试、客户拜访等长对话场景。",
+            "mvp": "第一版只做桌面端：接入一路会议音频，通话中给出实时提示，通话结束自动生成并写入一条 CRM 记录，先只打通一个 CRM（如 Salesforce）。"
+          },
+          {
+            "product": "Monid: Free Social API",
+            "url": "https://www.producthunt.com/products/monid?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Scrape TikTok, YouTube, Reddit for free.",
+            "votes": 202,
+            "score": 40.775,
+            "tags": [
+              "开发者工具"
+            ],
+            "one_liner": "不申请平台 key 也能抓社媒数据",
+            "value_tag": "可迁移机制",
+            "reuse": "做社媒分析类 Agent 时，可以借鉴它把 TikTok、YouTube、Reddit 的抓取统一成一个免平台 key 的调用入口，并让运行时工具发现机制自动选到可用的抓取方式。",
+            "mvp": "第一版先只接一个平台，比如 TikTok；跑通「按调用付费取一批视频和评论，再直接交给 Agent 分析出结论」这条最短路径，之后再补其余平台。"
+          }
+        ],
+        "practices": []
+      },
+      {
+        "id": "agent-产出要带证据才能上线",
+        "label": "agent 产出要带证据才能上线",
+        "thesis": "卡住 agent 落地的不是模型能力而是信任，代码评审、真打验证、执行回放正在变成交付标配，先把证据链做进产品的会先拿到企业单。",
+        "value_tag": "可迁移机制",
+        "action_hint": "给自家 agent 输出加一层可回放的验收证据",
+        "evidence_note": "两个 repo 与 Vevos 都在给 agent 产出附加验证与证据，实践方也用多 agent 评审团加人工复核当质量闸门，属同一诉求。",
+        "member_count": 4,
+        "repo_count": 2,
+        "product_count": 1,
+        "practice_count": 1,
+        "score": 490.62,
+        "repos": [
+          {
+            "repo": "gstack",
+            "url": "https://github.com/garrytan/gstack",
+            "summary": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+            "stars": 144050,
+            "score": 225.2638,
+            "tags": [
+              "开发者工具"
+            ],
+            "one_liner": "给 agent 写的代码配上证据",
+            "value_tag": "可迁移机制",
+            "reuse": "把「AI 代理提交的代码必须随 PR 附带审查结论、QA 结果和破坏性命令拦截记录」固化成一套可复制的交付规范，迁移到任何让 coding agent 直接提 PR 的团队流程里。",
+            "mvp": "第一版先只在 agent 执行阶段拦截 rm、force push 等破坏性命令，并在 PR 描述里自动追加一段审查与 QA 结论，让人不用点开代码就能判断能否合并。"
+          },
+          {
+            "repo": "shannon",
+            "url": "https://github.com/KeygraphHQ/shannon",
+            "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+            "stars": 54102,
+            "score": 230.39,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "安全工具"
+            ],
+            "one_liner": "读源码找攻击路径，再真打一遍验证",
+            "value_tag": "可迁移机制",
+            "reuse": "把「静态读源码定位攻击路径，再到运行环境真打一遍取证」这套带证据链的验证机制，迁移到依赖库风险、内部 API 或配置审计等需要实证而非告警的安全检查场景。",
+            "mvp": "第一版只接一个代码仓库和一个预发环境，让 agent 从源码列出 3-5 条可疑攻击路径，逐条在预发环境尝试真实利用，输出带复现步骤和请求记录的报告。"
+          }
+        ],
+        "products": [
+          {
+            "product": "Vevos",
+            "url": "https://www.producthunt.com/products/vevos-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Give your AI agents a playbook, and proof they followed it",
+            "votes": 142,
+            "score": 34.971,
+            "tags": [
+              "开发者工具",
+              "效率办公"
+            ],
+            "one_liner": "给 Agent 发剧本，还留执行证据",
+            "value_tag": "可迁移机制",
+            "reuse": "把「先给 Agent 下发流程剧本、再逐步校验它是否照做并留下可查记录」这套机制，迁移到财务审批、运维变更等需要事后审计的自动化场景。",
+            "mvp": "第一版只接一条高频流程：写成 Agent 剧本，运行后逐步比对是否走对，并输出一份可查的执行记录。"
+          }
+        ],
+        "practices": [
+          {
+            "title": "用 Claude Code 开发并上线激光解谜游戏",
+            "category": "游戏仿真",
+            "tools": [
+              "Claude Code",
+              "ChatGPT",
+              "ElevenLabs",
+              "Google Flow Music"
+            ],
+            "url": "https://lasergrid.app/?from=rd-hn2"
+          }
+        ]
+      },
+      {
+        "id": "常驻个人-agent-接管日常运维",
+        "label": "常驻个人 agent 接管日常运维",
+        "thesis": "个人 agent 正从「问一句答一句」变成按 cron 上班的数字值班人，定时抓取、巡检、写日志这类低价值循环是最先被吃掉的活。",
+        "value_tag": "需求已验证",
+        "action_hint": "把这套定时+白名单+记忆的结构搬进自己的助手",
+        "evidence_note": "AutoRAG 提供本地记忆与文件整理底座，三个实践都是让 agent 常驻执行周期性任务，属同一类「数字值班」需求。",
+        "member_count": 4,
+        "repo_count": 1,
+        "product_count": 0,
+        "practice_count": 3,
+        "score": 234.65,
+        "repos": [
+          {
+            "repo": "AutoRAG",
+            "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+            "summary": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+            "stars": 7034,
+            "score": 234.65,
+            "tags": [
+              "知识检索/RAG",
+              "文档处理"
+            ],
+            "one_liner": "把整台电脑变成可问答的私人书房",
+            "value_tag": "可迁移机制",
+            "reuse": "可迁移它把文档解析、混合检索、记忆与 MCP 服务组合成'私人图书管理员'的做法，用于任何需要自然语言检索本地私有资料的场景。",
+            "mvp": "第一版先只接一个本地目录：解析其中文档建好索引，让用户用一句话提问并拿到带原文出处的答案。"
+          }
+        ],
+        "products": [],
+        "practices": [
+          {
+            "title": "用 OpenClaw 每天生成新闻简报并邮件推送",
+            "category": "研究知识",
+            "tools": [
+              "OpenClaw",
+              "DeepSeek",
+              "Claude Code"
+            ],
+            "url": "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/"
+          },
+          {
+            "title": "用 OpenClaw 搭建个人运维助理",
+            "category": "工作运营",
+            "tools": [
+              "OpenClaw",
+              "Telegram"
+            ],
+            "url": "https://dev.to/jim_l_efc70c3a738e9f4baa7/i-set-up-openclaw-in-30-minutes-heres-the-guide-i-wish-i-had-4bf1"
+          },
+          {
+            "title": "用 ChatGPT Agent 跑部署质检并写文档",
+            "category": "工作运营",
+            "tools": [
+              "ChatGPT Agent"
+            ],
+            "url": "https://www.reddit.com/r/ChatGPT/comments/1mrorfn/chatgpt_agent_mode_impressed_but_hit_the_usage"
+          }
+        ]
+      },
+      {
+        "id": "创意生产工具被模型直接产品化",
+        "label": "创意生产工具被模型直接产品化",
+        "thesis": "图像、音频与作品再创作都在被压成浏览器里的一步操作，模型能力不再卖 API 而是卖工作台，个人创作者成了第一批买单的人。",
+        "value_tag": "值得拆解",
+        "action_hint": "拆它的编辑器交互，看能否嵌进自有内容工具",
+        "evidence_note": "三个产品分别覆盖生成、创作与再分发，hikaku 补上鉴别一端；C 组暂无同类实践，这条线目前是产品侧单边推进。",
+        "member_count": 4,
+        "repo_count": 1,
+        "product_count": 3,
+        "practice_count": 0,
+        "score": 118.92,
+        "repos": [
+          {
+            "repo": "hikaku-extension",
+            "url": "https://github.com/hikaku-io/hikaku-extension",
+            "summary": "Open-source browser extension that flags AI-generated images and video as you browse. Runs entirely on your device. Chrome, Edge and Firefox.",
+            "stars": 402,
+            "score": 31.2994,
+            "tags": [
+              "开发者工具",
+              "浏览器自动化",
+              "内容创作"
+            ],
+            "one_liner": "浏览时本地标注AI生成内容",
+            "value_tag": "可迁移机制",
+            "reuse": "值得迁移的是“先查 C2PA 内容凭证、再交给端侧模型兜底判断”的两段式识别思路，可搬到新闻配图核验、二手商品图鉴别这类需要在浏览现场给出出处结论的场景。",
+            "mvp": "第一版只做 Chrome 扩展，监听页面 img 元素，先读 C2PA 元数据命中就打角标，未命中的小图再走本地 ONNX 模型判定。"
+          }
+        ],
+        "products": [
+          {
+            "product": "Nano Banana 3",
+            "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Google's image model with 8K output, transparency and layers",
+            "votes": 172,
+            "score": 27.861,
+            "tags": [
+              "图像/设计生成"
+            ],
+            "one_liner": "8K 出图带图层和透明通道",
+            "value_tag": "可迁移机制",
+            "reuse": "值得把「生成即分层」的机制迁移到设计稿生成与改稿流程里，让模型输出可直接编辑的图层与透明素材，而不是一张扁平图。",
+            "mvp": "第一版先做单张图生成后自动拆出前景对象与透明背景，导出为带独立图层的文件供设计工具二次编辑。"
+          },
+          {
+            "product": "Sonura 1.0",
+            "url": "https://www.producthunt.com/products/sonura?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Audio and visual studio with a browser-based DAW",
+            "votes": 101,
+            "score": 30.3,
+            "tags": [
+              "浏览器自动化",
+              "桌面工作台",
+              "图像/设计生成"
+            ],
+            "one_liner": "浏览器里跑的音画一体 DAW",
+            "value_tag": "可迁移机制",
+            "reuse": "把 DAW 这类重型桌面软件整体搬进浏览器，并与视觉生成共用同一创作界面，这个思路可迁移到任何需要边编辑边生成素材的内容工具。",
+            "mvp": "第一版先做浏览器内多轨音频录制与剪辑，再接一条“音频波形驱动视觉素材生成”的通路，验证创作者是否愿意在网页里走完从编曲到出图的整段流程。"
+          },
+          {
+            "product": "Claude Explore",
+            "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Find, remix, and share what people make with Claude",
+            "votes": 223,
+            "score": 29.463,
+            "tags": [
+              "效率办公"
+            ],
+            "one_liner": "Claude 作品浏览，一键复制改造",
+            "value_tag": "可迁移机制",
+            "reuse": "把用户用 Claude 做出来的 Artifacts 汇总成可浏览的作品流，每条作品自带可复制的原始输入，让别人直接基于成品做二次改造。",
+            "mvp": "先做单页作品流：每条只展示成品预览、一句用途说明和复制按钮，用户复制原始输入后能直接贴回 Claude 重跑。"
+          }
+        ],
+        "practices": []
+      }
+    ],
+    "practice_items": [
+      {
+        "title": "用 Claude Code 开发并上线激光解谜游戏",
+        "category": "游戏仿真",
+        "tools": [
+          "Claude Code",
+          "ChatGPT",
+          "ElevenLabs",
+          "Google Flow Music"
+        ],
+        "what_they_did": "作者用 Claude Code 写游戏全部代码，用 ChatGPT 的图像生成做美术素材，用 ElevenLabs 生成音效、用 Google Flow Music 生成配乐，做出以镜面、分光器、传送门导引激光的解谜游戏。关卡由程序化生成器批量产出，先用规则和条件过滤，再交给多 agent 组成的评审团打分筛选，最后他本人逐关复核后才放进游戏。",
+        "how_it_went": "游戏以 Show HN 形式发布，拿到 174 分；作者称关卡筛选是最难的部分，AI 难以理解人类眼中的“有趣”和“有挑战”，这部分经过大量试玩和迭代才调好。",
+        "worth_knowing": "生成式关卡必须保留人工复核环节作为最终筛选；需要把趣味性、难度等模糊标准拆成可量化的规则和条件，否则 agent 筛选会失效。",
+        "url": "https://lasergrid.app/?from=rd-hn2",
+        "source_note": "Hacker News Show HN 帖，作者 tommygamedev（lasergrid.app）",
+        "added_at": "2026-12-15"
+      },
+      {
+        "title": "用 OpenClaw 每天生成新闻简报并邮件推送",
+        "category": "研究知识",
+        "tools": [
+          "OpenClaw",
+          "DeepSeek",
+          "Claude Code"
+        ],
+        "what_they_did": "在自己家里的机器上用 Docker 部署 OpenClaw（openclaw-gateway 与 openclaw-cli 两个容器，挂载 ~/.openclaw 目录），后端接 DeepSeek V3；编写 exec-approvals.json 白名单，允许 agent 执行 workspace 脚本与 Python 解释器，再用 cron 让它每天 7 点抓取 RSS 与 Reddit，合成自己关心的新闻并发邮件；另外还让它读笔记库里的剪辑与代码仓库的 git diff，生成周报。中途把 Slack 集成整个移除，只保留邮件这条更稳的链路。",
+        "how_it_went": "前后调了六周，期间反复出现编造内容、配置写错却不报错、工具 schema 损坏等问题；到第三天的运行记录里，报告生成与邮件投递已能稳定跑通。",
+        "worth_knowing": "exec-approvals.json 里无人值守任务不能写 \"ask\": \"never\"，schema 只接受 off / on-miss / always，写错会被静默剥离且不报错；使用付费 API 会产生按 token 计费，agent 越啰嗦成本越高；LLM 输出需要人工核对引用链接，防止编造。",
+        "url": "https://www.stephanmiller.com/my-home-ai-agent-kept-making-shit-up/",
+        "source_note": "个人博客 stephanmiller.com 的长文《My AI Agent Kept Making Shit Up (And Other Lessons From Running OpenClaw)》，作者 Stephan Miller。",
+        "added_at": "2026-12-09"
+      },
+      {
+        "title": "用 OpenClaw 搭建个人运维助理",
+        "category": "工作运营",
+        "tools": [
+          "OpenClaw",
+          "Telegram"
+        ],
+        "what_they_did": "他用 OpenClaw 配置了一个个人运维 agent。该 agent 每 6 小时检查服务器、汇总夜间邮件、记录每日日志，并通过 Telegram 触发 dev 分支测试和 SSL 检查，最后把笔记整理进 memory。",
+        "how_it_went": "作者称约 30 分钟完成搭建；后续自动化运行结果原文未说明。",
+        "worth_knowing": "需要自行准备 OpenClaw 运行环境，并配置服务器、邮箱、笔记和代码仓库的访问权限；原文未说明安全与费用限制。",
+        "url": "https://dev.to/jim_l_efc70c3a738e9f4baa7/i-set-up-openclaw-in-30-minutes-heres-the-guide-i-wish-i-had-4bf1",
+        "source_note": "dev.to 上一位开发者分享的 OpenClaw 个人运维助理搭建帖。",
+        "added_at": "2026-12-09"
+      },
+      {
+        "title": "用 ChatGPT Agent 跑部署质检并写文档",
+        "category": "工作运营",
+        "tools": [
+          "ChatGPT Agent"
+        ],
+        "what_they_did": "一位 ChatGPT Plus 用户开启 Agent 模式，让它对新部署的产品做冒烟式的合理性测试，并把 LinkedIn 收件箱里的消息汇总成摘要、附上建议回复。同一个 agent 还被用来带截图撰写产品文档。",
+        "how_it_went": "三项任务都能跑通，但几个小时内就撞到每月用量上限，后续任务无法继续。",
+        "worth_knowing": "需要 ChatGPT Plus 订阅；Agent 模式有每月调用额度，做质检+写文档这类重任务很快就会耗尽，只适合少量高价值流程。",
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1mrorfn/chatgpt_agent_mode_impressed_but_hit_the_usage",
+        "source_note": "来自 Reddit r/ChatGPT 的帖子，作者未署名。",
+        "added_at": "2026-12-09"
+      },
+      {
+        "title": "用 ChatGPT Agent 自动找附近徒步路线",
+        "category": "生活家务",
+        "tools": [
+          "ChatGPT Agent"
+        ],
+        "what_they_did": "一位 Reddit 用户在 r/ChatGPT 下用 ChatGPT Agent 帮自己找住所附近的徒步路线。他把找路线的需求交给 Agent 后，让其自行在网上检索、筛选并汇总候选步道，全程没有逐步手动搜索。",
+        "how_it_went": "该用户反馈 Agent 完成得不错，整个过程自主运行了约十五分钟。",
+        "worth_knowing": "需要能使用 ChatGPT Agent 的付费订阅；原文没有说明具体地点、路线数量与准确度，也没有说明结果是否经过人工核对。",
+        "url": "https://www.reddit.com/r/ChatGPT/comments/1mfpmv7",
+        "source_note": "Reddit r/ChatGPT 帖子下的用户评论（原文未署名作者）。",
+        "added_at": "2026-12-09"
+      },
+      {
+        "title": "借 AI agent 卸载 Adobe 创意云全家桶",
+        "category": "生活家务",
+        "tools": [],
+        "what_they_did": "作者让一个 AI agent 在自己电脑上帮忙卸载多个 Adobe Creative Cloud 应用。因为 Adobe 的卸载流程本身很绕、很难彻底清理，他把「找出这些应用并逐个移除」的活交给 agent 去执行。",
+        "how_it_went": "原文未说明结果，只提到 Adobe 让卸载这件事变得很难缠。",
+        "worth_knowing": "Creative Cloud 会留下后台服务、许可组件和残留文件，卸载通常需要管理员权限；原文没有说明具体用的是哪个 agent 产品。",
+        "url": "https://news.ycombinator.com/item?id=50796676",
+        "source_note": "Hacker News 讨论帖（作者未署名），标题 “Uninstall Creative Cloud apps with an agent's help”。",
+        "added_at": "2026-12-09"
+      },
+      {
+        "title": "用灵光 Agent 盯京东淘宝算 iPhone 到手价",
+        "category": "购物跑腿",
+        "tools": [
+          "灵光 Agent"
+        ],
+        "what_they_did": "测评者让灵光 Agent 同时监控京东和淘宝上 iPhone 17 Pro 的价格，并设定低于 7500 元为关注线；Agent 把页面标价与各类优惠折算成实际到手价。",
+        "how_it_went": "Agent 算出到手价约 7259 元，同款在京东的标价为 7999 元。",
+        "worth_knowing": "到手价依赖平台优惠券和活动规则，价格会随时间波动，需定期复查；原文未说明长期运行或下单环节。",
+        "url": "https://www.tmtpost.com/8196807.html",
+        "source_note": "钛媒体（tmtpost.com）测评文章，作者未署名",
+        "added_at": "2026-12-09"
+      }
+    ],
+    "high_potential_items": [
+      {
+        "title": "Marker-Inc-Korea/AutoRAG",
+        "full_name": "marker-inc-korea/autorag",
+        "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+        "source_type": "github",
+        "source_layer": "discovery",
+        "repo_id": 741450201,
+        "owner": "marker-inc-korea",
+        "name": "autorag",
+        "summary": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+        "interest_tags": [
+          "知识检索/RAG",
+          "文档处理"
+        ],
+        "domain_tags": [],
+        "tool_tags": [],
+        "mechanism_tags": [],
+        "highlight_one_liner": "把本地文件变成可追问的私人书库",
+        "highlight_keywords": [
+          "本地优先",
+          "代理式 RAG",
+          "文件归档",
+          "MCP 服务"
+        ],
+        "reuse_direction": "最值得迁移的是把本地文件索引、混合检索与记忆沉淀做成可被 MCP 调用的桌面侧助手，让问答、归档和回顾共用同一份个人知识库。",
+        "minimal_mvp": "第一版先只做本地指定目录扫描与混合检索问答，用户能对某个文件夹提问并看到引用来源。",
+        "selection_reason": "GitHub Trending 周榜显示本周新增热度约 638；已有较强社区验证",
+        "is_revisit": false,
+        "revisit_reason": "",
+        "score": 234.65,
+        "rank_score": 63.38,
+        "stars_total": 7034,
+        "stars_7d": 638,
+        "stars_30d": null,
+        "forks_total": 608,
+        "watchers_total": null,
+        "created_at": "2024-01-10T12:25:00Z",
+        "pushed_at": "2026-12-13T15:10:36Z",
+        "updated_at": "2026-12-15T02:00:35Z",
+        "topics": [
+          "agentic-rag",
+          "ai-agents",
+          "document-parser",
+          "embeddings",
+          "hybrid-search",
+          "knowledge-base",
+          "librarian",
+          "llm",
+          "local-first",
+          "mcp",
+          "mcp-server",
+          "memory",
+          "open-source",
+          "rag",
+          "retrieval-augmented-generation",
+          "second-brain",
+          "semantic-search"
+        ],
+        "semantic_bonus": 17.0,
+        "ai_noise": false,
+        "ai_match_score": 7,
+        "ai_priority": "medium",
+        "ai_rationale": "面向个人电脑的“私人图书管理员”Agent，可跨本地文件问答、整理归档并记忆信息，贴近个人 AI 助手与知识管理应用场景，值得观察。",
+        "value_tag": "可迁移机制",
+        "copy_generation_source": "openai",
+        "copy_prompt_version": "openai_compact_v5"
+      },
+      {
+        "title": "jackwener/OpenCLI",
+        "full_name": "jackwener/opencli",
+        "url": "https://github.com/jackwener/OpenCLI",
+        "source_type": "github",
+        "source_layer": "discovery",
+        "repo_id": 1181982220,
+        "owner": "jackwener",
+        "name": "opencli",
+        "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "interest_tags": [
+          "开发者工具",
+          "工作流自动化",
+          "浏览器自动化"
+        ],
+        "domain_tags": [],
+        "tool_tags": [],
+        "mechanism_tags": [],
+        "highlight_one_liner": "把登录态网站变成 AI 的命令行",
+        "highlight_keywords": [
+          "登录态复用",
+          "170+ 站点适配器",
+          "浏览器原语",
+          "MCP 接入"
+        ],
+        "reuse_direction": "最值得借鉴的是把站点适配器与通用浏览器原语分层、统一封装成 AI agent 可直接调用的命令接口，让已登录网站的自动化能力能被任意 AI 工具复用。",
+        "minimal_mvp": "第一版先接 3 个高频站点的适配器，配点击、输入、抓取三类浏览器原语，用 CLI 暴露给 Claude Code，先跑通一次登录态下的真实操作任务。",
+        "selection_reason": "GitHub Trending 周榜显示本周新增热度约 1321；已有较强社区验证",
+        "is_revisit": false,
+        "revisit_reason": "",
+        "score": 250.825,
+        "rank_score": 76.21,
+        "stars_total": 33463,
+        "stars_7d": 1321,
+        "stars_30d": null,
+        "forks_total": 3270,
+        "watchers_total": null,
+        "created_at": "2026-03-14T22:10:23Z",
+        "pushed_at": "2026-12-14T01:22:58Z",
+        "updated_at": "2026-12-15T01:43:09Z",
+        "topics": [
+          "agent-browser",
+          "ai-agent",
+          "ai-agents",
+          "ai-tools",
+          "automation",
+          "browser-automation",
+          "browser-use",
+          "chrome-extension",
+          "claude-code",
+          "cli",
+          "cursor",
+          "developer-tools",
+          "mcp",
+          "opencli",
+          "playwright",
+          "web-automation"
+        ],
+        "semantic_bonus": 23.0,
+        "ai_noise": false,
+        "ai_match_score": 6,
+        "ai_priority": "medium",
+        "ai_rationale": "把任意网站封装成 CLI，供 AI Agent 操作已登录的浏览器，属于自动化基础设施，对工作流类产品有参考价值，但更偏开发工具而非应用产品。",
+        "value_tag": "可迁移机制",
+        "copy_generation_source": "openai",
+        "copy_prompt_version": "openai_compact_v5"
+      },
+      {
+        "full_name": "ryancodrai/turbovec",
+        "repo_url": "https://github.com/ryancodrai/turbovec",
+        "title": "RyanCodrai/turbovec",
+        "source_type": "github",
+        "source_layer": "revisit",
+        "repo_id": 1192555574,
+        "owner": "ryancodrai",
+        "name": "turbovec",
+        "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
+        "url": "https://github.com/ryancodrai/turbovec",
+        "interest_tags": [
+          "知识检索/RAG"
+        ],
+        "domain_tags": [],
+        "tool_tags": [],
+        "mechanism_tags": [],
+        "stars_total": 17596,
+        "stars_7d": null,
+        "stars_30d": null,
+        "forks_total": 1493,
+        "watchers_total": 71,
+        "created_at": "2026-03-26T10:32:44Z",
+        "pushed_at": "2026-10-07T06:55:09Z",
+        "updated_at": "2026-12-14T23:33:50Z",
+        "homepage": "https://pypi.org/project/turbovec",
+        "topics": [
+          "ann",
+          "avx512",
+          "embedding",
+          "embeddings",
+          "faiss",
+          "nearest-neighbor",
+          "neon",
+          "python",
+          "quant",
+          "quantization",
+          "rag",
+          "rust",
+          "simd",
+          "turboquant",
+          "vector-search"
+        ],
+        "latest_release_tag": "",
+        "is_revisit": true,
+        "eligible": true,
+        "throttled": false,
+        "throttle_reasons": [],
+        "days_since_last_selected": 138,
+        "window_occurrences": 1,
+        "major_update_score": 30,
+        "major_update_signals": [
+          {
+            "signal": "stars_total_jump",
+            "points": 10,
+            "detail": "总 stars 较上次增加 3095"
+          },
+          {
+            "signal": "pushed_at_refresh",
+            "points": 10,
+            "detail": "最近代码推进较上次前进 69 天"
+          },
+          {
+            "signal": "homepage_changed",
+            "points": 6,
+            "detail": "官网地址从 空 变为 https://pypi.org/project/turbovec"
+          },
+          {
+            "signal": "multi_signal_bonus",
+            "points": 4,
+            "detail": "多类信号同时出现，值得重新进入候选池"
+          }
+        ],
+        "revisit_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+        "selection_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+        "delta_stars_total": 3095,
+        "delta_stars_7d": 0,
+        "pushed_delta_days": 69,
+        "previous_state": {
+          "last_selected_at": "2026-07-30",
+          "selection_count": 1,
+          "stars_total": 14501,
+          "stars_7d": 810,
+          "forks_total": 1284,
+          "watchers_total": null,
+          "pushed_at": "2026-07-30T02:38:37Z",
+          "updated_at": "2026-07-30T02:28:18Z",
+          "homepage": "",
+          "latest_release_tag": "",
+          "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+          "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7"
+        },
+        "current_state": {
+          "stars_total": 17596,
+          "stars_7d": null,
+          "forks_total": 1493,
+          "watchers_total": 71,
+          "pushed_at": "2026-10-07T06:55:09Z",
+          "updated_at": "2026-12-14T23:33:50Z",
+          "homepage": "https://pypi.org/project/turbovec",
+          "latest_release_tag": "",
+          "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+          "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7",
+          "snapshot_source": "github_api",
+          "momentum_source": "unavailable"
+        },
+        "fetch_error": "",
+        "rank_score": 63.0,
+        "highlight_one_liner": "Rust 量化向量索引，已发 PyPI",
+        "highlight_keywords": [
+          "TurboQuant 量",
+          "Rust 内核 +",
+          "AVX512/NEON"
+        ],
+        "reuse_direction": "值得借鉴的是把量化向量索引内核用 Rust 写、再用 Python 绑定直接发到 PyPI，让 RAG 检索层拿到 SIMD 加速的同时不改变现有的 Python 调用习惯。",
+        "minimal_mvp": "第一版只做单一位宽（如 int8）的 Rust 索引内核，对外暴露 add 与 search 两个 Python 接口，在 10 万条 embedding 上与 FAISS 对比召回率和查询延迟。",
+        "semantic_bonus": 3.0,
+        "ai_noise": false,
+        "ai_match_score": 4,
+        "ai_priority": "low",
+        "ai_rationale": "Rust 实现的向量索引库，只是 RAG 底层组件，与雷达关注的产品化应用方向关联较弱，且本周没有新增关注度。",
+        "value_tag": "工具可集成",
+        "copy_generation_source": "openai",
+        "copy_prompt_version": "openai_compact_v5"
+      }
+    ],
+    "high_potential_layers": [
+      {
+        "key": "dev_tool",
+        "title": "开发工具推荐",
+        "description": "主要服务 builder，能直接用于构建、调试、部署或编排 AI 应用",
+        "empty_text": "今日暂无新增开发工具推荐。",
+        "items": [
+          {
+            "title": "jackwener/OpenCLI",
+            "full_name": "jackwener/opencli",
+            "url": "https://github.com/jackwener/OpenCLI",
+            "source_type": "github",
+            "source_layer": "discovery",
+            "repo_id": 1181982220,
+            "owner": "jackwener",
+            "name": "opencli",
+            "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+            "interest_tags": [
+              "开发者工具",
+              "工作流自动化",
+              "浏览器自动化"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "把登录态网站变成 AI 的命令行",
+            "highlight_keywords": [
+              "登录态复用",
+              "170+ 站点适配器",
+              "浏览器原语",
+              "MCP 接入"
+            ],
+            "reuse_direction": "最值得借鉴的是把站点适配器与通用浏览器原语分层、统一封装成 AI agent 可直接调用的命令接口，让已登录网站的自动化能力能被任意 AI 工具复用。",
+            "minimal_mvp": "第一版先接 3 个高频站点的适配器，配点击、输入、抓取三类浏览器原语，用 CLI 暴露给 Claude Code，先跑通一次登录态下的真实操作任务。",
+            "selection_reason": "GitHub Trending 周榜显示本周新增热度约 1321；已有较强社区验证",
+            "is_revisit": false,
+            "revisit_reason": "",
+            "score": 250.825,
+            "rank_score": 76.21,
+            "stars_total": "33463",
+            "stars_7d": 1321,
+            "stars_30d": null,
+            "forks_total": 3270,
+            "watchers_total": null,
+            "created_at": "2026-03-14T22:10:23Z",
+            "pushed_at": "2026-12-14T01:22:58Z",
+            "updated_at": "2026-12-15T01:43:09Z",
+            "topics": [
+              "agent-browser",
+              "ai-agent",
+              "ai-agents",
+              "ai-tools",
+              "automation",
+              "browser-automation",
+              "browser-use",
+              "chrome-extension",
+              "claude-code",
+              "cli",
+              "cursor",
+              "developer-tools",
+              "mcp",
+              "opencli",
+              "playwright",
+              "web-automation"
+            ],
+            "semantic_bonus": 23.0,
+            "ai_noise": false,
+            "ai_match_score": 6,
+            "ai_priority": "medium",
+            "ai_rationale": "把任意网站封装成 CLI，供 AI Agent 操作已登录的浏览器，属于自动化基础设施，对工作流类产品有参考价值，但更偏开发工具而非应用产品。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "title": "Marker-Inc-Korea/AutoRAG",
+            "full_name": "marker-inc-korea/autorag",
+            "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+            "source_type": "github",
+            "source_layer": "discovery",
+            "repo_id": 741450201,
+            "owner": "marker-inc-korea",
+            "name": "autorag",
+            "summary": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+            "interest_tags": [
+              "知识检索/RAG",
+              "文档处理"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "把本地文件变成可追问的私人书库",
+            "highlight_keywords": [
+              "本地优先",
+              "代理式 RAG",
+              "文件归档",
+              "MCP 服务"
+            ],
+            "reuse_direction": "最值得迁移的是把本地文件索引、混合检索与记忆沉淀做成可被 MCP 调用的桌面侧助手，让问答、归档和回顾共用同一份个人知识库。",
+            "minimal_mvp": "第一版先只做本地指定目录扫描与混合检索问答，用户能对某个文件夹提问并看到引用来源。",
+            "selection_reason": "GitHub Trending 周榜显示本周新增热度约 638；已有较强社区验证",
+            "is_revisit": false,
+            "revisit_reason": "",
+            "score": 234.65,
+            "rank_score": 63.38,
+            "stars_total": "7034",
+            "stars_7d": 638,
+            "stars_30d": null,
+            "forks_total": 608,
+            "watchers_total": null,
+            "created_at": "2024-01-10T12:25:00Z",
+            "pushed_at": "2026-12-13T15:10:36Z",
+            "updated_at": "2026-12-15T02:00:35Z",
+            "topics": [
+              "agentic-rag",
+              "ai-agents",
+              "document-parser",
+              "embeddings",
+              "hybrid-search",
+              "knowledge-base",
+              "librarian",
+              "llm",
+              "local-first",
+              "mcp",
+              "mcp-server",
+              "memory",
+              "open-source",
+              "rag",
+              "retrieval-augmented-generation",
+              "second-brain",
+              "semantic-search"
+            ],
+            "semantic_bonus": 17.0,
+            "ai_noise": false,
+            "ai_match_score": 7,
+            "ai_priority": "medium",
+            "ai_rationale": "面向个人电脑的“私人图书管理员”Agent，可跨本地文件问答、整理归档并记忆信息，贴近个人 AI 助手与知识管理应用场景，值得观察。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "id": "1353210",
+            "title": "Monid: Free Social API",
+            "name": "Monid: Free Social API",
+            "repo_name": "monid-free-social-api",
+            "summary": "Scrape TikTok, YouTube, Reddit for free.",
+            "description": "We connect your AI agent to 4,000+ APIs without any subscriptions, 0% markup. Your agent can discover, run, and pay for tools at runtime. Today we're launching Free Social API: your agent can search and read Reddit, TikTok and YouTube for $0.00 per call. Posts, comments, creator profiles, channel videos and transcripts, all with one Monid key and no platform API keys. Setup: tell your agent \"set up https://monid.ai/SKILL.md\".",
+            "url": "https://www.producthunt.com/products/monid?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/FSZICKWVRPDJJJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "API",
+              "Developer Tools"
+            ],
+            "topic_slugs": [
+              "api-1",
+              "developer-tools"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Zongrong(Jasper) Li"
+            ],
+            "votes_count": 202,
+            "comments_count": 33,
+            "featured_at": "2026-12-14T08:01:00Z",
+            "created_at": "2026-12-14T08:01:00Z",
+            "top_comments": [
+              "<p>Hey PH 👋 I'm Shichang, growth engineer at Monid.</p><p>Monid connects your AI agent to 4,000+ APIs. There are no subscriptions and no markup (0%). Your agent finds, runs and pays for tools at runtime.</p><p>Today we're launching <strong>Free Social API</strong>. Your agent can search and read Reddit, TikTok and YouTube for $0.00 per call.</p><p>What your agent can pull:</p><ul><li><p>Posts and comments</p></li><li><p>Creator profiles</p></li><li><p>Channel videos and transcripts</p></li></ul><p>You only need one Monid API key. No other API keys required. Get up to 200 free social API calls per day, equivalent to 2,000 to 5,000 posts.<br></p><p>Setup takes one line. Tell your agent:<br>\"set up <a href=\"https://monid.ai/SKILL.md”\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://monid.ai/SKILL.md”</a></p><p>What would you have your agent dig into first: Reddit threads, TikTok creators or YouTube transcripts? 👇</p>",
+              "<p>This looks very interesting and I am going to give this a try very soon. I am looking at identifying content creators and targeting them based on their posting history so lets see if this does the job.</p><p></p><p>Thanks for sharing and wishing you success!</p>",
+              "<p>The one-wallet / no-subscription model is the part that clicks for me — agent workflows die fast when every little data source needs its own key and plan. For the social endpoints specifically, how normalized are the responses across TikTok, YouTube, and Reddit? If an agent is pulling similar fields (author, engagement, timestamps) from all three, does it get one consistent schema, or does it still need per-platform parsing?</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 4.0,
+            "launch_heat_score": 13.0,
+            "interest_tags": [
+              "开发者工具"
+            ],
+            "domain_tags": [
+              "API",
+              "开发者工具",
+              "社交媒体数据"
+            ],
+            "tool_tags": [
+              "API 聚合平台",
+              "爬虫",
+              "Agent 工具"
+            ],
+            "mechanism_tags": [
+              "运行时工具发现",
+              "按调用付费",
+              "免平台 API key"
+            ],
+            "author": "[REDACTED] / Zongrong(Jasper) Li",
+            "score": 40.775,
+            "why": "Product Hunt 当前获得 202 票、33 条评论；仍处在近期新品验证窗口；产品形态已经比较完整",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+            "routing_confidence": 0.1,
+            "routing_interest": "",
+            "routing_reason": "该产品是通用 API 聚合平台，让 AI agent 在运行时发现和调用工具，并非针对任一垂直兴趣点的核心任务。虽然可用于社交媒体数据抓取，但本质是底层平台，不应硬分配到法律、供应链、教育等垂直兴趣点。",
+            "highlight_one_liner": "不申请平台 key 也能抓社媒数据",
+            "highlight_keywords": [
+              "免 key 抓取",
+              "按调用付费",
+              "运行时工具发现",
+              "社媒数据"
+            ],
+            "reuse_direction": "做社媒分析类 Agent 时，可以借鉴它把 TikTok、YouTube、Reddit 的抓取统一成一个免平台 key 的调用入口，并让运行时工具发现机制自动选到可用的抓取方式。",
+            "minimal_mvp": "第一版先只接一个平台，比如 TikTok；跑通「按调用付费取一批视频和评论，再直接交给 Agent 分析出结论」这条最短路径，之后再补其余平台。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "202",
+            "heat_line": "🔥PH 202票｜33评"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "key": "knowledge",
+        "title": "知识内容",
+        "description": "主要提供帮助构建知识体系的 Knowledge Hub，主条目优先系统学习资源，特别新的讨论仅作 Plus 补充",
+        "empty_text": "今日暂无新增知识内容。",
+        "items": [
+          {
+            "title": "OpenAI Academy",
+            "url": "https://academy.openai.com/",
+            "summary": "OpenAI 官方学习入口，适合系统补齐 agent、工作流、模型能力与实际落地方法。",
+            "source_label": "OpenAI",
+            "knowledge_label": "课程",
+            "knowledge_variant": "main",
+            "knowledge_intro_seed": "OpenAI 官方学习入口，适合系统补齐 agent、工作流、模型能力与实际落地方法。",
+            "knowledge_priority": 112,
+            "knowledge_source": "knowledge_hub_config",
+            "knowledge_intro": "OpenAI 官方学习入口，系统覆盖 agent、工作流、模型能力与实际落地方法，适合希望从官方视角构建 AI 应用知识体系的学习者"
+          },
+          {
+            "title": "OpenAI Agents SDK 文档",
+            "url": "https://openai.github.io/openai-agents-python/",
+            "summary": "系统介绍 agent、handoff、guardrail、session、MCP 与 tracing 等核心能力，可作为 OpenAI agent 工程实践手册。",
+            "source_label": "OpenAI",
+            "knowledge_label": "Handbook",
+            "knowledge_variant": "main",
+            "knowledge_intro_seed": "系统介绍 agent、handoff、guardrail、session、MCP 与 tracing 等核心能力，可作为 OpenAI agent 工程实践手册。",
+            "knowledge_priority": 111,
+            "knowledge_source": "knowledge_hub_config",
+            "knowledge_intro": "这份官方文档系统介绍 OpenAI Agents SDK 的 agent、handoff、guardrail、session、MCP 与 tracing 等核心能力，可直接作为 OpenAI agent 工程实践手册。适合需要系统掌握 SDK 用法、搭建可观测多智能体应用的开发者补齐工程落地知识"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "key": "product",
+        "title": "产品形态",
+        "description": "主要服务终端用户或业务操作者，已有明确使用场景与产品闭环",
+        "empty_text": "今日暂无新增产品型对象。",
+        "items": [
+          {
+            "full_name": "ryancodrai/turbovec",
+            "repo_url": "https://github.com/ryancodrai/turbovec",
+            "title": "RyanCodrai/turbovec",
+            "source_type": "high_potential",
+            "source_layer": "revisit",
+            "repo_id": 1192555574,
+            "owner": "ryancodrai",
+            "name": "turbovec",
+            "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
+            "url": "https://github.com/ryancodrai/turbovec",
+            "interest_tags": [
+              "知识检索/RAG"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "stars_total": "17596",
+            "stars_7d": null,
+            "stars_30d": null,
+            "forks_total": 1493,
+            "watchers_total": 71,
+            "created_at": "2026-03-26T10:32:44Z",
+            "pushed_at": "2026-10-07T06:55:09Z",
+            "updated_at": "2026-12-14T23:33:50Z",
+            "homepage": "https://pypi.org/project/turbovec",
+            "topics": [
+              "ann",
+              "avx512",
+              "embedding",
+              "embeddings",
+              "faiss",
+              "nearest-neighbor",
+              "neon",
+              "python",
+              "quant",
+              "quantization",
+              "rag",
+              "rust",
+              "simd",
+              "turboquant",
+              "vector-search"
+            ],
+            "latest_release_tag": "",
+            "is_revisit": true,
+            "eligible": true,
+            "throttled": false,
+            "throttle_reasons": [],
+            "days_since_last_selected": 138,
+            "window_occurrences": 1,
+            "major_update_score": 30,
+            "major_update_signals": [
+              {
+                "signal": "stars_total_jump",
+                "points": 10,
+                "detail": "总 stars 较上次增加 3095"
+              },
+              {
+                "signal": "pushed_at_refresh",
+                "points": 10,
+                "detail": "最近代码推进较上次前进 69 天"
+              },
+              {
+                "signal": "homepage_changed",
+                "points": 6,
+                "detail": "官网地址从 空 变为 https://pypi.org/project/turbovec"
+              },
+              {
+                "signal": "multi_signal_bonus",
+                "points": 4,
+                "detail": "多类信号同时出现，值得重新进入候选池"
+              }
+            ],
+            "revisit_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+            "selection_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+            "delta_stars_total": 3095,
+            "delta_stars_7d": 0,
+            "pushed_delta_days": 69,
+            "previous_state": {
+              "last_selected_at": "2026-07-30",
+              "selection_count": 1,
+              "stars_total": 14501,
+              "stars_7d": 810,
+              "forks_total": 1284,
+              "watchers_total": null,
+              "pushed_at": "2026-07-30T02:38:37Z",
+              "updated_at": "2026-07-30T02:28:18Z",
+              "homepage": "",
+              "latest_release_tag": "",
+              "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+              "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7"
+            },
+            "current_state": {
+              "stars_total": 17596,
+              "stars_7d": null,
+              "forks_total": 1493,
+              "watchers_total": 71,
+              "pushed_at": "2026-10-07T06:55:09Z",
+              "updated_at": "2026-12-14T23:33:50Z",
+              "homepage": "https://pypi.org/project/turbovec",
+              "latest_release_tag": "",
+              "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+              "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7",
+              "snapshot_source": "github_api",
+              "momentum_source": "unavailable"
+            },
+            "fetch_error": "",
+            "rank_score": 63.0,
+            "highlight_one_liner": "Rust 量化向量索引，已发 PyPI",
+            "highlight_keywords": [
+              "TurboQuant 量",
+              "Rust 内核 +",
+              "AVX512/NEON"
+            ],
+            "reuse_direction": "值得借鉴的是把量化向量索引内核用 Rust 写、再用 Python 绑定直接发到 PyPI，让 RAG 检索层拿到 SIMD 加速的同时不改变现有的 Python 调用习惯。",
+            "minimal_mvp": "第一版只做单一位宽（如 int8）的 Rust 索引内核，对外暴露 add 与 search 两个 Python 接口，在 10 万条 embedding 上与 FAISS 对比召回率和查询延迟。",
+            "semantic_bonus": 3.0,
+            "ai_noise": false,
+            "ai_match_score": 4,
+            "ai_priority": "low",
+            "ai_rationale": "Rust 实现的向量索引库，只是 RAG 底层组件，与雷达关注的产品化应用方向关联较弱，且本周没有新增关注度。",
+            "value_tag": "工具可集成",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "history_repeat_fallback": true,
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "title": "ethanplusai/sellbird",
+            "full_name": "ethanplusai/sellbird",
+            "url": "https://github.com/ethanplusai/sellbird",
+            "source_type": "high_potential",
+            "source_layer": "discovery",
+            "repo_id": 1179388779,
+            "owner": "ethanplusai",
+            "name": "sellbird",
+            "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+            "interest_tags": [
+              "开发者工具",
+              "工作流自动化",
+              "效率办公"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "跑在 Claude 订阅额度上的冷邮件代理",
+            "highlight_keywords": [
+              "冷邮件外呼",
+              "线索挖掘",
+              "邮箱验证",
+              "回信跟进"
+            ],
+            "reuse_direction": "可借鉴的是把「找公司与决策人→验证邮箱→写个性化冷邮件→发送→处理回复」串成一条代理链路的编排方式，换个对象就能搬到招聘挖人、渠道招商等触达场景。",
+            "minimal_mvp": "第一版只做链路前段：按目标客户画像找出公司及决策人、验证邮箱可用性，输出一份带首封个性化邮件草稿的名单，发送与回信由人工确认后再触发。",
+            "selection_reason": "GitHub Trending 周榜显示本周新增热度约 2250；已有较强社区验证",
+            "is_revisit": false,
+            "revisit_reason": "",
+            "score": 237.625,
+            "rank_score": 85.5,
+            "stars_total": "11303",
+            "stars_7d": 2250,
+            "stars_30d": null,
+            "forks_total": 2235,
+            "watchers_total": null,
+            "created_at": "2026-03-12T01:24:50Z",
+            "pushed_at": "2026-12-12T18:29:47Z",
+            "updated_at": "2026-12-15T02:04:52Z",
+            "topics": [
+              "ai-agent",
+              "autonomous-agent",
+              "claude",
+              "claude-code",
+              "codex",
+              "cold-email",
+              "email-verification",
+              "grok",
+              "grok-bot",
+              "harvey",
+              "lead-generation",
+              "outreach",
+              "prospecting",
+              "python",
+              "sales-agent",
+              "sales-automation",
+              "sellbird"
+            ],
+            "semantic_bonus": 23.0,
+            "ai_noise": false,
+            "ai_match_score": 9,
+            "ai_priority": "headline",
+            "ai_rationale": "开源冷邮件外呼平台，自动查找公司与决策人、验证邮箱、撰写并发送个性化邮件，并处理回复，直接对应邮件自动化与企业工作流方向，且周增热度超 2200。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "id": "1337636",
+            "title": "DFIRST",
+            "name": "DFIRST",
+            "repo_name": "dfirst",
+            "summary": "One shared Claude Code agent for marketing teams",
+            "description": "Marketing isn't single-player. Your AI agent shouldn't be either. Meet Firsty, a creative AI agent powered by Claude Code, in a visual workspace your team shares. Give it your website and one sentence, and it turns your brand into ads, social posts, banners, landing pages, and short films. Firsty remembers your brand, runs on its own cloud computer, and uses 60+ AI models for images, video, text, and audio. Your team can review, edit, and guide the work together on one live board.",
+            "url": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/42CUSO72INVDAU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Design Tools",
+              "Marketing",
+              "Artificial Intelligence"
+            ],
+            "topic_slugs": [
+              "design-tools",
+              "marketing",
+              "artificial-intelligence"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Greg Gracz"
+            ],
+            "votes_count": 252,
+            "comments_count": 53,
+            "featured_at": "2026-12-14T08:01:00Z",
+            "created_at": "2026-12-14T08:01:00Z",
+            "top_comments": [
+              "<p>Hi Product Hunt, I'm Rafał, co-founder and CEO of DFIRST.</p><p></p><p>Before DFIRST I was a creative director. My job was the part of marketing that never scales: finding the idea, keeping the brand consistent across hundreds of pieces, and getting very different people to agree on one direction.</p><p></p><p>When Claude Code arrived, our team moved into it almost overnight. It could plan, write and build nearly anything. But for creative work, two things were missing.</p><p></p><p>First, it wasn't creative. Claude Code is brilliant with words and code, but it doesn't look at your brand, pick an idea, art-direct an image or cut a film. We kept leaving it to make the visuals somewhere else.</p><p></p><p>Second, it was single-player. A session lives on one laptop. Marketing doesn't: the strategist, the designer, the brand lead and the client all need to see the work, change it and say yes.</p><p></p><p>So we built DFIRST: a creative agent, and a shared space to work with it.</p><p></p><p>Firsty is that agent. It runs on Claude Code on its own cloud computer, learns your brand from one link, keeps an eye on your competitors, and makes the whole campaign: the idea, the copy, the posters, ads, landing pages and short films, with 60+ image, video and voice models. It reviews its own work before you see it.</p><p></p><p>Your team works around it on one shared board: the same Brand DNA, files and history for everyone. Comment, edit any layer, ask for changes. Nothing goes live without your OK.</p><p></p><p>Its skills come from people, not prompts. Each one is a procedure built with the most creative people we know, art directors, strategists and performance marketers, so Firsty works the way they do. There are 50+ today, from \"12 ads from a product link\" to \"Localize a campaign\", and we keep adding more.</p><p></p><p>It also works where you already are. DFIRST is an MCP server, so your brand and skills are available inside Claude Code, Claude and ChatGPT (beta).</p><p></p><p>You can start free. For Product Hunt: code PRODUCTHUNT doubles the credits on a yearly Team plan, until 16 December.</p><p></p><p>Team leads: what would your team hand to a shared creative agent first? Greg, Michał, Bartek and I are here all day.</p>",
+              "<p>The shared-agent framing makes sense — Claude Code context usually lives on one person's machine, so the brand memory never compounds across a team. The part I'd want to understand is the edit history: when Firsty changes an asset a teammate already approved, can you see exactly what changed and roll back just that card, or is it more of a regenerate-from-scratch flow? That audit trail feels like what would make a team trust it with client-facing work.</p>",
+              "<p>Been an angel in DFIRST from the early days. AI changes every few weeks and this team just keeps iterating and shipping. Super hard working, congrats Rafał and team, well deserved feature!</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 2.0,
+            "launch_heat_score": 13.0,
+            "interest_tags": [
+              "开发者工具",
+              "图像/设计生成"
+            ],
+            "domain_tags": [
+              "营销",
+              "品牌内容"
+            ],
+            "tool_tags": [
+              "Claude Code",
+              "可视化协作画布"
+            ],
+            "mechanism_tags": [
+              "多模型聚合",
+              "品牌记忆",
+              "共享 agent 工作区"
+            ],
+            "author": "[REDACTED] / Greg Gracz",
+            "score": 40.4,
+            "why": "Product Hunt 当前获得 252 票、53 条评论；仍处在近期新品验证窗口",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把模型从单次回答升级成持续协作代理，强调上下文记忆与多步执行。",
+            "routing_confidence": 0.22,
+            "routing_interest": "",
+            "routing_reason": "产品核心是营销创意内容的批量生成与团队共享评审画布，属于广告、社媒素材、落地页的生产工具，而不是企业流程流转自动化；虽然提到了共享 agent 与团队协作，但服务对象是创意内容产出，与“企业自动化工作流”所指的是流程割裂与人工流转低效的核心任务不匹配，也不属于法律、供应链、教育、邮件外联、任务管理等任何垂直兴趣点，因此不纳入 observation。",
+            "highlight_one_liner": "营销团队共享品牌记忆 Agent",
+            "highlight_keywords": [
+              "品牌记忆",
+              "共享 Agent 工作区",
+              "多模型聚合",
+              "可视化协作画布"
+            ],
+            "reuse_direction": "把品牌规范与语气沉淀成 Agent 的常驻记忆，让营销团队共用一个代理而不是每人各自调教提示词。",
+            "minimal_mvp": "先做一个共享工作区，把品牌语气和视觉规范写入记忆，团队成员在同一画布上生成并修改营销文案与配图。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "252",
+            "heat_line": "🔥PH 252票｜53评"
+          },
+          {
+            "id": "1352871",
+            "title": "Claude Explore",
+            "name": "Claude Explore",
+            "repo_name": "claude-explore",
+            "summary": "Find, remix, and share what people make with Claude",
+            "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop.",
+            "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/PQ45YCZZK4BK3E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Productivity",
+              "Artificial Intelligence",
+              "No-Code"
+            ],
+            "topic_slugs": [
+              "productivity",
+              "artificial-intelligence",
+              "no-code"
+            ],
+            "makers": [
+              "Mike Krieger"
+            ],
+            "votes_count": 223,
+            "comments_count": 5,
+            "featured_at": "2026-12-11T08:01:00Z",
+            "created_at": "2026-12-11T08:01:00Z",
+            "top_comments": [
+              "<p>Anthropic wants to build the next app store, complete with its own authenticated social network!</p><p></p><img src=\"https://ph-files.imgix.net/2fe49ad3-d570-45de-9531-a113b363187b.png?auto=compress,format&amp;codec=mozjpeg&amp;cs=strip\" style=\"max-width: 100%\"><p></p><p>That's right! If you're an ultra subscriber, you too can get your very own profile, just like me! 🤓</p><p></p><p><a href=\"https://claude.ai/u/chrismessina\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://claude.ai/u/chrismessina</a></p><p></p><p>Most of what people build with Claude never travels further than the person who made it. Someone builds a slick task tracker, shares the link with two teammates, and three weeks later another team rebuilds the same thing from scratch.</p><p></p><p><strong>Explore</strong> turns that private pile into a shelf everyone can browse:</p><ul><li><p><strong>Your company's page</strong> (Team &amp; Enterprise): see artifacts coworkers chose to share, and let admins pin the ones new hires should see first.</p></li><li><p><strong>A public gallery</strong>: a curated set from people at Anthropic and a handful of invited creators. You can browse it without logging in.</p></li><li><p><strong>\"Make your own\"</strong>: grab a private copy of anything you find and tell Claude what's different about your version. No code.</p></li></ul><p>It's in beta on web and desktop.</p><p></p><p><strong>A few notes: it's off by default on Enterprise, and the public page isn't available in the EU or UK.</strong></p><p></p><p>What's the first artifact you'd want to remix? 🌱</p>",
+              "<p>With AI tools the hard part is usually keeping the results consistent, not getting a good first demo. That trade off seems like the right one for this kind of product.</p>",
+              "<p>The remix angle is what stuck with me — most of the little apps I make in Claude die in the chat once I'm done with them. Being able to publish one and let someone else hit \"Make your own\" and get a private copy to tweak feels like the right shape for this. Curious how you think about attribution when a remix takes off — does the original stay linked?</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 2.0,
+            "launch_heat_score": 9.625,
+            "interest_tags": [
+              "效率办公"
+            ],
+            "domain_tags": [
+              "生产力",
+              "无代码"
+            ],
+            "tool_tags": [
+              "Claude",
+              "Artifacts",
+              "Mini-apps"
+            ],
+            "mechanism_tags": [
+              "浏览共享",
+              "一键复制",
+              "复用改造"
+            ],
+            "author": "Mike Krieger",
+            "score": 29.463,
+            "why": "Product Hunt 当前获得 223 票、5 条评论；仍处在近期新品验证窗口",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+            "routing_confidence": 0.18,
+            "routing_interest": "",
+            "routing_reason": "Claude Explore 是 Claude artifacts 的公共/企业画廊与复用入口，核心是发现、混搭和分享用户用 Claude 生成的小应用，属于泛用型 AI 创作分享平台。它不服务任一给定垂直兴趣点的核心任务；虽然展示 AI 应用场景，但不是场景数据库或场景分析工具，因此不应硬分配到“AI 应用场景 / 数据”。",
+            "highlight_one_liner": "Claude 作品浏览，一键复制改造",
+            "highlight_keywords": [
+              "一键复制改造",
+              "作品浏览共享",
+              "Mini-app 复用",
+              "无代码产物"
+            ],
+            "reuse_direction": "把用户用 Claude 做出来的 Artifacts 汇总成可浏览的作品流，每条作品自带可复制的原始输入，让别人直接基于成品做二次改造。",
+            "minimal_mvp": "先做单页作品流：每条只展示成品预览、一句用途说明和复制按钮，用户复制原始输入后能直接贴回 Claude 重跑。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "223",
+            "heat_line": "🔥PH 223票｜5评"
+          },
+          {
+            "id": "1350573",
+            "title": "Nano Banana 3",
+            "name": "Nano Banana 3",
+            "repo_name": "nano-banana-3-6",
+            "summary": "Google's image model with 8K output, transparency and layers",
+            "description": "Nano Banana 3 is Google's newest image generation and editing model, and Google calls it its best and most precise yet. It adds native alpha transparency for real transparent PNGs, layer decomposition that splits a flat image into 3 to 6 layers, and object segmentation that pulls objects onto transparent backgrounds. It also brings layered, editable SVG output, hard mask based editing and output up to 8K. Try it in the Gemini app or Google AI Studio, or build with it in the Gemini API.",
+            "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/6CSJAOIIPHAU6L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Design Tools",
+              "Artificial Intelligence",
+              "Photo editing"
+            ],
+            "topic_slugs": [
+              "design-tools",
+              "artificial-intelligence",
+              "photo-editing"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Ammaar Reshi"
+            ],
+            "votes_count": 172,
+            "comments_count": 5,
+            "featured_at": "2026-12-09T08:01:00Z",
+            "created_at": "2026-12-09T08:01:00Z",
+            "top_comments": [
+              "<p>Hey PH community 👋</p><p></p><p>Excited to hunt Nano Banana 3 today.</p><p></p><p>Google just introduced Nano Banana 3, and they call it their best and most precise image model yet. What stands out is that it turns image generation into a real editing workflow, so you can pick out a single object, split a flat image into layers and make the background transparent without starting over. Google posted the official announcement on X here.</p><p></p><p>Here's some examples from the community:</p><p><a href=\"https://x.com/abhinavflac/status/2130343336481599761\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://x.com/abhinavflac/status/2130343336481599761</a></p><p><a href=\"https://x.com/chetaslua/status/2130344335061454889\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://x.com/chetaslua/status/2130344335061454889</a></p><p>Layer decomposition is the part I'm most excited about. It breaks any image into separate background, object and text layers and fills in what was hidden behind each piece, so you can change a poster headline or move a product without touching the rest of the layout.</p><p></p><p>Transparent backgrounds are the one I'd test first. You can generate clean stickers, icons and assets on a real transparent PNG, or pull a subject straight out of a photo you already have.</p><p>Output up to 8K is a big jump for print and production work, and you can also recolor an object with an exact hex code or restyle text just by naming a font.</p><p></p><p>You can try it in Google AI Studio right now: <a href=\"https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3</a></p><p></p><p>Give it a spin and let the team know what you create with Nano Banana 3 🚀</p><p></p><p>PS: Tagging @logankilpatrick and @ammaar if you're here for any additional comments/ thoughts.</p>",
+              "<p>What I like here is \"it also brings layered, editable SVG output, hard mask based editing and output u\". Small choices like that usually matter more than a long feature list.</p>",
+              "<p>\"Google's image model with 8K output, transparency and layers\" explains the idea well. A real example of the output on the page would help people judge the AI part quickly.</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 4.0,
+            "launch_heat_score": 8.505,
+            "interest_tags": [
+              "图像/设计生成"
+            ],
+            "domain_tags": [
+              "设计工具",
+              "图像生成"
+            ],
+            "tool_tags": [
+              "图像编辑模型",
+              "Gemini API"
+            ],
+            "mechanism_tags": [
+              "图层分解",
+              "透明通道输出",
+              "对象分割"
+            ],
+            "author": "[REDACTED] / Ammaar Reshi",
+            "score": 27.861,
+            "why": "Product Hunt 当前获得 172 票、5 条评论；仍处在近期新品验证窗口；产品形态已经比较完整",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+            "routing_confidence": 0.9,
+            "routing_interest": "",
+            "routing_reason": "这是 Google 的图像生成/编辑基础模型，核心任务是图像生产与编辑（透明 PNG、图层拆分、分割、8K 输出），属于通用视觉生成能力，与法律、供应链、教育、邮件、旅行、财务等任何兴趣点的核心用户任务都不对应。列表中虽有“AI 应用场景/数据”等泛化条目，但该产品并非场景数据整理或分析工具，仅凭 image/model 等单词不构成纳入理由，因此不进入 observation。",
+            "highlight_one_liner": "8K 出图带图层和透明通道",
+            "highlight_keywords": [
+              "图层分解",
+              "透明通道",
+              "8K 输出",
+              "对象分割"
+            ],
+            "reuse_direction": "值得把「生成即分层」的机制迁移到设计稿生成与改稿流程里，让模型输出可直接编辑的图层与透明素材，而不是一张扁平图。",
+            "minimal_mvp": "第一版先做单张图生成后自动拆出前景对象与透明背景，导出为带独立图层的文件供设计工具二次编辑。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "172",
+            "heat_line": "🔥PH 172票｜5评"
+          },
+          {
+            "title": "YanQuan-dozzy/Boss-Claw",
+            "url": "https://github.com/YanQuan-dozzy/Boss-Claw",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟111",
+            "stars_total": "111",
+            "tags": [
+              "简历优化助手",
+              "桌面工作台",
+              "法律科技"
+            ],
+            "interest_tags": [
+              "简历优化助手",
+              "桌面工作台",
+              "法律科技"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "本地 AI 求职投递桌面助手",
+            "reuse_direction": "把「简历优化助手 / 桌面工作台」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 简历优化助手 的轻量单任务工具",
+            "source_type": "observation_product",
+            "highlight_keywords": [
+              "简历优化助手",
+              "桌面工作台",
+              "法律科技"
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "key": "hot",
+            "title": "热门样本",
+            "description": "来自 GitHub Trending / Product Hunt 等高热度候选，已具备更明显的市场验证。",
+            "empty_text": "今日暂无新增热门样本。",
+            "items": [
+              {
+                "full_name": "ryancodrai/turbovec",
+                "repo_url": "https://github.com/ryancodrai/turbovec",
+                "title": "RyanCodrai/turbovec",
+                "source_type": "high_potential",
+                "source_layer": "revisit",
+                "repo_id": 1192555574,
+                "owner": "ryancodrai",
+                "name": "turbovec",
+                "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
+                "url": "https://github.com/ryancodrai/turbovec",
+                "interest_tags": [
+                  "知识检索/RAG"
+                ],
+                "domain_tags": [],
+                "tool_tags": [],
+                "mechanism_tags": [],
+                "stars_total": "17596",
+                "stars_7d": null,
+                "stars_30d": null,
+                "forks_total": 1493,
+                "watchers_total": 71,
+                "created_at": "2026-03-26T10:32:44Z",
+                "pushed_at": "2026-10-07T06:55:09Z",
+                "updated_at": "2026-12-14T23:33:50Z",
+                "homepage": "https://pypi.org/project/turbovec",
+                "topics": [
+                  "ann",
+                  "avx512",
+                  "embedding",
+                  "embeddings",
+                  "faiss",
+                  "nearest-neighbor",
+                  "neon",
+                  "python",
+                  "quant",
+                  "quantization",
+                  "rag",
+                  "rust",
+                  "simd",
+                  "turboquant",
+                  "vector-search"
+                ],
+                "latest_release_tag": "",
+                "is_revisit": true,
+                "eligible": true,
+                "throttled": false,
+                "throttle_reasons": [],
+                "days_since_last_selected": 138,
+                "window_occurrences": 1,
+                "major_update_score": 30,
+                "major_update_signals": [
+                  {
+                    "signal": "stars_total_jump",
+                    "points": 10,
+                    "detail": "总 stars 较上次增加 3095"
+                  },
+                  {
+                    "signal": "pushed_at_refresh",
+                    "points": 10,
+                    "detail": "最近代码推进较上次前进 69 天"
+                  },
+                  {
+                    "signal": "homepage_changed",
+                    "points": 6,
+                    "detail": "官网地址从 空 变为 https://pypi.org/project/turbovec"
+                  },
+                  {
+                    "signal": "multi_signal_bonus",
+                    "points": 4,
+                    "detail": "多类信号同时出现，值得重新进入候选池"
+                  }
+                ],
+                "revisit_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+                "selection_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+                "delta_stars_total": 3095,
+                "delta_stars_7d": 0,
+                "pushed_delta_days": 69,
+                "previous_state": {
+                  "last_selected_at": "2026-07-30",
+                  "selection_count": 1,
+                  "stars_total": 14501,
+                  "stars_7d": 810,
+                  "forks_total": 1284,
+                  "watchers_total": null,
+                  "pushed_at": "2026-07-30T02:38:37Z",
+                  "updated_at": "2026-07-30T02:28:18Z",
+                  "homepage": "",
+                  "latest_release_tag": "",
+                  "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+                  "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7"
+                },
+                "current_state": {
+                  "stars_total": 17596,
+                  "stars_7d": null,
+                  "forks_total": 1493,
+                  "watchers_total": 71,
+                  "pushed_at": "2026-10-07T06:55:09Z",
+                  "updated_at": "2026-12-14T23:33:50Z",
+                  "homepage": "https://pypi.org/project/turbovec",
+                  "latest_release_tag": "",
+                  "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+                  "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7",
+                  "snapshot_source": "github_api",
+                  "momentum_source": "unavailable"
+                },
+                "fetch_error": "",
+                "rank_score": 63.0,
+                "highlight_one_liner": "Rust 量化向量索引，已发 PyPI",
+                "highlight_keywords": [
+                  "TurboQuant 量",
+                  "Rust 内核 +",
+                  "AVX512/NEON"
+                ],
+                "reuse_direction": "值得借鉴的是把量化向量索引内核用 Rust 写、再用 Python 绑定直接发到 PyPI，让 RAG 检索层拿到 SIMD 加速的同时不改变现有的 Python 调用习惯。",
+                "minimal_mvp": "第一版只做单一位宽（如 int8）的 Rust 索引内核，对外暴露 add 与 search 两个 Python 接口，在 10 万条 embedding 上与 FAISS 对比召回率和查询延迟。",
+                "semantic_bonus": 3.0,
+                "ai_noise": false,
+                "ai_match_score": 4,
+                "ai_priority": "low",
+                "ai_rationale": "Rust 实现的向量索引库，只是 RAG 底层组件，与雷达关注的产品化应用方向关联较弱，且本周没有新增关注度。",
+                "value_tag": "工具可集成",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "history_repeat_fallback": true,
+                "source_label": "GitHub",
+                "heat_line": ""
+              },
+              {
+                "title": "ethanplusai/sellbird",
+                "full_name": "ethanplusai/sellbird",
+                "url": "https://github.com/ethanplusai/sellbird",
+                "source_type": "high_potential",
+                "source_layer": "discovery",
+                "repo_id": 1179388779,
+                "owner": "ethanplusai",
+                "name": "sellbird",
+                "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+                "interest_tags": [
+                  "开发者工具",
+                  "工作流自动化",
+                  "效率办公"
+                ],
+                "domain_tags": [],
+                "tool_tags": [],
+                "mechanism_tags": [],
+                "highlight_one_liner": "跑在 Claude 订阅额度上的冷邮件代理",
+                "highlight_keywords": [
+                  "冷邮件外呼",
+                  "线索挖掘",
+                  "邮箱验证",
+                  "回信跟进"
+                ],
+                "reuse_direction": "可借鉴的是把「找公司与决策人→验证邮箱→写个性化冷邮件→发送→处理回复」串成一条代理链路的编排方式，换个对象就能搬到招聘挖人、渠道招商等触达场景。",
+                "minimal_mvp": "第一版只做链路前段：按目标客户画像找出公司及决策人、验证邮箱可用性，输出一份带首封个性化邮件草稿的名单，发送与回信由人工确认后再触发。",
+                "selection_reason": "GitHub Trending 周榜显示本周新增热度约 2250；已有较强社区验证",
+                "is_revisit": false,
+                "revisit_reason": "",
+                "score": 237.625,
+                "rank_score": 85.5,
+                "stars_total": "11303",
+                "stars_7d": 2250,
+                "stars_30d": null,
+                "forks_total": 2235,
+                "watchers_total": null,
+                "created_at": "2026-03-12T01:24:50Z",
+                "pushed_at": "2026-12-12T18:29:47Z",
+                "updated_at": "2026-12-15T02:04:52Z",
+                "topics": [
+                  "ai-agent",
+                  "autonomous-agent",
+                  "claude",
+                  "claude-code",
+                  "codex",
+                  "cold-email",
+                  "email-verification",
+                  "grok",
+                  "grok-bot",
+                  "harvey",
+                  "lead-generation",
+                  "outreach",
+                  "prospecting",
+                  "python",
+                  "sales-agent",
+                  "sales-automation",
+                  "sellbird"
+                ],
+                "semantic_bonus": 23.0,
+                "ai_noise": false,
+                "ai_match_score": 9,
+                "ai_priority": "headline",
+                "ai_rationale": "开源冷邮件外呼平台，自动查找公司与决策人、验证邮箱、撰写并发送个性化邮件，并处理回复，直接对应邮件自动化与企业工作流方向，且周增热度超 2200。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_label": "GitHub",
+                "heat_line": ""
+              },
+              {
+                "id": "1337636",
+                "title": "DFIRST",
+                "name": "DFIRST",
+                "repo_name": "dfirst",
+                "summary": "One shared Claude Code agent for marketing teams",
+                "description": "Marketing isn't single-player. Your AI agent shouldn't be either. Meet Firsty, a creative AI agent powered by Claude Code, in a visual workspace your team shares. Give it your website and one sentence, and it turns your brand into ads, social posts, banners, landing pages, and short films. Firsty remembers your brand, runs on its own cloud computer, and uses 60+ AI models for images, video, text, and audio. Your team can review, edit, and guide the work together on one live board.",
+                "url": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "website_url": "https://www.producthunt.com/r/42CUSO72INVDAU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "topics": [
+                  "Design Tools",
+                  "Marketing",
+                  "Artificial Intelligence"
+                ],
+                "topic_slugs": [
+                  "design-tools",
+                  "marketing",
+                  "artificial-intelligence"
+                ],
+                "makers": [
+                  "[REDACTED]",
+                  "Greg Gracz"
+                ],
+                "votes_count": 252,
+                "comments_count": 53,
+                "featured_at": "2026-12-14T08:01:00Z",
+                "created_at": "2026-12-14T08:01:00Z",
+                "top_comments": [
+                  "<p>Hi Product Hunt, I'm Rafał, co-founder and CEO of DFIRST.</p><p></p><p>Before DFIRST I was a creative director. My job was the part of marketing that never scales: finding the idea, keeping the brand consistent across hundreds of pieces, and getting very different people to agree on one direction.</p><p></p><p>When Claude Code arrived, our team moved into it almost overnight. It could plan, write and build nearly anything. But for creative work, two things were missing.</p><p></p><p>First, it wasn't creative. Claude Code is brilliant with words and code, but it doesn't look at your brand, pick an idea, art-direct an image or cut a film. We kept leaving it to make the visuals somewhere else.</p><p></p><p>Second, it was single-player. A session lives on one laptop. Marketing doesn't: the strategist, the designer, the brand lead and the client all need to see the work, change it and say yes.</p><p></p><p>So we built DFIRST: a creative agent, and a shared space to work with it.</p><p></p><p>Firsty is that agent. It runs on Claude Code on its own cloud computer, learns your brand from one link, keeps an eye on your competitors, and makes the whole campaign: the idea, the copy, the posters, ads, landing pages and short films, with 60+ image, video and voice models. It reviews its own work before you see it.</p><p></p><p>Your team works around it on one shared board: the same Brand DNA, files and history for everyone. Comment, edit any layer, ask for changes. Nothing goes live without your OK.</p><p></p><p>Its skills come from people, not prompts. Each one is a procedure built with the most creative people we know, art directors, strategists and performance marketers, so Firsty works the way they do. There are 50+ today, from \"12 ads from a product link\" to \"Localize a campaign\", and we keep adding more.</p><p></p><p>It also works where you already are. DFIRST is an MCP server, so your brand and skills are available inside Claude Code, Claude and ChatGPT (beta).</p><p></p><p>You can start free. For Product Hunt: code PRODUCTHUNT doubles the credits on a yearly Team plan, until 16 December.</p><p></p><p>Team leads: what would your team hand to a shared creative agent first? Greg, Michał, Bartek and I are here all day.</p>",
+                  "<p>The shared-agent framing makes sense — Claude Code context usually lives on one person's machine, so the brand memory never compounds across a team. The part I'd want to understand is the edit history: when Firsty changes an asset a teammate already approved, can you see exactly what changed and roll back just that card, or is it more of a regenerate-from-scratch flow? That audit trail feels like what would make a team trust it with client-facing work.</p>",
+                  "<p>Been an angel in DFIRST from the early days. AI changes every few weeks and this team just keeps iterating and shipping. Super hard working, congrats Rafał and team, well deserved feature!</p>"
+                ],
+                "source": "Product Hunt",
+                "product_shape_score": 2.0,
+                "launch_heat_score": 13.0,
+                "interest_tags": [
+                  "开发者工具",
+                  "图像/设计生成"
+                ],
+                "domain_tags": [
+                  "营销",
+                  "品牌内容"
+                ],
+                "tool_tags": [
+                  "Claude Code",
+                  "可视化协作画布"
+                ],
+                "mechanism_tags": [
+                  "多模型聚合",
+                  "品牌记忆",
+                  "共享 agent 工作区"
+                ],
+                "author": "[REDACTED] / Greg Gracz",
+                "score": 40.4,
+                "why": "Product Hunt 当前获得 252 票、53 条评论；仍处在近期新品验证窗口",
+                "band": "爆发新品",
+                "mechanism": "可迁移的机制在于把模型从单次回答升级成持续协作代理，强调上下文记忆与多步执行。",
+                "routing_confidence": 0.22,
+                "routing_interest": "",
+                "routing_reason": "产品核心是营销创意内容的批量生成与团队共享评审画布，属于广告、社媒素材、落地页的生产工具，而不是企业流程流转自动化；虽然提到了共享 agent 与团队协作，但服务对象是创意内容产出，与“企业自动化工作流”所指的是流程割裂与人工流转低效的核心任务不匹配，也不属于法律、供应链、教育、邮件外联、任务管理等任何垂直兴趣点，因此不纳入 observation。",
+                "highlight_one_liner": "营销团队共享品牌记忆 Agent",
+                "highlight_keywords": [
+                  "品牌记忆",
+                  "共享 Agent 工作区",
+                  "多模型聚合",
+                  "可视化协作画布"
+                ],
+                "reuse_direction": "把品牌规范与语气沉淀成 Agent 的常驻记忆，让营销团队共用一个代理而不是每人各自调教提示词。",
+                "minimal_mvp": "先做一个共享工作区，把品牌语气和视觉规范写入记忆，团队成员在同一画布上生成并修改营销文案与配图。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_type": "product_hunt_high_potential",
+                "source_label": "Product Hunt",
+                "stars_total": "252",
+                "heat_line": "🔥PH 252票｜53评"
+              },
+              {
+                "id": "1352871",
+                "title": "Claude Explore",
+                "name": "Claude Explore",
+                "repo_name": "claude-explore",
+                "summary": "Find, remix, and share what people make with Claude",
+                "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop.",
+                "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "website_url": "https://www.producthunt.com/r/PQ45YCZZK4BK3E?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "topics": [
+                  "Productivity",
+                  "Artificial Intelligence",
+                  "No-Code"
+                ],
+                "topic_slugs": [
+                  "productivity",
+                  "artificial-intelligence",
+                  "no-code"
+                ],
+                "makers": [
+                  "Mike Krieger"
+                ],
+                "votes_count": 223,
+                "comments_count": 5,
+                "featured_at": "2026-12-11T08:01:00Z",
+                "created_at": "2026-12-11T08:01:00Z",
+                "top_comments": [
+                  "<p>Anthropic wants to build the next app store, complete with its own authenticated social network!</p><p></p><img src=\"https://ph-files.imgix.net/2fe49ad3-d570-45de-9531-a113b363187b.png?auto=compress,format&amp;codec=mozjpeg&amp;cs=strip\" style=\"max-width: 100%\"><p></p><p>That's right! If you're an ultra subscriber, you too can get your very own profile, just like me! 🤓</p><p></p><p><a href=\"https://claude.ai/u/chrismessina\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://claude.ai/u/chrismessina</a></p><p></p><p>Most of what people build with Claude never travels further than the person who made it. Someone builds a slick task tracker, shares the link with two teammates, and three weeks later another team rebuilds the same thing from scratch.</p><p></p><p><strong>Explore</strong> turns that private pile into a shelf everyone can browse:</p><ul><li><p><strong>Your company's page</strong> (Team &amp; Enterprise): see artifacts coworkers chose to share, and let admins pin the ones new hires should see first.</p></li><li><p><strong>A public gallery</strong>: a curated set from people at Anthropic and a handful of invited creators. You can browse it without logging in.</p></li><li><p><strong>\"Make your own\"</strong>: grab a private copy of anything you find and tell Claude what's different about your version. No code.</p></li></ul><p>It's in beta on web and desktop.</p><p></p><p><strong>A few notes: it's off by default on Enterprise, and the public page isn't available in the EU or UK.</strong></p><p></p><p>What's the first artifact you'd want to remix? 🌱</p>",
+                  "<p>With AI tools the hard part is usually keeping the results consistent, not getting a good first demo. That trade off seems like the right one for this kind of product.</p>",
+                  "<p>The remix angle is what stuck with me — most of the little apps I make in Claude die in the chat once I'm done with them. Being able to publish one and let someone else hit \"Make your own\" and get a private copy to tweak feels like the right shape for this. Curious how you think about attribution when a remix takes off — does the original stay linked?</p>"
+                ],
+                "source": "Product Hunt",
+                "product_shape_score": 2.0,
+                "launch_heat_score": 9.625,
+                "interest_tags": [
+                  "效率办公"
+                ],
+                "domain_tags": [
+                  "生产力",
+                  "无代码"
+                ],
+                "tool_tags": [
+                  "Claude",
+                  "Artifacts",
+                  "Mini-apps"
+                ],
+                "mechanism_tags": [
+                  "浏览共享",
+                  "一键复制",
+                  "复用改造"
+                ],
+                "author": "Mike Krieger",
+                "score": 29.463,
+                "why": "Product Hunt 当前获得 223 票、5 条评论；仍处在近期新品验证窗口",
+                "band": "爆发新品",
+                "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+                "routing_confidence": 0.18,
+                "routing_interest": "",
+                "routing_reason": "Claude Explore 是 Claude artifacts 的公共/企业画廊与复用入口，核心是发现、混搭和分享用户用 Claude 生成的小应用，属于泛用型 AI 创作分享平台。它不服务任一给定垂直兴趣点的核心任务；虽然展示 AI 应用场景，但不是场景数据库或场景分析工具，因此不应硬分配到“AI 应用场景 / 数据”。",
+                "highlight_one_liner": "Claude 作品浏览，一键复制改造",
+                "highlight_keywords": [
+                  "一键复制改造",
+                  "作品浏览共享",
+                  "Mini-app 复用",
+                  "无代码产物"
+                ],
+                "reuse_direction": "把用户用 Claude 做出来的 Artifacts 汇总成可浏览的作品流，每条作品自带可复制的原始输入，让别人直接基于成品做二次改造。",
+                "minimal_mvp": "先做单页作品流：每条只展示成品预览、一句用途说明和复制按钮，用户复制原始输入后能直接贴回 Claude 重跑。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_type": "product_hunt_high_potential",
+                "source_label": "Product Hunt",
+                "stars_total": "223",
+                "heat_line": "🔥PH 223票｜5评"
+              },
+              {
+                "id": "1350573",
+                "title": "Nano Banana 3",
+                "name": "Nano Banana 3",
+                "repo_name": "nano-banana-3-6",
+                "summary": "Google's image model with 8K output, transparency and layers",
+                "description": "Nano Banana 3 is Google's newest image generation and editing model, and Google calls it its best and most precise yet. It adds native alpha transparency for real transparent PNGs, layer decomposition that splits a flat image into 3 to 6 layers, and object segmentation that pulls objects onto transparent backgrounds. It also brings layered, editable SVG output, hard mask based editing and output up to 8K. Try it in the Gemini app or Google AI Studio, or build with it in the Gemini API.",
+                "url": "https://www.producthunt.com/products/nano-banana-3-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "website_url": "https://www.producthunt.com/r/6CSJAOIIPHAU6L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "topics": [
+                  "Design Tools",
+                  "Artificial Intelligence",
+                  "Photo editing"
+                ],
+                "topic_slugs": [
+                  "design-tools",
+                  "artificial-intelligence",
+                  "photo-editing"
+                ],
+                "makers": [
+                  "[REDACTED]",
+                  "Ammaar Reshi"
+                ],
+                "votes_count": 172,
+                "comments_count": 5,
+                "featured_at": "2026-12-09T08:01:00Z",
+                "created_at": "2026-12-09T08:01:00Z",
+                "top_comments": [
+                  "<p>Hey PH community 👋</p><p></p><p>Excited to hunt Nano Banana 3 today.</p><p></p><p>Google just introduced Nano Banana 3, and they call it their best and most precise image model yet. What stands out is that it turns image generation into a real editing workflow, so you can pick out a single object, split a flat image into layers and make the background transparent without starting over. Google posted the official announcement on X here.</p><p></p><p>Here's some examples from the community:</p><p><a href=\"https://x.com/abhinavflac/status/2130343336481599761\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://x.com/abhinavflac/status/2130343336481599761</a></p><p><a href=\"https://x.com/chetaslua/status/2130344335061454889\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://x.com/chetaslua/status/2130344335061454889</a></p><p>Layer decomposition is the part I'm most excited about. It breaks any image into separate background, object and text layers and fills in what was hidden behind each piece, so you can change a poster headline or move a product without touching the rest of the layout.</p><p></p><p>Transparent backgrounds are the one I'd test first. You can generate clean stickers, icons and assets on a real transparent PNG, or pull a subject straight out of a photo you already have.</p><p>Output up to 8K is a big jump for print and production work, and you can also recolor an object with an exact hex code or restyle text just by naming a font.</p><p></p><p>You can try it in Google AI Studio right now: <a href=\"https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://aistudio.google.com/prompts/new_chat?model=gemini-nano-banana-3</a></p><p></p><p>Give it a spin and let the team know what you create with Nano Banana 3 🚀</p><p></p><p>PS: Tagging @logankilpatrick and @ammaar if you're here for any additional comments/ thoughts.</p>",
+                  "<p>What I like here is \"it also brings layered, editable SVG output, hard mask based editing and output u\". Small choices like that usually matter more than a long feature list.</p>",
+                  "<p>\"Google's image model with 8K output, transparency and layers\" explains the idea well. A real example of the output on the page would help people judge the AI part quickly.</p>"
+                ],
+                "source": "Product Hunt",
+                "product_shape_score": 4.0,
+                "launch_heat_score": 8.505,
+                "interest_tags": [
+                  "图像/设计生成"
+                ],
+                "domain_tags": [
+                  "设计工具",
+                  "图像生成"
+                ],
+                "tool_tags": [
+                  "图像编辑模型",
+                  "Gemini API"
+                ],
+                "mechanism_tags": [
+                  "图层分解",
+                  "透明通道输出",
+                  "对象分割"
+                ],
+                "author": "[REDACTED] / Ammaar Reshi",
+                "score": 27.861,
+                "why": "Product Hunt 当前获得 172 票、5 条评论；仍处在近期新品验证窗口；产品形态已经比较完整",
+                "band": "爆发新品",
+                "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+                "routing_confidence": 0.9,
+                "routing_interest": "",
+                "routing_reason": "这是 Google 的图像生成/编辑基础模型，核心任务是图像生产与编辑（透明 PNG、图层拆分、分割、8K 输出），属于通用视觉生成能力，与法律、供应链、教育、邮件、旅行、财务等任何兴趣点的核心用户任务都不对应。列表中虽有“AI 应用场景/数据”等泛化条目，但该产品并非场景数据整理或分析工具，仅凭 image/model 等单词不构成纳入理由，因此不进入 observation。",
+                "highlight_one_liner": "8K 出图带图层和透明通道",
+                "highlight_keywords": [
+                  "图层分解",
+                  "透明通道",
+                  "8K 输出",
+                  "对象分割"
+                ],
+                "reuse_direction": "值得把「生成即分层」的机制迁移到设计稿生成与改稿流程里，让模型输出可直接编辑的图层与透明素材，而不是一张扁平图。",
+                "minimal_mvp": "第一版先做单张图生成后自动拆出前景对象与透明背景，导出为带独立图层的文件供设计工具二次编辑。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_type": "product_hunt_high_potential",
+                "source_label": "Product Hunt",
+                "stars_total": "172",
+                "heat_line": "🔥PH 172票｜5评"
+              }
+            ]
+          },
+          {
+            "key": "potential",
+            "title": "潜力样本",
+            "description": "来自长尾观察或较早期验证阶段，但方向和切口值得继续跟踪。",
+            "empty_text": "今日暂无新增潜力样本。",
+            "items": [
+              {
+                "title": "YanQuan-dozzy/Boss-Claw",
+                "url": "https://github.com/YanQuan-dozzy/Boss-Claw",
+                "website_url": "",
+                "summary": "",
+                "description": "",
+                "source_label": "GitHub",
+                "heat_line": "🌟111",
+                "stars_total": "111",
+                "tags": [
+                  "简历优化助手",
+                  "桌面工作台",
+                  "法律科技"
+                ],
+                "interest_tags": [
+                  "简历优化助手",
+                  "桌面工作台",
+                  "法律科技"
+                ],
+                "tool_tags": [],
+                "mechanism_tags": [],
+                "highlight_one_liner": "本地 AI 求职投递桌面助手",
+                "reuse_direction": "把「简历优化助手 / 桌面工作台」封装成更明确的岗位或任务入口",
+                "minimal_mvp": "先做一个面向 简历优化助手 的轻量单任务工具",
+                "source_type": "observation_product",
+                "highlight_keywords": [
+                  "简历优化助手",
+                  "桌面工作台",
+                  "法律科技"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "idea_items": [
+      {
+        "title": "AI 任务管理",
+        "need_line": "用户需要一套可靠的任务管理系统来承接日常执行，但现有工具提醒不可靠、各产品问题分散，难以形成统一闭环。",
+        "status_line": "主流仍是按 GTD 自建项目目录并用透视筛选驱动执行，也有人把任务接入 AI 工具链，如 Feishu-MCP 让 Cursor、Claude Code 调用飞书任务，vococo 支持语音派活加定时任务。",
+        "direction_line": "值得跟踪的是把任务入口前移到语音或对话直接派活，并让任务系统通过 MCP 等协议被现有 AI 编码与助理工具调用，配合执行前权限闸和定时触发，而非再做一个独立清单 App。",
+        "source_urls": [
+          "https://zhuanlan.zhihu.com/p/2031709592678291398",
+          "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+        ],
+        "source_platforms": [],
+        "tags": [
+          "AI 任务管理"
+        ]
+      },
+      {
+        "title": "AI 面试官",
+        "need_line": "求职者拿到具体岗位 JD 后，需要把简历和项目素材整理成经得起追问的面试讲稿并完成逐题模拟，而不是在视频面试里照着实时生成的答案读。",
+        "status_line": "社媒流行监听转录面试问题、实时生成答案的辅助 App，招聘方靠读稿感、常识矛盾和断线反推；GitHub 上则有 Claude Skill 按岗位从个人项目库生成定制简历、面试讲稿和模拟面试。",
+        "direction_line": "值得跟踪的是把模拟面试做成按简历与岗位 JD 生成追问链的压力测试，标出答案与项目素材对不上的地方，同时服务候选人自测与招聘方核验。",
+        "source_urls": [
+          "https://zhuanlan.zhihu.com/p/1893251682466501414"
+        ],
+        "source_platforms": [],
+        "tags": [
+          "AI 面试官"
+        ]
+      },
+      {
+        "title": "邮件自动化工具",
+        "need_line": "用户需要持续跟进大量客户邮件，但难以判断何时该催、怎么催才不引起反感。",
+        "status_line": "目前主要靠人工维护多张邮件跟进表按自己节奏手动群发，并配合邮箱黑名单检测、有效性验证等零散工具。",
+        "direction_line": "值得跟踪的是把「客户未回复」本身作为触发条件，自动判定跟进阶段、生成差异化话术，并约束催单频率与送达率的产品化方向。",
+        "source_urls": [
+          "https://zhuanlan.zhihu.com/p/1940813943007322827",
+          "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+        ],
+        "source_platforms": [],
+        "tags": [
+          "邮件自动化工具"
+        ]
+      }
+    ],
+    "interest_sections": [
+      {
+        "title": "AI 任务管理",
+        "summary": "这一组信号主要来自 zhihu、GitHub，核心观察是：任务管理的痛点已从“记不下来”转向“提醒不可信、入口太远、工具自身变重”，而解法正在从独立 GTD 应用转为被 AI 工具调用、由语音或对话直接派活的轻量任务层。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/2031709592678291398",
+              "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "现在主流做法仍是按 GTD 自建项目目录，再用透视筛选来驱动执行；也有把任务接进 AI 工具链的尝试，例如 Feishu-MCP 把飞书任务开放给 Cursor、Claude Code 调用，vococo 用语音派活并配定时任务，同时知乎上对 Google Task、滴答清单等的抱怨集中在“各有各的问题”、提醒不可靠。",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/2031709592678291398",
+              "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是把任务入口从“打开应用手动录入”前移到语音或对话直接派活，并让任务系统以 MCP 这类协议被现有 AI 编码与助理工具调用，配上执行前的权限闸和定时触发，而不是再做一个独立清单 App。",
+            "source": "synthesis",
+            "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/2031709592678291398",
+              "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "chjm-ai/vococo",
+            "url": "https://github.com/chjm-ai/vococo",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟42",
+            "stars_total": "42",
+            "tags": [
+              "AI 任务管理"
+            ],
+            "interest_tags": [
+              "AI 任务管理"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "AI 语音派活与任务管理助理",
+            "reuse_direction": "把「AI 任务管理」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 AI 任务管理 的轻量单任务工具"
+          },
+          {
+            "title": "cso1z/Feishu-MCP",
+            "url": "https://github.com/cso1z/Feishu-MCP",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟753",
+            "stars_total": "753",
+            "tags": [
+              "AI 任务管理",
+              "开发者工具"
+            ],
+            "interest_tags": [
+              "AI 任务管理",
+              "开发者工具"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "飞书文档与任务管理 MCP 工具",
+            "reuse_direction": "把「AI 任务管理 / 开发者工具」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 AI 任务管理 的轻量单任务工具"
+          }
+        ]
+      },
+      {
+        "title": "AI 面试官",
+        "summary": "这一组信号主要来自 zhihu、GitHub，核心观察是AI面试辅助正从模拟练习滑向实时读稿，缺的是能追问并校验答案一致性的面试官能力。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "求职者拿到具体岗位JD后，需要把简历和项目素材整理成经得起追问的面试讲稿并完成逐题模拟，而不是在视频面试里照着实时生成的答案读",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/1893251682466501414",
+            "source_labels": [
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1893251682466501414"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "现状是社媒上流行监听转录面试官问题、实时生成答案的辅助App，招聘方靠读稿感、常识矛盾和断线来反推；GitHub上则有Claude Skill按岗位从个人项目库生成定制简历、面试讲稿和模拟面试。",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/1893251682466501414",
+            "source_labels": [
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1893251682466501414"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是把模拟面试做成按简历与岗位JD生成追问链的压力测试，标出答案和项目素材对不上的地方，同时服务候选人自测与招聘方核验，而不是继续做实时提词。",
+            "source": "synthesis",
+            "url": "https://zhuanlan.zhihu.com/p/1893251682466501414",
+            "source_labels": [
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1893251682466501414"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "spontaneousai/job-hunt-copilot",
+            "url": "https://github.com/spontaneousai/job-hunt-copilot",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟281",
+            "stars_total": "281",
+            "tags": [
+              "AI 面试官",
+              "工作流自动化"
+            ],
+            "interest_tags": [
+              "AI 面试官",
+              "工作流自动化"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "AI 求职定制简历与面试稿生成",
+            "reuse_direction": "把「AI 面试官 / 工作流自动化」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先围绕“求职者拿到具体岗位JD后，需要把简历和项目素材整理成经得起追问的面试讲稿并完成逐题模拟，而不是在视频面试里照着实时生成的答案读”做单任务 MVP，优先打通输入、执行和结果回传"
+          }
+        ]
+      },
+      {
+        "title": "邮件自动化工具",
+        "summary": "这一组信号主要来自 zhihu、GitHub、Product Hunt，核心观察是邮件自动化的真实需求集中在「发出去之后客户不回怎么办」的跟进节奏与送达保障，而非起草邮件本身。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1940813943007322827",
+              "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "目前主要靠人工维护的「12个邮件跟进表」按自己的节奏手动群发，并配合邮箱/IP 黑名单检测、邮箱有效性验证等零散小工具；GitHub 上已出现 agent 间邮件协调层的工程尝试，Product Hunt 的 Weaver 在验证主动式邮件 agent 的完整产品形态。",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1940813943007322827",
+              "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是把「客户未回复」本身作为触发条件，自动判定跟进阶段、生成差异化话术，并约束催单频率和送达率的方向，而不是再加一个通用写信助手。",
+            "source": "synthesis",
+            "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1940813943007322827",
+              "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "Dicklesworthstone/mcp_agent_mail",
+            "url": "https://github.com/Dicklesworthstone/mcp_agent_mail",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟2252",
+            "stars_total": "2252",
+            "tags": [
+              "邮件自动化工具",
+              "开发者工具",
+              "知识检索/RAG"
+            ],
+            "interest_tags": [
+              "邮件自动化工具",
+              "开发者工具",
+              "知识检索/RAG"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "AI编码代理异步协调层",
+            "reuse_direction": "把「邮件自动化工具 / 开发者工具」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 邮件自动化工具 的轻量单任务工具"
+          }
+        ]
+      },
+      {
+        "title": "AI 应用场景 / 数据",
+        "summary": "这一组信号主要来自 zhihu，核心观察是产品经理对 AI 的诉求正从“代写文档”转向“帮自己想透业务”，但现有做法仍是用图卡和 PRD 模板做人工补全。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://www.zhihu.com/question/434359838/answer/2075712100719138782 ｜ https://zhuanlan.zhihu.com/p/609160954",
+            "source_labels": [
+              "知乎",
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://www.zhihu.com/question/434359838/answer/2075712100719138782",
+              "https://zhuanlan.zhihu.com/p/609160954"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "当前大家普遍让 AI 十分钟搭出 PRD 骨架再人工补肉，业务梳理仍靠流程图、结构图、架构图配合 Xmind 等工具向业务、研发、测试对齐。",
+            "source": "social",
+            "url": "https://www.zhihu.com/question/434359838/answer/2075712100719138782 ｜ https://zhuanlan.zhihu.com/p/609160954",
+            "source_labels": [
+              "知乎",
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://www.zhihu.com/question/434359838/answer/2075712100719138782",
+              "https://zhuanlan.zhihu.com/p/609160954"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是能围绕具体业务约束反向追问、逼出关键假设和异常分支的 AI 梳理助手，而非一键生成 PRD 的模板工具。",
+            "source": "synthesis",
+            "url": "https://www.zhihu.com/question/434359838/answer/2075712100719138782 ｜ https://zhuanlan.zhihu.com/p/609160954",
+            "source_labels": [
+              "知乎",
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://www.zhihu.com/question/434359838/answer/2075712100719138782",
+              "https://zhuanlan.zhihu.com/p/609160954"
+            ]
+          }
+        ],
+        "product_items": []
+      }
+    ],
+    "vendor_news_items": [
+      {
+        "title": "Mistral SDK python - v3.5.0 - 2026-10-25 19:52:34 发布",
+        "url": "https://github.com/mistralai/client-python/releases/tag/v3.5.0",
+        "source_name": "Mistral SDK Releases",
+        "source_url": "https://github.com/mistralai/client-python/releases",
+        "published_at": "2026-11-23T17:39:55Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "# Generated by Speakeasy CLI ## 2026-10-25 19:48:15 ### API changes #### Schema changes - Added response enum value `max` across beta conversations, beta agents (10 operations). - Added request enum value `max` across beta conversations, beta agents, chat, agents (7 operations). ### Changes Based on: - OpenAPI Doc - Speakeasy CLI 1.796.4 (2.935.1) https://github.com/speakeasy-api/speakeasy ### Generated - [python v3.5.0] . ### Releases - [PyPI v3.5.0] https://pypi.org/project/mistralai/3.5.0 - . Publishing Completed",
+        "summary": "Mistral 发布 Python SDK v3.5.0，在 beta conversations、beta agents、chat、agents 等接口的请求与响应枚举中新增 `max` 取值。",
+        "impact_points": [
+          "Mistral AI 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。",
+          "这类更新会优先影响 Agent 与工作流型应用的执行方式和稳定性。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。",
+          "关注它是否能减少多步任务中的人工接管频率。"
+        ],
+        "vendor_tags": [
+          "Mistral AI"
+        ],
+        "mechanism_tags": [
+          "Agent",
+          "API"
+        ],
+        "categories": [
+          "Release",
+          "SDK",
+          "API"
+        ],
+        "impact_score": 74,
+        "age_days": 22,
+        "summary_short": "Mistral 发布 Python SDK v3.5.0",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+        "source_name": "AWS Machine Learning Blog",
+        "source_url": "https://aws.amazon.com/blogs/machine-learning/",
+        "published_at": "2026-12-11T16:12:47Z",
+        "event_type": "model_launch",
+        "raw_summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+        "summary": "AWS 在 Amazon Bedrock 上推出预览版 Claude Managed Agents，由 Anthropic 的托管智能体循环作为 AWS 服务运行，模型调用走账户内 IAM 角色，工具在用户可控环境中执行，并通过 AgentCore Gateway 访问私有系统。",
+        "impact_points": [
+          "AWS / Bedrock 发布新模型后，相关应用的能力上限和产品包装空间会立刻变化。",
+          "这类更新会优先影响 Agent 与工作流型应用的执行方式和稳定性。"
+        ],
+        "watch_items": [
+          "关注新模型是否真的在关键场景里带来更稳定的结果与更好的成本结构。",
+          "关注它是否能减少多步任务中的人工接管频率。"
+        ],
+        "vendor_tags": [
+          "AWS",
+          "Bedrock"
+        ],
+        "mechanism_tags": [
+          "Agent"
+        ],
+        "categories": [
+          "Amazon Bedrock",
+          "Announcements",
+          "Intermediate (200)"
+        ],
+        "impact_score": 72,
+        "age_days": 4,
+        "summary_short": "AWS 上线 Bedrock 预览版 Claude 托管智能体",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
+        "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+        "source_name": "Microsoft Azure Blog",
+        "source_url": "https://azure.microsoft.com/en-us/blog/",
+        "published_at": "2026-11-17T18:35:00Z",
+        "event_type": "model_launch",
+        "raw_summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’re fundamentally improving agent speed, security, and unit economics. The post Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations appeared first on Microsoft Azure Blog .",
+        "summary": "微软在 Ignite 2026 发布 Azure Catalyst 智能体现代化方案及新 AI 基础设施创新，涵盖隔离执行、网络、上下文管理与推理效率等栈级能力。",
+        "impact_points": [
+          "Microsoft / Azure AI 发布新模型后，相关应用的能力上限和产品包装空间会立刻变化。",
+          "这类更新会优先影响 Agent 与工作流型应用的执行方式和稳定性。"
+        ],
+        "watch_items": [
+          "关注新模型是否真的在关键场景里带来更稳定的结果与更好的成本结构。",
+          "关注它是否能减少多步任务中的人工接管频率。"
+        ],
+        "vendor_tags": [
+          "Microsoft",
+          "Azure AI"
+        ],
+        "mechanism_tags": [
+          "Agent"
+        ],
+        "categories": [
+          "AI + machine learning",
+          "Compute",
+          "Containers",
+          "DevOps",
+          "Hybrid + multicloud",
+          "Microsoft Ignite"
+        ],
+        "impact_score": 72,
+        "age_days": 28,
+        "summary_short": "微软发布 Azure Catalyst 智能体方案",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "source_name": "OpenAI News",
+        "source_url": "https://openai.com/news/",
+        "published_at": "2026-12-11T19:00:00Z",
+        "event_type": "model_launch",
+        "raw_summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "summary": "OpenAI 发布新旗舰模型 GPT‑6.3 Astra，定位用于处理高难度任务。",
+        "impact_points": [
+          "OpenAI 发布新模型后，相关应用的能力上限和产品包装空间会立刻变化。"
+        ],
+        "watch_items": [
+          "关注新模型是否真的在关键场景里带来更稳定的结果与更好的成本结构。"
+        ],
+        "vendor_tags": [
+          "OpenAI"
+        ],
+        "mechanism_tags": [],
+        "categories": [
+          "Product"
+        ],
+        "impact_score": 66,
+        "age_days": 4,
+        "summary_short": "OpenAI 发布旗舰模型 GPT‑6.3 Astra",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Google Gen AI SDK v3.8.0 发布",
+        "url": "https://github.com/googleapis/python-genai/releases/tag/v3.8.0",
+        "source_name": "Google Gemini SDK Releases",
+        "source_url": "https://github.com/googleapis/python-genai/releases",
+        "published_at": "2026-12-08T02:53:29Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "## [3.8.0](https://github.com/googleapis/python-genai/compare/v3.7.0...v3.8.0) (2026-12-08) ### Features * Add `ImageConfig.background`, `ImageConfig.task` and `Part.image_metadata` ([8b2a15a](https://github.com/googleapis/python-genai/commit/8b2a15a861bd33bfc186309cca4c417c800c8a6e)) * Add image config, metadata, and citation fields to Interactions API ([fd02881](https://github.com/googleapis/python-genai/commit/fd02881cac7de2ff3ab361d24070be8983c42e25)) * Retry HTTP 529 by default; 529 is raised as a server error, and 429 is still retried (this feature will be ready after Jan 15 2027) ([64da085](https://github.com/googleapis/python-genai/commit/64da085b30118872b95e840de9b870ace481f228)) ### Bug Fixes * Expose service_tier on GenerateContentResponseUsageMetadata ([d4c3c9e](https://github.com/googleapis/python-genai/commit/d4c3c9efa278a0022392baf8386b0a0e4dec5125)) * Preserve Candidate.finishMessage in Gemini Developer API responses ([61afc27](https://github.com/googleapis/python-genai/commit/61afc2719e6c42cde1477b8f37421c030eca8ec0)) ### Documentation * Document index fields on StepStart, StepDelta, and StepStop ([f274359](https://github.com/googleapis/python-genai/commit/f2743590e4f5f6dd4f56677b265e0da1fcdbdcae)) * Fix syntax errors in README.md from_uri examples ([ff42b52](https://github.com/googleapis/python-genai/commit/ff42b525b69cf48a5dcccb45d8ade9a3f3296729))",
+        "summary": "Google 发布 Python Gen AI SDK v3.8.0，为 Interactions API 新增图像配置、元数据和引用字段，并暴露 GenerateContentResponseUsageMetadata 的 service_tier、修复 finishMessage 保留问题。",
+        "impact_points": [
+          "Google / Gemini 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。",
+          "多模态能力增强后，内容生成、理解和输入方式会有新的产品机会。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。",
+          "关注多模态能力是否已经足够稳定到可以进入产品主链路。"
+        ],
+        "vendor_tags": [
+          "Google",
+          "Gemini"
+        ],
+        "mechanism_tags": [
+          "Multimodal",
+          "API"
+        ],
+        "categories": [
+          "Release",
+          "SDK",
+          "API"
+        ],
+        "impact_score": 66,
+        "age_days": 7,
+        "summary_short": "Google 发布 Gen AI SDK v3.8.0",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "GLM-5.4 模型 API 上线",
+        "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4",
+        "source_name": "智谱新功能发布",
+        "source_url": "https://docs.bigmodel.cn/cn/update/new-releases",
+        "published_at": "2026-12-02T00:00:00Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "💬 GLM-5.4 支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入 原生支持图像、视频、文件多模态输入，1M 上下文，最大输出 128K 标准API 端点默认开启保留式思考（ thinking.clear_thinking 默认 false ），其余协议与 GLM-5.3 保持一致",
+        "summary": "智谱上线 GLM-5.4 模型 API，支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入，原生支持图像、视频、文件多模态输入，上下文 1M、最大输出 128K，标准 API 端点默认开启保留式思考。",
+        "impact_points": [
+          "智谱 / GLM 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。"
+        ],
+        "vendor_tags": [
+          "智谱",
+          "GLM"
+        ],
+        "mechanism_tags": [
+          "API"
+        ],
+        "categories": [
+          "Release"
+        ],
+        "impact_score": 66,
+        "age_days": 13,
+        "summary_short": "智谱上线 GLM-5.4 模型 API",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+        "source_name": "NVIDIA Technical Blog",
+        "source_url": "https://developer.nvidia.com/blog/",
+        "published_at": "2026-12-14T17:00:00Z",
+        "event_type": "capability_upgrade",
+        "raw_summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+        "summary": "NVIDIA 技术博客发布一种用编码智能体配合 cuOpt 发现可复用混合整数规划（MIP）算法的方法。",
+        "impact_points": [
+          "NVIDIA 对关键能力的升级可能改变某类产品的可行交互方式。",
+          "这类更新会优先影响 Agent 与工作流型应用的执行方式和稳定性。"
+        ],
+        "watch_items": [
+          "关注它是否能减少多步任务中的人工接管频率。"
+        ],
+        "vendor_tags": [
+          "NVIDIA"
+        ],
+        "mechanism_tags": [
+          "Agent"
+        ],
+        "categories": [],
+        "impact_score": 58,
+        "age_days": 1,
+        "summary_short": "NVIDIA 发布 cuOpt 编码智能体发现 MIP 算法方法",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      }
+    ],
+    "ai_news_items": [
+      {
+        "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+        "url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+        "source_name": "DeepSeek：API 更新日志",
+        "source_url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+        "published_at": "2026-12-14 00:00",
+        "event_type": "aihot_news",
+        "raw_summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+        "summary": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+        "vendor_tags": [
+          "DeepSeek：API 更新日志"
+        ],
+        "categories": [
+          "模型发布/更新"
+        ],
+        "aihot_category": "ai-models",
+        "aihot_section_label": "模型发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "DeepSeek 发布 DeepSeek-V4.1-Flash-…",
+        "impact_score": 0
+      },
+      {
+        "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+        "url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+        "source_name": "X：可灵 Kling AI (@Kling_ai)",
+        "source_url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+        "published_at": "2026-12-14 23:01",
+        "event_type": "aihot_news",
+        "raw_summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+        "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+        "vendor_tags": [
+          "X：可灵 Kling AI (@Kling_ai)"
+        ],
+        "categories": [
+          "模型发布/更新"
+        ],
+        "aihot_category": "ai-models",
+        "aihot_section_label": "模型发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "可灵（Kling）发布 Kling 4.5 Preview，向订…",
+        "impact_score": 0
+      },
+      {
+        "title": "Suno 发布 v6.1 和 v6.1-wild 音乐模型",
+        "url": "https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37",
+        "source_name": "Suno：Blog（网页）",
+        "source_url": "https://aihot.news/items/ev9g69z9olqfe5llgm7rdbn37",
+        "published_at": "2026-12-15 00:53",
+        "event_type": "aihot_news",
+        "raw_summary": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild，两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。v6.1 针对社区反馈改进了长歌曲的保真度和人声清晰度，减少 stem 串音，更好地遵循长提示词、MIDI 条件输入和括号中的 production cues；v6.1-wild 则在器乐、音色和旋律上变化更多，更适合边缘曲风。",
+        "summary": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild，两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。v6.1 针对社区反馈改进了长歌曲的保真度和人声清晰度，减少 stem 串音，更好地遵循长提示词、MIDI 条件输入和括号中的 production cues；v6.1-wild 则在器乐、音色和旋律上变化更多，更适合边缘曲风。",
+        "vendor_tags": [
+          "Suno：Blog（网页）"
+        ],
+        "categories": [
+          "模型发布/更新"
+        ],
+        "aihot_category": "ai-models",
+        "aihot_section_label": "模型发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大…",
+        "impact_score": 0
+      },
+      {
+        "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+        "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+        "source_name": "OpenAI 官网动态",
+        "source_url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+        "published_at": "2026-12-15 02:00",
+        "event_type": "aihot_news",
+        "raw_summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+        "summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+        "vendor_tags": [
+          "OpenAI 官网动态"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "OpenAI 推出 Skydive，一个内置于 macOS Ch…",
+        "impact_score": 0
+      },
+      {
+        "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+        "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+        "source_name": "X：Gemini (@GeminiApp)",
+        "source_url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+        "published_at": "2026-12-15 01:04",
+        "event_type": "aihot_news",
+        "raw_summary": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+        "summary": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+        "vendor_tags": [
+          "X：Gemini (@GeminiApp)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Google Gemini 宣布新的智能体功能开始推出：支持单一…",
+        "impact_score": 0
+      },
+      {
+        "title": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+        "url": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+        "source_name": "X：ChatGPT (@ChatGPT)",
+        "source_url": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+        "published_at": "2026-12-15 02:03",
+        "event_type": "aihot_news",
+        "raw_summary": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
+        "summary": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
+        "vendor_tags": [
+          "X：ChatGPT (@ChatGPT)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "ChatGPT 官方宣布 Chat 与 Work 合并为一个简化…",
+        "impact_score": 0
+      },
+      {
+        "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+        "url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+        "source_name": "X：Google (@Google)",
+        "source_url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+        "published_at": "2026-12-15 01:10",
+        "event_type": "aihot_news",
+        "raw_summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+        "summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+        "vendor_tags": [
+          "X：Google (@Google)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Google 宣布在 Android 和 iOS 的 Gemin…",
+        "impact_score": 0
+      },
+      {
+        "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+        "url": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+        "source_name": "Claude：Blog（网页）",
+        "source_url": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+        "published_at": "2026-12-14 08:00",
+        "event_type": "aihot_news",
+        "raw_summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+        "summary": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+        "vendor_tags": [
+          "Claude：Blog（网页）"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Claude 推出 beta 版主屏小组件功能，用户用自然语言描…",
+        "impact_score": 0
+      },
+      {
+        "title": "Gemini 应用上线 Agent 优先的新体验",
+        "url": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+        "source_name": "X：Logan Kilpatrick (@OfficialLoganK)",
+        "source_url": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+        "published_at": "2026-12-15 01:34",
+        "event_type": "aihot_news",
+        "raw_summary": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
+        "summary": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
+        "vendor_tags": [
+          "X：Logan Kilpatrick (@OfficialLoganK)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Logan Kilpatrick 宣布 Gemini 应用上线全…",
+        "impact_score": 0
+      },
+      {
+        "title": "Grok Bot 新增应用构建与部署能力，内置托管、数据库和用户登录",
+        "url": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
+        "source_name": "X：Grok Bot (@bot)",
+        "source_url": "https://aihot.news/items/dxbp8fpzkmsfsjygj5wwse77x",
+        "published_at": "2026-12-15 05:02",
+        "event_type": "aihot_news",
+        "raw_summary": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。",
+        "summary": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和用户登录均内置其中。发布内容以一条演示视频展示该能力。",
+        "vendor_tags": [
+          "X：Grok Bot (@bot)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Grok Bot 官方宣布现在可以构建并部署应用，托管、数据库和…",
+        "impact_score": 0
+      },
+      {
+        "title": "Modal 发布 Windows Sandboxes 公测",
+        "url": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
+        "source_name": "Modal 官方工程博客（RSS）",
+        "source_url": "https://aihot.news/items/smjrtakw0zn4pt8hbr0w6t9m7",
+        "published_at": "2026-12-14 00:00",
+        "event_type": "aihot_news",
+        "raw_summary": "Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。",
+        "summary": "Modal 推出 Windows Sandboxes 公测，提供带完整许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API。",
+        "vendor_tags": [
+          "Modal 官方工程博客（RSS）"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "Modal 推出 Windows Sandboxes 公测，提供…",
+        "impact_score": 0
+      },
+      {
+        "title": "ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+        "url": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+        "source_name": "X：ChatGPT (@ChatGPT)",
+        "source_url": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+        "published_at": "2026-12-15 02:03",
+        "event_type": "aihot_news",
+        "raw_summary": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。",
+        "summary": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。",
+        "vendor_tags": [
+          "X：ChatGPT (@ChatGPT)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用…",
+        "impact_score": 0
+      },
+      {
+        "title": "OpenAI 的 Chat 与 Work 本周合并，GPT-6.3 Astra 进入 Chat",
+        "url": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay",
+        "source_name": "X：Tibo (@thsottiaux)",
+        "source_url": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay",
+        "published_at": "2026-12-15 02:16",
+        "event_type": "aihot_news",
+        "raw_summary": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。",
+        "summary": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周合并，并感谢早期试用者的反馈。合并同时意味着 GPT-6.3 Astra 将进入 Chat，作者还在询问下一步应简化什么。",
+        "vendor_tags": [
+          "X：Tibo (@thsottiaux)"
+        ],
+        "categories": [
+          "产品发布/更新"
+        ],
+        "aihot_category": "ai-products",
+        "aihot_section_label": "产品发布/更新",
+        "aihot_backfill": false,
+        "summary_short": "OpenAI 员工 Tibo 宣布 Chat 与 Work 本周…",
+        "impact_score": 0
+      },
+      {
+        "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+        "url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+        "source_name": "404 Media（RSS）",
+        "source_url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+        "published_at": "2026-12-14 23:51",
+        "event_type": "aihot_news",
+        "raw_summary": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+        "summary": "newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+        "vendor_tags": [
+          "404 Media（RSS）"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "newly unsealed 法庭文件显示，Meta 在 Ant…",
+        "impact_score": 0
+      },
+      {
+        "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+        "url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+        "source_name": "IT之家·人工智能",
+        "source_url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+        "published_at": "2026-12-15 07:16",
+        "event_type": "aihot_news",
+        "raw_summary": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。",
+        "summary": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。",
+        "vendor_tags": [
+          "IT之家·人工智能"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 A…",
+        "impact_score": 0
+      },
+      {
+        "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+        "url": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+        "source_name": "X：Rohan Paul (@rohanpaul_ai)",
+        "source_url": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+        "published_at": "2026-12-14 08:16",
+        "event_type": "aihot_news",
+        "raw_summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+        "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+        "vendor_tags": [
+          "X：Rohan Paul (@rohanpaul_ai)"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "Rohan Paul 转发 @willdepue 的 Check…",
+        "impact_score": 0
+      },
+      {
+        "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能",
+        "url": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0",
+        "source_name": "404 Media（RSS）",
+        "source_url": "https://aihot.news/items/iffidgp9tsro7uf1400nq0kl0",
+        "published_at": "2026-12-15 05:28",
+        "event_type": "aihot_news",
+        "raw_summary": "Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能，二者将留在开发者与公测版本中继续打磨。",
+        "summary": "Apple 宣布推迟 Apple Watch 的 Live Rewind 和 Siri Recap 两项 AI 听音功能，二者将留在开发者与公测版本中继续打磨。",
+        "vendor_tags": [
+          "404 Media（RSS）"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "Apple 宣布推迟 Apple Watch 的 Live Re…",
+        "impact_score": 0
+      },
+      {
+        "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查",
+        "url": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
+        "source_name": "Ars Technica：AI（RSS）",
+        "source_url": "https://aihot.news/items/axtwk4i55x4q5jsfvja94p2bp",
+        "published_at": "2026-12-14 20:00",
+        "event_type": "aihot_news",
+        "raw_summary": "Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。",
+        "summary": "Spirit Airlines 破产时，Google 以 1000 万美元购入其 8 万个邮箱账号、1 亿封邮件和 5 亿条 Teams 消息等企业数据用于训练 AI 模型，法院在引入 Tonic.ai 做去标识化处理后于 11 月批准交易。",
+        "vendor_tags": [
+          "Ars Technica：AI（RSS）"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "Spirit Airlines 破产时，Google 以 100…",
+        "impact_score": 0
+      },
+      {
+        "title": "ZeroDay.Cloud 2026 比赛揭晓 12 个零日漏洞并发放 81 万美元奖金",
+        "url": "https://aihot.news/items/ghgd7hpdd79w9y3f80qibegx3",
+        "source_name": "Wiz：Research（安全研究）",
+        "source_url": "https://aihot.news/items/ghgd7hpdd79w9y3f80qibegx3",
+        "published_at": "2026-12-15 02:17",
+        "event_type": "aihot_news",
+        "raw_summary": "Wiz Research 在 Black Hat Europe 主办的 ZeroDay.Cloud 2026 比赛中，两天内确认 12 个零日漏洞并发放 81 万美元奖金，超过去年两天 32 万美元的总额。",
+        "summary": "Wiz Research 在 Black Hat Europe 主办的 ZeroDay.Cloud 2026 比赛中，两天内确认 12 个零日漏洞并发放 81 万美元奖金，超过去年两天 32 万美元的总额。",
+        "vendor_tags": [
+          "Wiz：Research（安全研究）"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "Wiz Research 在 Black Hat Europe …",
+        "impact_score": 0
+      },
+      {
+        "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+        "url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+        "source_name": "Microsoft Research 博客（RSS）",
+        "source_url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+        "published_at": "2026-12-15 01:01",
+        "event_type": "aihot_news",
+        "raw_summary": "Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。",
+        "summary": "Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。",
+        "vendor_tags": [
+          "Microsoft Research 博客（RSS）"
+        ],
+        "categories": [
+          "论文研究"
+        ],
+        "aihot_category": "paper",
+        "aihot_section_label": "论文研究",
+        "aihot_backfill": false,
+        "summary_short": "Microsoft Azure 研究人员让 Claude Opu…",
+        "impact_score": 0
+      },
+      {
+        "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+        "url": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+        "source_name": "Apple：Newsroom（RSS）",
+        "source_url": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+        "published_at": "2026-12-14 00:00",
+        "event_type": "aihot_news",
+        "raw_summary": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
+        "summary": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
+        "vendor_tags": [
+          "Apple：Newsroom（RSS）"
+        ],
+        "categories": [
+          "技巧与观点"
+        ],
+        "aihot_category": "tip",
+        "aihot_section_label": "技巧与观点",
+        "aihot_backfill": false,
+        "summary_short": "Apple 发布 27.3 软件更新，Siri AI 新增邮件批…",
+        "impact_score": 0
+      }
+    ],
+    "source_diagnostics": {
+      "high_potential": {
+        "discovery_candidate_count": 11,
+        "revisit_candidate_count": 6,
+        "deduped_candidate_count": 17,
+        "duplicates_removed": 0,
+        "selected_count": 3,
+        "discovery_selected_count": 3,
+        "revisit_selected_count": 1,
+        "blocked_by_cluster_count": 13,
+        "max_items": 12,
+        "max_revisit_items": 4,
+        "max_per_interest": 2,
+        "max_per_mechanism": 2,
+        "copy_updated_count": 4,
+        "copy_cache_hits": 3,
+        "copy_openai_generated_count": 1,
+        "copy_fallback_count": 0,
+        "copy_prompt_version": "openai_compact_v5",
+        "history_blocked_count": 1,
+        "in_run_duplicate_count": 0,
+        "revisit_history_bypass_count": 1,
+        "layer_counts": {
+          "dev_tool": 3,
+          "knowledge": 2,
+          "product": 6
+        }
+      },
+      "observation": {
+        "social_signal_count": 30,
+        "github_interest_count": 9,
+        "product_hunt_interest_count": 1,
+        "rule_source": "social_plus_product_sources",
+        "product_hunt_history_blocked_count": 1,
+        "product_card_duplicate_count": 0,
+        "product_card_count": 4,
+        "idea_count": 3
+      },
+      "vendor_news": {
+        "source_count": 21,
+        "source_meta": [
+          {
+            "source_name": "OpenAI News",
+            "fetch_url": "https://openai.com/news/rss.xml",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Anthropic News",
+            "fetch_url": "https://www.anthropic.com/news",
+            "parser": "anthropic_news_html",
+            "ok": true,
+            "candidate_count": 0,
+            "error": ""
+          },
+          {
+            "source_name": "Google Gemini SDK Releases",
+            "fetch_url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
+            "parser": "github_releases_json",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Microsoft AI Blog",
+            "fetch_url": "https://blogs.microsoft.com/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 10,
+            "error": ""
+          },
+          {
+            "source_name": "Microsoft Copilot Blog",
+            "fetch_url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/feed/",
+            "parser": "rss",
+            "ok": false,
+            "candidate_count": 0,
+            "error": "not well-formed (invalid token): line 36, column 21"
+          },
+          {
+            "source_name": "Microsoft Azure Blog",
+            "fetch_url": "https://azure.microsoft.com/en-us/blog/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 10,
+            "error": ""
+          },
+          {
+            "source_name": "Meta AI Research",
+            "fetch_url": "https://engineering.fb.com/category/ai-research/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 9,
+            "error": ""
+          },
+          {
+            "source_name": "xAI SDK Releases",
+            "fetch_url": "https://api.github.com/repos/xai-org/xai-sdk-python/releases?per_page=12",
+            "parser": "github_releases_json",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Mistral SDK Releases",
+            "fetch_url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
+            "parser": "github_releases_json",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "AWS Machine Learning Blog",
+            "fetch_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "NVIDIA Technical Blog",
+            "fetch_url": "https://developer.nvidia.com/blog/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Kimi Blog",
+            "fetch_url": "https://www.kimi.com/blog/",
+            "parser": "kimi_blog_html",
+            "ok": true,
+            "candidate_count": 0,
+            "error": ""
+          },
+          {
+            "source_name": "智谱新功能发布",
+            "fetch_url": "https://docs.bigmodel.cn/cn/update/new-releases",
+            "parser": "zhipu_releases_html",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "MiniMax News",
+            "fetch_url": "https://www.minimaxi.com/news",
+            "parser": "minimax_news_html",
+            "ok": true,
+            "candidate_count": 0,
+            "error": ""
+          },
+          {
+            "source_name": "Qwen Blog",
+            "fetch_url": "https://qwenlm.github.io/zh/blog/index.xml",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "DeepSeek API 更新",
+            "fetch_url": "https://api-docs.deepseek.com/updates",
+            "parser": "deepseek_updates_html",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "阶跃星辰产品博客",
+            "fetch_url": "https://www.stepfun.com/",
+            "parser": "stepfun_home_html",
+            "ok": true,
+            "candidate_count": 4,
+            "error": ""
+          },
+          {
+            "source_name": "零一万物新闻动态",
+            "fetch_url": "https://www.lingyiwanwu.com/newsroom.html",
+            "parser": "01ai_newsroom_html",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "百度智能云产品动态",
+            "fetch_url": "https://cloud.baidu.com/news/productNews",
+            "parser": "baidu_cloud_news_html",
+            "ok": true,
+            "candidate_count": 10,
+            "error": ""
+          },
+          {
+            "source_name": "腾讯混元产品动态",
+            "fetch_url": "https://cloud.tencent.com/document/product/1729/97765",
+            "parser": "tencent_hunyuan_updates_html",
+            "ok": true,
+            "candidate_count": 3,
+            "error": ""
+          },
+          {
+            "source_name": "火山引擎产品新闻",
+            "fetch_url": "https://www.volcengine.com/news",
+            "parser": "volcengine_news_html",
+            "ok": true,
+            "candidate_count": 3,
+            "error": ""
+          }
+        ],
+        "candidate_count": 32,
+        "selected_count": 7,
+        "max_age_days": 30,
+        "max_items": 8,
+        "max_per_vendor": 1,
+        "summary_cache_hits": 6,
+        "summary_openai_generated_count": 1,
+        "summary_fallback_count": 0,
+        "summary_prompt_version": "vendor_summary_zh_v4",
+        "empty_allowed": true
+      },
+      "aihot_news": {
+        "notes": [],
+        "report_date": "2026-12-15",
+        "fallback_used": false,
+        "pool_size": 594,
+        "section_counts": {
+          "模型发布/更新": 3,
+          "产品发布/更新": 10,
+          "行业动态": 6,
+          "论文研究": 1,
+          "技巧与观点": 1
+        },
+        "backfilled": [],
+        "missing_summary": 0,
+        "missing_url": 0,
+        "selected_count": 21
+      },
+      "product_hunt_blocked_key_count": 444
+    }
+  },
+  "high_potential_items": [
+    {
+      "title": "Marker-Inc-Korea/AutoRAG",
+      "full_name": "marker-inc-korea/autorag",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "source_type": "github",
+      "source_layer": "discovery",
+      "repo_id": 741450201,
+      "owner": "marker-inc-korea",
+      "name": "autorag",
+      "summary": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
+      "interest_tags": [
+        "知识检索/RAG",
+        "文档处理"
+      ],
+      "domain_tags": [],
+      "tool_tags": [],
+      "mechanism_tags": [],
+      "highlight_one_liner": "把本地文件变成可追问的私人书库",
+      "highlight_keywords": [
+        "本地优先",
+        "代理式 RAG",
+        "文件归档",
+        "MCP 服务"
+      ],
+      "reuse_direction": "最值得迁移的是把本地文件索引、混合检索与记忆沉淀做成可被 MCP 调用的桌面侧助手，让问答、归档和回顾共用同一份个人知识库。",
+      "minimal_mvp": "第一版先只做本地指定目录扫描与混合检索问答，用户能对某个文件夹提问并看到引用来源。",
+      "selection_reason": "GitHub Trending 周榜显示本周新增热度约 638；已有较强社区验证",
+      "is_revisit": false,
+      "revisit_reason": "",
+      "score": 234.65,
+      "rank_score": 63.38,
+      "stars_total": 7034,
+      "stars_7d": 638,
+      "stars_30d": null,
+      "forks_total": 608,
+      "watchers_total": null,
+      "created_at": "2024-01-10T12:25:00Z",
+      "pushed_at": "2026-12-13T15:10:36Z",
+      "updated_at": "2026-12-15T02:00:35Z",
+      "topics": [
+        "agentic-rag",
+        "ai-agents",
+        "document-parser",
+        "embeddings",
+        "hybrid-search",
+        "knowledge-base",
+        "librarian",
+        "llm",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "memory",
+        "open-source",
+        "rag",
+        "retrieval-augmented-generation",
+        "second-brain",
+        "semantic-search"
+      ],
+      "semantic_bonus": 17.0,
+      "ai_noise": false,
+      "ai_match_score": 7,
+      "ai_priority": "medium",
+      "ai_rationale": "面向个人电脑的“私人图书管理员”Agent，可跨本地文件问答、整理归档并记忆信息，贴近个人 AI 助手与知识管理应用场景，值得观察。",
+      "value_tag": "可迁移机制",
+      "copy_generation_source": "openai",
+      "copy_prompt_version": "openai_compact_v5"
+    },
+    {
+      "title": "jackwener/OpenCLI",
+      "full_name": "jackwener/opencli",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source_type": "github",
+      "source_layer": "discovery",
+      "repo_id": 1181982220,
+      "owner": "jackwener",
+      "name": "opencli",
+      "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "interest_tags": [
+        "开发者工具",
+        "工作流自动化",
+        "浏览器自动化"
+      ],
+      "domain_tags": [],
+      "tool_tags": [],
+      "mechanism_tags": [],
+      "highlight_one_liner": "把登录态网站变成 AI 的命令行",
+      "highlight_keywords": [
+        "登录态复用",
+        "170+ 站点适配器",
+        "浏览器原语",
+        "MCP 接入"
+      ],
+      "reuse_direction": "最值得借鉴的是把站点适配器与通用浏览器原语分层、统一封装成 AI agent 可直接调用的命令接口，让已登录网站的自动化能力能被任意 AI 工具复用。",
+      "minimal_mvp": "第一版先接 3 个高频站点的适配器，配点击、输入、抓取三类浏览器原语，用 CLI 暴露给 Claude Code，先跑通一次登录态下的真实操作任务。",
+      "selection_reason": "GitHub Trending 周榜显示本周新增热度约 1321；已有较强社区验证",
+      "is_revisit": false,
+      "revisit_reason": "",
+      "score": 250.825,
+      "rank_score": 76.21,
+      "stars_total": 33463,
+      "stars_7d": 1321,
+      "stars_30d": null,
+      "forks_total": 3270,
+      "watchers_total": null,
+      "created_at": "2026-03-14T22:10:23Z",
+      "pushed_at": "2026-12-14T01:22:58Z",
+      "updated_at": "2026-12-15T01:43:09Z",
+      "topics": [
+        "agent-browser",
+        "ai-agent",
+        "ai-agents",
+        "ai-tools",
+        "automation",
+        "browser-automation",
+        "browser-use",
+        "chrome-extension",
+        "claude-code",
+        "cli",
+        "cursor",
+        "developer-tools",
+        "mcp",
+        "opencli",
+        "playwright",
+        "web-automation"
+      ],
+      "semantic_bonus": 23.0,
+      "ai_noise": false,
+      "ai_match_score": 6,
+      "ai_priority": "medium",
+      "ai_rationale": "把任意网站封装成 CLI，供 AI Agent 操作已登录的浏览器，属于自动化基础设施，对工作流类产品有参考价值，但更偏开发工具而非应用产品。",
+      "value_tag": "可迁移机制",
+      "copy_generation_source": "openai",
+      "copy_prompt_version": "openai_compact_v5"
+    },
+    {
+      "full_name": "ryancodrai/turbovec",
+      "repo_url": "https://github.com/ryancodrai/turbovec",
+      "title": "RyanCodrai/turbovec",
+      "source_type": "github",
+      "source_layer": "revisit",
+      "repo_id": 1192555574,
+      "owner": "ryancodrai",
+      "name": "turbovec",
+      "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
+      "url": "https://github.com/ryancodrai/turbovec",
+      "interest_tags": [
+        "知识检索/RAG"
+      ],
+      "domain_tags": [],
+      "tool_tags": [],
+      "mechanism_tags": [],
+      "stars_total": 17596,
+      "stars_7d": null,
+      "stars_30d": null,
+      "forks_total": 1493,
+      "watchers_total": 71,
+      "created_at": "2026-03-26T10:32:44Z",
+      "pushed_at": "2026-10-07T06:55:09Z",
+      "updated_at": "2026-12-14T23:33:50Z",
+      "homepage": "https://pypi.org/project/turbovec",
+      "topics": [
+        "ann",
+        "avx512",
+        "embedding",
+        "embeddings",
+        "faiss",
+        "nearest-neighbor",
+        "neon",
+        "python",
+        "quant",
+        "quantization",
+        "rag",
+        "rust",
+        "simd",
+        "turboquant",
+        "vector-search"
+      ],
+      "latest_release_tag": "",
+      "is_revisit": true,
+      "eligible": true,
+      "throttled": false,
+      "throttle_reasons": [],
+      "days_since_last_selected": 138,
+      "window_occurrences": 1,
+      "major_update_score": 30,
+      "major_update_signals": [
+        {
+          "signal": "stars_total_jump",
+          "points": 10,
+          "detail": "总 stars 较上次增加 3095"
+        },
+        {
+          "signal": "pushed_at_refresh",
+          "points": 10,
+          "detail": "最近代码推进较上次前进 69 天"
+        },
+        {
+          "signal": "homepage_changed",
+          "points": 6,
+          "detail": "官网地址从 空 变为 https://pypi.org/project/turbovec"
+        },
+        {
+          "signal": "multi_signal_bonus",
+          "points": 4,
+          "detail": "多类信号同时出现，值得重新进入候选池"
+        }
+      ],
+      "revisit_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+      "selection_reason": "总 stars 较上次增加 3095；最近代码推进较上次前进 69 天；官网地址从 空 变为 https://pypi.org/project/turbovec",
+      "delta_stars_total": 3095,
+      "delta_stars_7d": 0,
+      "pushed_delta_days": 69,
+      "previous_state": {
+        "last_selected_at": "2026-07-30",
+        "selection_count": 1,
+        "stars_total": 14501,
+        "stars_7d": 810,
+        "forks_total": 1284,
+        "watchers_total": null,
+        "pushed_at": "2026-07-30T02:38:37Z",
+        "updated_at": "2026-07-30T02:28:18Z",
+        "homepage": "",
+        "latest_release_tag": "",
+        "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+        "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7"
+      },
+      "current_state": {
+        "stars_total": 17596,
+        "stars_7d": null,
+        "forks_total": 1493,
+        "watchers_total": 71,
+        "pushed_at": "2026-10-07T06:55:09Z",
+        "updated_at": "2026-12-14T23:33:50Z",
+        "homepage": "https://pypi.org/project/turbovec",
+        "latest_release_tag": "",
+        "description_hash": "54d93b02b9ffedfcd8701a9501de3bbb7c6cd4d7",
+        "topics_hash": "3aab147f007f0dcd5436434e04e6153f281b71d7",
+        "snapshot_source": "github_api",
+        "momentum_source": "unavailable"
+      },
+      "fetch_error": "",
+      "rank_score": 63.0,
+      "highlight_one_liner": "Rust 量化向量索引，已发 PyPI",
+      "highlight_keywords": [
+        "TurboQuant 量",
+        "Rust 内核 +",
+        "AVX512/NEON"
+      ],
+      "reuse_direction": "值得借鉴的是把量化向量索引内核用 Rust 写、再用 Python 绑定直接发到 PyPI，让 RAG 检索层拿到 SIMD 加速的同时不改变现有的 Python 调用习惯。",
+      "minimal_mvp": "第一版只做单一位宽（如 int8）的 Rust 索引内核，对外暴露 add 与 search 两个 Python 接口，在 10 万条 embedding 上与 FAISS 对比召回率和查询延迟。",
+      "semantic_bonus": 3.0,
+      "ai_noise": false,
+      "ai_match_score": 4,
+      "ai_priority": "low",
+      "ai_rationale": "Rust 实现的向量索引库，只是 RAG 底层组件，与雷达关注的产品化应用方向关联较弱，且本周没有新增关注度。",
+      "value_tag": "工具可集成",
+      "copy_generation_source": "openai",
+      "copy_prompt_version": "openai_compact_v5"
+    }
+  ],
+  "interest_sections": [
+    {
+      "title": "AI 任务管理",
+      "summary": "这一组信号主要来自 zhihu、GitHub，核心观察是：任务管理的痛点已从“记不下来”转向“提醒不可信、入口太远、工具自身变重”，而解法正在从独立 GTD 应用转为被 AI 工具调用、由语音或对话直接派活的轻量任务层。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/2031709592678291398",
+            "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "现在主流做法仍是按 GTD 自建项目目录，再用透视筛选来驱动执行；也有把任务接进 AI 工具链的尝试，例如 Feishu-MCP 把飞书任务开放给 Cursor、Claude Code 调用，vococo 用语音派活并配定时任务，同时知乎上对 Google Task、滴答清单等的抱怨集中在“各有各的问题”、提醒不可靠。",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/2031709592678291398",
+            "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是把任务入口从“打开应用手动录入”前移到语音或对话直接派活，并让任务系统以 MCP 这类协议被现有 AI 编码与助理工具调用，配上执行前的权限闸和定时触发，而不是再做一个独立清单 App。",
+          "source": "synthesis",
+          "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/2031709592678291398",
+            "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "chjm-ai/vococo",
+          "url": "https://github.com/chjm-ai/vococo",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟42",
+          "stars_total": "42",
+          "tags": [
+            "AI 任务管理"
+          ],
+          "interest_tags": [
+            "AI 任务管理"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "AI 语音派活与任务管理助理",
+          "reuse_direction": "把「AI 任务管理」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 AI 任务管理 的轻量单任务工具"
+        },
+        {
+          "title": "cso1z/Feishu-MCP",
+          "url": "https://github.com/cso1z/Feishu-MCP",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟753",
+          "stars_total": "753",
+          "tags": [
+            "AI 任务管理",
+            "开发者工具"
+          ],
+          "interest_tags": [
+            "AI 任务管理",
+            "开发者工具"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "飞书文档与任务管理 MCP 工具",
+          "reuse_direction": "把「AI 任务管理 / 开发者工具」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 AI 任务管理 的轻量单任务工具"
+        }
+      ]
+    },
+    {
+      "title": "AI 面试官",
+      "summary": "这一组信号主要来自 zhihu、GitHub，核心观察是AI面试辅助正从模拟练习滑向实时读稿，缺的是能追问并校验答案一致性的面试官能力。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "求职者拿到具体岗位JD后，需要把简历和项目素材整理成经得起追问的面试讲稿并完成逐题模拟，而不是在视频面试里照着实时生成的答案读",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/1893251682466501414",
+          "source_labels": [
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1893251682466501414"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "现状是社媒上流行监听转录面试官问题、实时生成答案的辅助App，招聘方靠读稿感、常识矛盾和断线来反推；GitHub上则有Claude Skill按岗位从个人项目库生成定制简历、面试讲稿和模拟面试。",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/1893251682466501414",
+          "source_labels": [
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1893251682466501414"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是把模拟面试做成按简历与岗位JD生成追问链的压力测试，标出答案和项目素材对不上的地方，同时服务候选人自测与招聘方核验，而不是继续做实时提词。",
+          "source": "synthesis",
+          "url": "https://zhuanlan.zhihu.com/p/1893251682466501414",
+          "source_labels": [
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1893251682466501414"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "spontaneousai/job-hunt-copilot",
+          "url": "https://github.com/spontaneousai/job-hunt-copilot",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟281",
+          "stars_total": "281",
+          "tags": [
+            "AI 面试官",
+            "工作流自动化"
+          ],
+          "interest_tags": [
+            "AI 面试官",
+            "工作流自动化"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "AI 求职定制简历与面试稿生成",
+          "reuse_direction": "把「AI 面试官 / 工作流自动化」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先围绕“求职者拿到具体岗位JD后，需要把简历和项目素材整理成经得起追问的面试讲稿并完成逐题模拟，而不是在视频面试里照着实时生成的答案读”做单任务 MVP，优先打通输入、执行和结果回传"
+        }
+      ]
+    },
+    {
+      "title": "邮件自动化工具",
+      "summary": "这一组信号主要来自 zhihu、GitHub、Product Hunt，核心观察是邮件自动化的真实需求集中在「发出去之后客户不回怎么办」的跟进节奏与送达保障，而非起草邮件本身。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1940813943007322827",
+            "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "目前主要靠人工维护的「12个邮件跟进表」按自己的节奏手动群发，并配合邮箱/IP 黑名单检测、邮箱有效性验证等零散小工具；GitHub 上已出现 agent 间邮件协调层的工程尝试，Product Hunt 的 Weaver 在验证主动式邮件 agent 的完整产品形态。",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1940813943007322827",
+            "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是把「客户未回复」本身作为触发条件，自动判定跟进阶段、生成差异化话术，并约束催单频率和送达率的方向，而不是再加一个通用写信助手。",
+          "source": "synthesis",
+          "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1940813943007322827",
+            "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "Dicklesworthstone/mcp_agent_mail",
+          "url": "https://github.com/Dicklesworthstone/mcp_agent_mail",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟2252",
+          "stars_total": "2252",
+          "tags": [
+            "邮件自动化工具",
+            "开发者工具",
+            "知识检索/RAG"
+          ],
+          "interest_tags": [
+            "邮件自动化工具",
+            "开发者工具",
+            "知识检索/RAG"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "AI编码代理异步协调层",
+          "reuse_direction": "把「邮件自动化工具 / 开发者工具」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 邮件自动化工具 的轻量单任务工具"
+        }
+      ]
+    },
+    {
+      "title": "AI 应用场景 / 数据",
+      "summary": "这一组信号主要来自 zhihu，核心观察是产品经理对 AI 的诉求正从“代写文档”转向“帮自己想透业务”，但现有做法仍是用图卡和 PRD 模板做人工补全。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://www.zhihu.com/question/434359838/answer/2075712100719138782 ｜ https://zhuanlan.zhihu.com/p/609160954",
+          "source_labels": [
+            "知乎",
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://www.zhihu.com/question/434359838/answer/2075712100719138782",
+            "https://zhuanlan.zhihu.com/p/609160954"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "当前大家普遍让 AI 十分钟搭出 PRD 骨架再人工补肉，业务梳理仍靠流程图、结构图、架构图配合 Xmind 等工具向业务、研发、测试对齐。",
+          "source": "social",
+          "url": "https://www.zhihu.com/question/434359838/answer/2075712100719138782 ｜ https://zhuanlan.zhihu.com/p/609160954",
+          "source_labels": [
+            "知乎",
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://www.zhihu.com/question/434359838/answer/2075712100719138782",
+            "https://zhuanlan.zhihu.com/p/609160954"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是能围绕具体业务约束反向追问、逼出关键假设和异常分支的 AI 梳理助手，而非一键生成 PRD 的模板工具。",
+          "source": "synthesis",
+          "url": "https://www.zhihu.com/question/434359838/answer/2075712100719138782 ｜ https://zhuanlan.zhihu.com/p/609160954",
+          "source_labels": [
+            "知乎",
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://www.zhihu.com/question/434359838/answer/2075712100719138782",
+            "https://zhuanlan.zhihu.com/p/609160954"
+          ]
+        }
+      ],
+      "product_items": []
+    }
+  ],
+  "repo_url": "https://github.com/Xuanqi-Zhou/ai-product-idea-radar"
+}
