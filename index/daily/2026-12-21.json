@@ -1,0 +1,3161 @@
+{
+  "version": "current",
+  "source": "AI-idea-rader",
+  "generated_at": "2026-12-21T17:00:29",
+  "date_key": "2026-12-21",
+  "date_title": "2026年12月21日",
+  "briefing_path": "briefings/2026-12-21.md",
+  "ideas_path": "ideas/2026-12-21.md",
+  "briefing": {
+    "version": "v5",
+    "date_key": "2026-12-21",
+    "date_title": "2026年12月21日",
+    "theme_threads": [
+      {
+        "id": "从一句话到可发布成品",
+        "label": "从一句话到可发布成品",
+        "thesis": "生成目标正从素材升级为可直接上线的成品——小游戏、网站、图表、计划树，分发渠道被内置进工具；竞争点从「能不能生成」转向「生成完能不能直接发」。",
+        "value_tag": "可迁移机制",
+        "action_hint": "可借鉴其内置分发渠道的做法，缩短产物上线路径",
+        "evidence_note": "opengame 内置小游戏分发、Snap 从一段视频直出网站、next-ai-draw-io 改现有图、unslop 把关成品观感，都指向「生成即可发布」的闭环；C 组无实践用例。",
+        "member_count": 5,
+        "repo_count": 3,
+        "product_count": 2,
+        "practice_count": 0,
+        "score": 187.35,
+        "repos": [
+          {
+            "repo": "opengame",
+            "url": "https://github.com/nexu-io/opengame",
+            "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
+            "stars": 7333,
+            "score": 42.95,
+            "tags": [
+              "开发者工具"
+            ],
+            "one_liner": "AI 写游戏，直发小游戏与试玩广告",
+            "value_tag": "可迁移机制",
+            "reuse": "把编码 agent 接入 Unity/Unreal 这类重型引擎，并把产物直接对接到小游戏平台与试玩广告网络的分发链路，这套“生成即上架”的机制值得迁移到其他内容生产工具。",
+            "mvp": "第一版先跑通一条链路：用 Claude Code 或 Codex 在 Unity 里改一个现成小游戏模板，一键导出到微信小游戏或 TapTap 试玩。"
+          },
+          {
+            "repo": "next-ai-draw-io",
+            "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+            "summary": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+            "stars": 37641,
+            "score": 32.45,
+            "tags": [
+              "开发者工具",
+              "桌面工作台"
+            ],
+            "one_liner": "对话直接改 draw.io 现有图",
+            "value_tag": "可迁移机制",
+            "reuse": "把成熟的图形编辑器包装成可供 AI 读写的结构层，让模型在原文件上增删节点和连线，而不是重新生成整张图；这个思路可以迁移到任何已有存量格式的编辑器上。",
+            "mvp": "第一版只做 MCP 服务：读入一个 .drawio 文件，提供节点和连线的查询、增加、删除和修改接口，让 Claude Code 用一句自然语言指令改完一处并写回原文件。"
+          },
+          {
+            "repo": "unslop-anything",
+            "url": "https://github.com/erkamyaman/unslop-anything",
+            "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+            "stars": 4730,
+            "score": 30.65,
+            "tags": [
+              "开发者工具"
+            ],
+            "one_liner": "揪出 AI 味界面的 agent skill",
+            "value_tag": "可迁移机制",
+            "reuse": "把「识别 AI 生成痕迹并给出具体改法」做成可挂载到编码 agent 的检查技能，这套机制可迁移到文案、图表、邮件等任何容易被模板化产出物上。",
+            "mvp": "先只针对单一技术栈（如 React/Web）做一个检查 skill：输入页面代码或截图，输出带定位的 AI 味问题清单和逐条改法，暂不做自动改代码。"
+          }
+        ],
+        "products": [
+          {
+            "product": "Snap by Brila",
+            "url": "https://www.producthunt.com/products/snap-by-brila?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Build a website from a single video of your business",
+            "votes": 268,
+            "score": 40.45,
+            "tags": [
+              "开发者工具",
+              "内容创作"
+            ],
+            "one_liner": "拍一段门店视频，直接生成网站",
+            "value_tag": "可迁移机制",
+            "reuse": "把视频理解接入建站流程，让商家用一段现成视频替代填表和选模板，是值得迁移的入口设计。",
+            "mvp": "先只支持上传一段 30 秒门店视频，自动抽取店名、服务、地址和画面素材，生成一页可编辑的落地页并支持导出。"
+          },
+          {
+            "product": "LayerPx",
+            "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "From messy ideas to a plan tree for solo or team work",
+            "votes": 630,
+            "score": 40.85,
+            "tags": [
+              "AI 任务管理",
+              "开发者工具",
+              "效率办公"
+            ],
+            "one_liner": "把零散想法拆成可执行计划树",
+            "value_tag": "可迁移机制",
+            "reuse": "把自然语言输入直接转成可逐层展开的计划树，这一交互可迁移到需求梳理、项目排期等需要把模糊想法拆成任务层级的规划类产品。",
+            "mvp": "第一版只做一件事：用户输入一段杂乱想法，自动生成可展开收起的层级计划树，并支持手动增删和调整节点。"
+          }
+        ],
+        "practices": []
+      },
+      {
+        "id": "agent-开始接管屏幕与输入层",
+        "label": "Agent 开始接管屏幕与输入层",
+        "thesis": "agent 正从聊天框下沉到屏幕、输入框和真机这些真实操作面，靠看屏、代填、驱动 UI 直接完成任务；这类入口一旦占住，用户就不再关心背后是哪家模型。",
+        "value_tag": "趋势信号",
+        "action_hint": "可评估在自有产品里用看屏与代填替代纯对话入口",
+        "evidence_note": "craft-flow 复用浏览器登录态、argent 驱动真机 UI、Hintora 看屏教学、Inflow 接管任意输入框，共同争夺「操作层」入口；C 组为空，仅供给侧信号。",
+        "member_count": 4,
+        "repo_count": 2,
+        "product_count": 2,
+        "practice_count": 0,
+        "score": 156.73,
+        "repos": [
+          {
+            "repo": "craft-flow",
+            "url": "https://github.com/ZSeven-W/craft-flow",
+            "summary": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria",
+            "stars": 439,
+            "score": 39.9829,
+            "tags": [
+              "开发者工具",
+              "浏览器自动化",
+              "内容创作"
+            ],
+            "one_liner": "用 Flow 额度出图出视频，免 API Key",
+            "value_tag": "可迁移机制",
+            "reuse": "可借鉴其复用已登录 Google Flow 会话额度、并把生成结果接入本地图层与时间线编辑的路径，迁移到其他依赖登录态额度的创作工具。",
+            "mvp": "先做单张图片生成：复用已登录的 Google Flow 会话提交提示词，取回图片后在本地 SVG/图层画布中编辑文字与图层并导出。"
+          },
+          {
+            "repo": "argent",
+            "url": "https://github.com/software-mansion/argent",
+            "summary": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MC",
+            "stars": 3420,
+            "score": 33.6334,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "桌面工作台"
+            ],
+            "one_liner": "编码 agent 直接操控真机与模拟器",
+            "value_tag": "可迁移机制",
+            "reuse": "把设备操控、E2E 测试和性能采样封装成 agent 可直接调用的 MCP 工具，让编码 agent 在真实设备上完成验证，而不只是改代码。",
+            "mvp": "第一版只接 iOS 模拟器，暴露启动应用、点按输入、截图、读取日志四个 MCP 工具，让 agent 跑通一条登录流程并回传截图与日志。"
+          }
+        ],
+        "products": [
+          {
+            "product": "Inflow AI",
+            "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Bring AI to every text field for context aware output",
+            "votes": 370,
+            "score": 43.1,
+            "tags": [
+              "效率办公"
+            ],
+            "one_liner": "任意输入框都能调起上下文补全",
+            "value_tag": "可迁移机制",
+            "reuse": "把 AI 从独立聊天窗口搬进系统里每一个文本输入框，并让它先读取会议记录等真实工作上下文再生成内容，这个方向值得迁移到任何需要频繁填写文本的业务场景。",
+            "mvp": "先选一个高频输入场景（如邮件撰写或 CRM 备注框），接入会议记录作为上下文来源，做到在输入框内一键生成可直接发送的文本。"
+          },
+          {
+            "product": "Hintora",
+            "url": "https://www.producthunt.com/products/hintora?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Talk on facetime with an AI that can see your screen",
+            "votes": 233,
+            "score": 40.013,
+            "tags": [
+              "AI 学习工具",
+              "教育辅导",
+              "效率办公"
+            ],
+            "one_liner": "AI 视频通话里看着你屏幕教操作",
+            "value_tag": "可迁移机制",
+            "reuse": "把屏幕共享与实时语音合成一次视频通话式教学，可迁移到软件上手引导、远程客服排障和操作类课程陪练。",
+            "mvp": "第一版只做单向屏幕共享加语音问答：AI 看到当前界面后口播下一步该点哪里，先跑通一款软件的单任务教学。"
+          }
+        ],
+        "practices": []
+      },
+      {
+        "id": "垂直-agent-交付可审计结论",
+        "label": "垂直 Agent 交付可审计结论",
+        "thesis": "求职、渗透测试、营收分析、合规审计这些场景里，agent 已从给建议变成直接交付可核验的成品，并自带评分依据与留痕；能不能被信任正取代能不能做成为分水岭。",
+        "value_tag": "值得拆解",
+        "action_hint": "可拆解其证据留痕与评分机制，用于自有垂直 agent",
+        "evidence_note": "四个项目都锁定单一高价值场景，且共同强调评分依据、证据留痕或哈希链回放，属供给侧同构，C 组无实践用例。",
+        "member_count": 4,
+        "repo_count": 2,
+        "product_count": 2,
+        "practice_count": 0,
+        "score": 153.22,
+        "repos": [
+          {
+            "repo": "career-ops",
+            "url": "https://github.com/career-ops-hq/career-ops",
+            "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie",
+            "stars": 89703,
+            "score": 34.025,
+            "tags": [
+              "开发者工具",
+              "知识检索/RAG"
+            ],
+            "one_liner": "本地跑在 AI CLI 里的求职代理",
+            "value_tag": "可迁移机制",
+            "reuse": "把岗位检索、简历匹配打分和材料改写串成一条本地可跑的求职流程，这套机制可迁移到招聘匹配、内推或自由职业接单等双边场景。",
+            "mvp": "第一版先接一个岗位数据源，用简历给岗位打 1-5 分并生成一版 ATS 简历和求职信，最后把投递记录存到本地文件。"
+          },
+          {
+            "repo": "ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+            "stars": 47783,
+            "score": 35.05,
+            "tags": [
+              "开发者工具",
+              "工作流自动化",
+              "安全工具"
+            ],
+            "one_liner": "自托管自主渗透测试，模型可换、结论有据",
+            "value_tag": "可迁移机制",
+            "reuse": "把「模型无关 + 证据留痕」的自主 Agent 编排方式，迁移到需要可审计结论的安全测试或合规扫描场景。",
+            "mvp": "先接一台靶机和一个模型，让 Agent 跑通从侦察到验证的单条漏洞链路，并把每条结论连同请求响应证据落库。"
+          }
+        ],
+        "products": [
+          {
+            "product": "tiun Revenue Agent",
+            "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Ask your AI what's driving your business. Zero setup.",
+            "votes": 304,
+            "score": 41.25,
+            "tags": [
+              "开发者工具"
+            ],
+            "one_liner": "零配置把营收数据接进 Claude",
+            "value_tag": "可迁移机制",
+            "reuse": "把分散的营收数据源统一封装成 MCP 服务，让 Claude、ChatGPT 直接回答业务问题，这套接入方式可迁移到任何需要向 AI 开放内部数据的场景。",
+            "mvp": "第一版只接一个营收数据源（如 Stripe），暴露两三个查询工具给 Claude，先跑通“问一句就给出营收变化原因”的完整链路。"
+          },
+          {
+            "product": "ZizkaDB",
+            "url": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Open-source compliance database for AI agents",
+            "votes": 198,
+            "score": 42.899,
+            "tags": [
+              "开发者工具",
+              "法律科技"
+            ],
+            "one_liner": "AI Agent 合规审计库，哈希链留痕可回放",
+            "value_tag": "可迁移机制",
+            "reuse": "将 Agent 会话与工具调用以哈希链方式落库并支持回放取证，是合规审计类产品值得迁移的留痕机制。",
+            "mvp": "第一版先做 SDK 接入，把 Agent 会话与工具调用按哈希链写入自托管数据库，并提供按会话回放与导出审计记录。"
+          }
+        ],
+        "practices": []
+      },
+      {
+        "id": "编码-agent-的外围基建正在成型",
+        "label": "编码 Agent 的外围基建正在成型",
+        "thesis": "编码 agent 本身已高度同质化，竞争转向模型路由、任务唤醒、上下文地图这些外围层；dsh 十万 star 说明开发者愿意为「让 agent 稳定跑起来」反复折腾，这里比模型层更容易形成粘性。",
+        "value_tag": "可迁移机制",
+        "action_hint": "可把模型路由与任务通知机制迁到自有 agent 产品",
+        "evidence_note": "四个项目都在解决编码 agent 的模型接入、离机唤醒与上下文供给问题，属供给侧聚集，C 组无对应实践用例，需求侧尚待验证。",
+        "member_count": 4,
+        "repo_count": 4,
+        "product_count": 0,
+        "practice_count": 0,
+        "score": 128.38,
+        "repos": [
+          {
+            "repo": "dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并",
+            "stars": 100279,
+            "score": 50.45,
+            "tags": [
+              "开发者工具",
+              "桌面工作台",
+              "AI 网关"
+            ],
+            "one_liner": "复用客户端登录态，本地网关接170+模型",
+            "value_tag": "可迁移机制",
+            "reuse": "把复用客户端登录态、在本地聚合多账号模型额度并统一成 OpenAI/Anthropic 接口的做法，迁移到需要接入多家模型额度的桌面 Agent 或开发工具。",
+            "mvp": "第一版先接管一个客户端的登录态，在本地起网关把该账号可用模型暴露为 OpenAI 兼容接口，并记录每次请求的模型、余额和用量。"
+          },
+          {
+            "repo": "copilot-api",
+            "url": "https://github.com/caozhiyuan/copilot-api",
+            "summary": "Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini AP",
+            "stars": 1162,
+            "score": 32.1684,
+            "tags": [
+              "开发者工具",
+              "桌面工作台",
+              "AI 网关"
+            ],
+            "one_liner": "本地网关把多家模型接进各家编码客户端",
+            "value_tag": "可迁移机制",
+            "reuse": "把 GitHub Copilot、Codex、xAI、Gemini 等多家供应商统一收敛成 OpenAI、Anthropic、Gemini 三套兼容接口，让 Claude Code、Codex、OpenCode 这类客户端不改代码就能换后端，这套接入层设计值得迁移。",
+            "mvp": "第一版只做本地代理：先接 GitHub Copilot 一家，对外暴露 Anthropic 兼容接口，让 Claude Code 能跑通一次完整对话，再逐个补供应商和协议。"
+          },
+          {
+            "repo": "sesori_apps_monorepo",
+            "url": "https://github.com/sesori-ai/sesori_apps_monorepo",
+            "summary": "One app for the AI coding agents on your computer: get notified the moment Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Antigravity, Pi, OMP, Hermes, DeepSeek or Grok Build needs you, and ans",
+            "stars": 148,
+            "score": 24.8086,
+            "tags": [
+              "开发者工具",
+              "桌面工作台"
+            ],
+            "one_liner": "多个编码 Agent 需要你时，手机直接回",
+            "value_tag": "可迁移机制",
+            "reuse": "把本地编码 Agent 的等待确认节点转成推送到手机的可应答通知，这套跨 Agent 适配加端到端加密通道值得迁移到任何需要人机交接的本地工具。",
+            "mvp": "第一版只接一个 Agent（如 Claude Code），在它等待输入时由 Bridge CLI 把事件推到手机，并支持在手机上回一句确认或继续指令。"
+          },
+          {
+            "repo": "ontology-atlas",
+            "url": "https://github.com/wlsdks/ontology-atlas",
+            "summary": "A desktop app for work you hand to AI agents. You and your agent keep a Markdown map of your code or of a customer's organization, and every line says what it rests on. macOS, Linux and Windows (beta)",
+            "stars": 184,
+            "score": 20.9542,
+            "tags": [
+              "开发者工具",
+              "桌面工作台",
+              "知识检索/RAG"
+            ],
+            "one_liner": "每行都标注依据的 Markdown 地图",
+            "value_tag": "可迁移机制",
+            "reuse": "把代码库或客户组织的结构写成逐行标注依据的 Markdown 地图，再通过 MCP 交给编码代理读取，这个方向值得迁移到需要让 AI 理解复杂上下文的场景。",
+            "mvp": "第一版先做一个本地 Markdown 文件，让用户和代理共同维护代码模块及其依赖依据，并暴露一个 MCP 读取接口给 Claude Code 或 Cursor。"
+          }
+        ],
+        "products": [],
+        "practices": []
+      },
+      {
+        "id": "会议成为-agent-的实时协作场",
+        "label": "会议成为 Agent 的实时协作场",
+        "thesis": "会议是多人上下文最密集的场景，agent 以参会者身份进场发言、翻译、记录，比事后纪要更靠近决策；端侧转录与 90+ 语言能力说明技术与成本门槛已经降下来了。",
+        "value_tag": "工具可集成",
+        "action_hint": "可把入会 agent 作为插件接入现有会议与协作流程",
+        "evidence_note": "oats 做端侧会议转录，Agentcall 与 Botato 让 agent 直接入会发言，共同指向会议这一实时协作入口；C 组为空，仅供给侧信号。",
+        "member_count": 3,
+        "repo_count": 1,
+        "product_count": 2,
+        "practice_count": 0,
+        "score": 99.51,
+        "repos": [
+          {
+            "repo": "oats",
+            "url": "https://github.com/ariso-ai/oats",
+            "summary": "The free, open-source meeting-notes app for your Mac — offline transcription and AI notes, free in the cloud or 100% on-device.",
+            "stars": 113,
+            "score": 19.3143,
+            "tags": [
+              "桌面工作台",
+              "效率办公"
+            ],
+            "one_liner": "Mac 菜单栏里的端侧会议笔记",
+            "value_tag": "可迁移机制",
+            "reuse": "把录音转写与 AI 纪要做成菜单栏常驻的端侧进程，这套做法适合迁移到访谈、课堂、客服复盘等对录音隐私敏感的记录场景。",
+            "mvp": "第一版先打通最短路径：从菜单栏一键录音，用 MLX 在本地完成转写，再产出一段结构化纪要并保存为本地 Markdown 文件，云端同步和多人协作先不做。"
+          }
+        ],
+        "products": [
+          {
+            "product": "Agentcall",
+            "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Your AI agents join meetings and speak 90+ languages",
+            "votes": 414,
+            "score": 41.1,
+            "tags": [
+              "开发者工具",
+              "效率办公"
+            ],
+            "one_liner": "AI Agent 入会并说 90+ 种语言",
+            "value_tag": "可迁移机制",
+            "reuse": "把 AI Agent 作为可被邀请的参会者接入现有会议，并支持多语言实时语音回应，这一方向可迁移到跨语言会议、远程客服等需要 Agent 直接参与对话的场景。",
+            "mvp": "第一版先做一个可被拉进会议室的 Agent 参会者：接入会议音频，用实时语音识别与合成完成单轮问答，并先支持中英两种语言。"
+          },
+          {
+            "product": "Botato",
+            "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+            "votes": 208,
+            "score": 39.1,
+            "tags": [
+              "效率办公"
+            ],
+            "one_liner": "把自有 AI agent 拉进会议",
+            "value_tag": "可迁移机制",
+            "reuse": "把用户已有的 AI agent 接入 Google Meet/Teams，在会中做实时翻译、会后自动生成纪要，这套接入方式值得迁移到其他会议协作产品。",
+            "mvp": "第一版先做 Google Meet 单平台接入：把自有 AI agent 拉进会议，输出实时翻译和会后纪要，让用户在会后能查看纪要。"
+          }
+        ],
+        "practices": []
+      }
+    ],
+    "practice_items": [],
+    "high_potential_items": [
+      {
+        "title": "BaaRai/ARTEX",
+        "full_name": "baarai/artex",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "source_type": "github",
+        "source_layer": "discovery",
+        "repo_id": 1410961834,
+        "owner": "baarai",
+        "name": "artex",
+        "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "interest_tags": [
+          "开发者工具",
+          "工作流自动化",
+          "安全工具"
+        ],
+        "domain_tags": [],
+        "tool_tags": [],
+        "mechanism_tags": [],
+        "highlight_one_liner": "每条发现都带证据的自主渗透测试",
+        "highlight_keywords": [
+          "自主渗透测试",
+          "证据可追溯",
+          "模型无关",
+          "自托管"
+        ],
+        "reuse_direction": "把 AI 代理执行渗透测试时逐条产出可复核证据的做法，迁移到漏洞扫描、红队演练等需要审计留痕的自动化安全检测流程。",
+        "minimal_mvp": "第一版先选一个授权目标，跑通从信息收集、漏洞验证到输出带证据报告的流程，并保留人工确认后再提交发现。",
+        "selection_reason": "项目仍处在较新的验证窗口；已有较强社区验证",
+        "is_revisit": false,
+        "revisit_reason": "",
+        "score": 35.05,
+        "rank_score": 38.2575,
+        "stars_total": 47783,
+        "stars_7d": null,
+        "stars_30d": null,
+        "forks_total": 17230,
+        "watchers_total": null,
+        "created_at": "2026-10-08T21:14:39Z",
+        "pushed_at": "2026-12-21T01:19:10Z",
+        "updated_at": "2026-12-21T02:08:51Z",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "artex",
+          "autonomous-agents",
+          "bug-bounty",
+          "docker",
+          "golang",
+          "linux",
+          "llm",
+          "mcp",
+          "nextjs",
+          "penetration-testing",
+          "pentest",
+          "postgresql",
+          "rea",
+          "red-team",
+          "security",
+          "security-automation",
+          "sqlite",
+          "typescript"
+        ],
+        "semantic_bonus": 23.0,
+        "ai_noise": false,
+        "ai_match_score": 7,
+        "ai_priority": "headline",
+        "ai_rationale": "4.7 万星的自主渗透测试 AI Agent，自托管、模型无关且带证据链，是 AI 落地安全与自动化工作流的强验证案例，今日最值得看。",
+        "value_tag": "可迁移机制",
+        "copy_generation_source": "openai",
+        "copy_prompt_version": "openai_compact_v5"
+      },
+      {
+        "title": "software-mansion/argent",
+        "full_name": "software-mansion/argent",
+        "url": "https://github.com/software-mansion/argent",
+        "source_type": "github",
+        "source_layer": "discovery",
+        "repo_id": 1164885639,
+        "owner": "software-mansion",
+        "name": "argent",
+        "summary": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.",
+        "interest_tags": [
+          "开发者工具",
+          "工作流自动化",
+          "桌面工作台"
+        ],
+        "domain_tags": [],
+        "tool_tags": [],
+        "mechanism_tags": [],
+        "highlight_one_liner": "让编码 agent 直接操作真机与模拟器",
+        "highlight_keywords": [
+          "MCP/CLI 双入口",
+          "真机与模拟器",
+          "E2E 测试",
+          "省 token 的"
+        ],
+        "reuse_direction": "把移动端真机与模拟器的 UI 驱动、E2E 测试和性能剖析封装成 agent 可直接调用的 MCP/CLI 接口，让编码 agent 从写代码延伸到验证运行结果。",
+        "minimal_mvp": "先只接 iOS 模拟器：通过 MCP 暴露启动应用、点击输入、截图三个动作，让 agent 跑通一条登录 E2E 用例并回传失败截图。",
+        "selection_reason": "已有较强社区验证",
+        "is_revisit": false,
+        "revisit_reason": "",
+        "score": 33.6334,
+        "rank_score": 38.045,
+        "stars_total": 3420,
+        "stars_7d": null,
+        "stars_30d": null,
+        "forks_total": 175,
+        "watchers_total": null,
+        "created_at": "2026-02-23T15:38:39Z",
+        "pushed_at": "2026-12-20T23:30:17Z",
+        "updated_at": "2026-12-20T23:30:03Z",
+        "topics": [
+          "agent-skills",
+          "agentic",
+          "ai-agents",
+          "android",
+          "android-emulator",
+          "android-tv",
+          "apple-tv",
+          "claude-code",
+          "codex",
+          "coding-agents",
+          "expo",
+          "ios",
+          "ios-simulator",
+          "mcp",
+          "mcp-server",
+          "mobile-automation",
+          "mobile-testing",
+          "profiling",
+          "react-native",
+          "tvos"
+        ],
+        "semantic_bonus": 23.0,
+        "ai_noise": false,
+        "ai_match_score": 6,
+        "ai_priority": "high",
+        "ai_rationale": "面向 iOS/Android/Web 的 AI Agent 测试工具链，通过 MCP/CLI 驱动 UI 与 E2E 测试，属于 AI 赋能研发自动化的实用产品化方向。",
+        "value_tag": "可迁移机制",
+        "copy_generation_source": "openai",
+        "copy_prompt_version": "openai_compact_v5"
+      },
+      {
+        "title": "ariso-ai/oats",
+        "full_name": "ariso-ai/oats",
+        "url": "https://github.com/ariso-ai/oats",
+        "source_type": "github",
+        "source_layer": "discovery",
+        "repo_id": 1247591069,
+        "owner": "ariso-ai",
+        "name": "oats",
+        "summary": "The free, open-source meeting-notes app for your Mac — offline transcription and AI notes, free in the cloud or 100% on-device.",
+        "interest_tags": [
+          "桌面工作台",
+          "效率办公"
+        ],
+        "domain_tags": [],
+        "tool_tags": [],
+        "mechanism_tags": [],
+        "highlight_one_liner": "Mac 会议录音转笔记，可全离线",
+        "highlight_keywords": [
+          "Mac 会议笔记",
+          "离线转录",
+          "端侧 AI 笔记",
+          "开源隐私"
+        ],
+        "reuse_direction": "把会议录音的离线转录与端侧 AI 笔记做成可切换云端/本地的 Mac 菜单栏应用，这一本地优先的隐私办公方向值得迁移。",
+        "minimal_mvp": "第一版先做 Mac 菜单栏录音入口，完成离线转录并生成会议笔记，支持导出文本。",
+        "selection_reason": "已经跨过最初冷启动阶段",
+        "is_revisit": false,
+        "revisit_reason": "",
+        "score": 19.3143,
+        "rank_score": 9.1669,
+        "stars_total": 113,
+        "stars_7d": null,
+        "stars_30d": null,
+        "forks_total": 11,
+        "watchers_total": null,
+        "created_at": "2026-05-23T14:18:05Z",
+        "pushed_at": "2026-12-21T01:16:15Z",
+        "updated_at": "2026-12-12T03:41:21Z",
+        "topics": [
+          "ai-notes",
+          "apple-silicon",
+          "local-first",
+          "macos",
+          "meeting-notes",
+          "menubar-app",
+          "mlx",
+          "on-device",
+          "open-source",
+          "privacy",
+          "rust",
+          "speech-to-text",
+          "tauri",
+          "transcription",
+          "vue"
+        ],
+        "semantic_bonus": 0.0,
+        "ai_noise": false,
+        "ai_match_score": 5,
+        "ai_priority": "medium",
+        "ai_rationale": "Mac 端离线转写加 AI 会议纪要应用，切中 AI 办公效率场景，但体量较小、差异化有限，值得观察。",
+        "value_tag": "可迁移机制",
+        "copy_generation_source": "openai",
+        "copy_prompt_version": "openai_compact_v5"
+      }
+    ],
+    "high_potential_layers": [
+      {
+        "key": "dev_tool",
+        "title": "开发工具推荐",
+        "description": "主要服务 builder，能直接用于构建、调试、部署或编排 AI 应用",
+        "empty_text": "今日暂无新增开发工具推荐。",
+        "items": [
+          {
+            "title": "BaaRai/ARTEX",
+            "full_name": "baarai/artex",
+            "url": "https://github.com/BaaRai/ARTEX",
+            "source_type": "github",
+            "source_layer": "discovery",
+            "repo_id": 1410961834,
+            "owner": "baarai",
+            "name": "artex",
+            "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+            "interest_tags": [
+              "开发者工具",
+              "工作流自动化",
+              "安全工具"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "每条发现都带证据的自主渗透测试",
+            "highlight_keywords": [
+              "自主渗透测试",
+              "证据可追溯",
+              "模型无关",
+              "自托管"
+            ],
+            "reuse_direction": "把 AI 代理执行渗透测试时逐条产出可复核证据的做法，迁移到漏洞扫描、红队演练等需要审计留痕的自动化安全检测流程。",
+            "minimal_mvp": "第一版先选一个授权目标，跑通从信息收集、漏洞验证到输出带证据报告的流程，并保留人工确认后再提交发现。",
+            "selection_reason": "项目仍处在较新的验证窗口；已有较强社区验证",
+            "is_revisit": false,
+            "revisit_reason": "",
+            "score": 35.05,
+            "rank_score": 38.2575,
+            "stars_total": "47783",
+            "stars_7d": null,
+            "stars_30d": null,
+            "forks_total": 17230,
+            "watchers_total": null,
+            "created_at": "2026-10-08T21:14:39Z",
+            "pushed_at": "2026-12-21T01:19:10Z",
+            "updated_at": "2026-12-21T02:08:51Z",
+            "topics": [
+              "ai",
+              "ai-agents",
+              "artex",
+              "autonomous-agents",
+              "bug-bounty",
+              "docker",
+              "golang",
+              "linux",
+              "llm",
+              "mcp",
+              "nextjs",
+              "penetration-testing",
+              "pentest",
+              "postgresql",
+              "rea",
+              "red-team",
+              "security",
+              "security-automation",
+              "sqlite",
+              "typescript"
+            ],
+            "semantic_bonus": 23.0,
+            "ai_noise": false,
+            "ai_match_score": 7,
+            "ai_priority": "headline",
+            "ai_rationale": "4.7 万星的自主渗透测试 AI Agent，自托管、模型无关且带证据链，是 AI 落地安全与自动化工作流的强验证案例，今日最值得看。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "title": "software-mansion/argent",
+            "full_name": "software-mansion/argent",
+            "url": "https://github.com/software-mansion/argent",
+            "source_type": "github",
+            "source_layer": "discovery",
+            "repo_id": 1164885639,
+            "owner": "software-mansion",
+            "name": "argent",
+            "summary": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.",
+            "interest_tags": [
+              "开发者工具",
+              "工作流自动化",
+              "桌面工作台"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "让编码 agent 直接操作真机与模拟器",
+            "highlight_keywords": [
+              "MCP/CLI 双入口",
+              "真机与模拟器",
+              "E2E 测试",
+              "省 token 的"
+            ],
+            "reuse_direction": "把移动端真机与模拟器的 UI 驱动、E2E 测试和性能剖析封装成 agent 可直接调用的 MCP/CLI 接口，让编码 agent 从写代码延伸到验证运行结果。",
+            "minimal_mvp": "先只接 iOS 模拟器：通过 MCP 暴露启动应用、点击输入、截图三个动作，让 agent 跑通一条登录 E2E 用例并回传失败截图。",
+            "selection_reason": "已有较强社区验证",
+            "is_revisit": false,
+            "revisit_reason": "",
+            "score": 33.6334,
+            "rank_score": 38.045,
+            "stars_total": "3420",
+            "stars_7d": null,
+            "stars_30d": null,
+            "forks_total": 175,
+            "watchers_total": null,
+            "created_at": "2026-02-23T15:38:39Z",
+            "pushed_at": "2026-12-20T23:30:17Z",
+            "updated_at": "2026-12-20T23:30:03Z",
+            "topics": [
+              "agent-skills",
+              "agentic",
+              "ai-agents",
+              "android",
+              "android-emulator",
+              "android-tv",
+              "apple-tv",
+              "claude-code",
+              "codex",
+              "coding-agents",
+              "expo",
+              "ios",
+              "ios-simulator",
+              "mcp",
+              "mcp-server",
+              "mobile-automation",
+              "mobile-testing",
+              "profiling",
+              "react-native",
+              "tvos"
+            ],
+            "semantic_bonus": 23.0,
+            "ai_noise": false,
+            "ai_match_score": 6,
+            "ai_priority": "high",
+            "ai_rationale": "面向 iOS/Android/Web 的 AI Agent 测试工具链，通过 MCP/CLI 驱动 UI 与 E2E 测试，属于 AI 赋能研发自动化的实用产品化方向。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "id": "1355591",
+            "title": "Agentcall",
+            "name": "Agentcall",
+            "repo_name": "agentcall-7",
+            "summary": "Your AI agents join meetings and speak 90+ languages",
+            "description": "agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.",
+            "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/W36JT3JUS2R5LE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Meetings",
+              "Developer Tools",
+              "Artificial Intelligence",
+              "GitHub",
+              "OpenAI Day"
+            ],
+            "topic_slugs": [
+              "meetings",
+              "developer-tools",
+              "artificial-intelligence",
+              "github",
+              "openai-day"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Rohan Chaubey"
+            ],
+            "votes_count": 414,
+            "comments_count": 125,
+            "featured_at": "2026-12-18T08:01:00Z",
+            "created_at": "2026-12-18T08:01:00Z",
+            "top_comments": [
+              "<p>Hi Product Hunt,<br></p><p>Anand here, one of the makers of <a href=\"https://agentcall.dev/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">agentcall</a> 👋<br></p><p>AI agents can do real work now, but they are still missing from the meeting where the work gets decided. Getting an agent into that meeting reliably has been hard. So we built agentcall, the meeting stack for agents. It's a skill your agent installs that lets it join a call like a teammate.<br></p><p>Here's what your agent can do:</p><ul><li><p>Join <strong>Google Meet, Zoom and Teams</strong>, requesting admission like any participant.</p></li><li><p>Work with <strong>Claude, Codex, Gemini, Cursor or any custom agent</strong> you build.</p></li><li><p>Listen and <strong>respond in real-time in 90+ languages</strong>.</p></li><li><p><strong>Share its screen, present slides</strong> and give <strong>live product demos</strong>.</p></li><li><p>Use its existing context and tools to look things up, answer questions and <strong>even change code while you're talking</strong>.</p></li><li><p>Join several meetings at once, with you controlling how it behaves and what it shares.</p></li></ul><p>Imagine asking your coding agent to join a standup, explain what it built, share its screen and make a change based on the team's feedback, all during the same call.<br></p><p>And it goes beyond coding. You can build agents that handle sales calls, product demos, customer support and interviews <strong>in your customers' own languages.</strong><br></p><p>We've spent months refining agentcall to make joining and participating in meetings reliable and affordable.<br></p><p>To try it, paste this into your agent:</p><p>Install skill from <a href=\"https://github.com/pattern-ai-labs/agentcall\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://github.com/pattern-ai-labs/agentcall</a><br></p><p>We'd love to hear from you. <strong>If your AI agent could join your next meeting, what would you ask it to do?</strong></p><p>We're here all day to answer questions and hear what worked and what felt awkward.<br></p><p>— Anand, Anoop and John</p>",
+              "<p>ok this would be great for language practice. could it do a mock speaking test in korean and then explain the mistakes in russian? people learning korean ask me for that all the time</p>",
+              "Congo man , and are you using own tts or sst or any api ?"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 2.0,
+            "launch_heat_score": 13.0,
+            "interest_tags": [
+              "开发者工具",
+              "效率办公"
+            ],
+            "domain_tags": [
+              "会议协作",
+              "开发者工具",
+              "企业沟通"
+            ],
+            "tool_tags": [
+              "AI agent",
+              "会议集成",
+              "多语言实时交互"
+            ],
+            "mechanism_tags": [
+              "实时语音响应",
+              "屏幕共享",
+              "Agent 接入"
+            ],
+            "author": "[REDACTED] / Rohan Chaubey",
+            "score": 41.1,
+            "why": "Product Hunt 当前获得 414 票、125 条评论；仍处在近期新品验证窗口",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把模型从单次回答升级成持续协作代理，强调上下文记忆与多步执行。",
+            "routing_confidence": 0.18,
+            "routing_interest": "",
+            "routing_reason": "Agentcall 是让通用 AI agent 以参会者身份加入会议的基础能力，核心任务是会议接入、实时多语言交互与演示。虽然提到面试、销售通话等场景，但这些只是通用会议 agent 的应用示例，并未明显服务 AI 面试官、语言陪练、邮件自动化或企业流程自动化等任一兴趣点的核心任务，因此不纳入 observation。",
+            "highlight_one_liner": "AI Agent 入会并说 90+ 种语言",
+            "highlight_keywords": [
+              "Agent 入会",
+              "90+ 语言",
+              "实时语音响应",
+              "屏幕共享"
+            ],
+            "reuse_direction": "把 AI Agent 作为可被邀请的参会者接入现有会议，并支持多语言实时语音回应，这一方向可迁移到跨语言会议、远程客服等需要 Agent 直接参与对话的场景。",
+            "minimal_mvp": "第一版先做一个可被拉进会议室的 Agent 参会者：接入会议音频，用实时语音识别与合成完成单轮问答，并先支持中英两种语言。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "414",
+            "heat_line": "🔥PH 414票｜125评"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "key": "knowledge",
+        "title": "知识内容",
+        "description": "主要提供帮助构建知识体系的 Knowledge Hub，主条目优先系统学习资源，特别新的讨论仅作 Plus 补充",
+        "empty_text": "今日暂无新增知识内容。",
+        "items": [
+          {
+            "title": "Hugging Face Agents Course（中文）",
+            "url": "https://huggingface.co/learn/agents-course/zh-CN/unit0/introduction",
+            "summary": "按单元讲 agent 基础、tool use、RAG、multi-agent、评测与可观测性，适合作为系统入门路径。",
+            "source_label": "Hugging Face",
+            "knowledge_label": "课程",
+            "knowledge_variant": "main",
+            "knowledge_intro_seed": "按单元讲 agent 基础、tool use、RAG、multi-agent、评测与可观测性，适合作为系统入门路径。",
+            "knowledge_priority": 124,
+            "knowledge_source": "knowledge_hub_config",
+            "knowledge_intro": "本课程按单元系统覆盖智能体基础、工具调用、RAG、多智能体、评测与可观测性，适合需要从零构建智能体开发知识体系的学习者作为系统入门路径"
+          },
+          {
+            "title": "微软 AI Agents for Beginners（中文）",
+            "url": "https://microsoft.github.io/ai-agents-for-beginners/translations/zh-CN/",
+            "summary": "面向初学者的连续课程，覆盖 agent 设计模式、tool use、memory、multi-agent、security 与 Agentic RAG。",
+            "source_label": "Microsoft",
+            "knowledge_label": "课程",
+            "knowledge_variant": "main",
+            "knowledge_intro_seed": "面向初学者的连续课程，覆盖 agent 设计模式、tool use、memory、multi-agent、security 与 Agentic RAG。",
+            "knowledge_priority": 122,
+            "knowledge_source": "knowledge_hub_config",
+            "knowledge_intro": "本课程面向初学者系统讲解 AI Agent 核心主题，覆盖智能体设计模式、工具使用、记忆、多智能体协作、安全与 Agentic RAG；适合需要从基础到进阶补齐 AI Agent 开发知识体系的读者"
+          }
+        ],
+        "groups": []
+      },
+      {
+        "key": "product",
+        "title": "产品形态",
+        "description": "主要服务终端用户或业务操作者，已有明确使用场景与产品闭环",
+        "empty_text": "今日暂无新增产品型对象。",
+        "items": [
+          {
+            "title": "ariso-ai/oats",
+            "full_name": "ariso-ai/oats",
+            "url": "https://github.com/ariso-ai/oats",
+            "source_type": "high_potential",
+            "source_layer": "discovery",
+            "repo_id": 1247591069,
+            "owner": "ariso-ai",
+            "name": "oats",
+            "summary": "The free, open-source meeting-notes app for your Mac — offline transcription and AI notes, free in the cloud or 100% on-device.",
+            "interest_tags": [
+              "桌面工作台",
+              "效率办公"
+            ],
+            "domain_tags": [],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "Mac 会议录音转笔记，可全离线",
+            "highlight_keywords": [
+              "Mac 会议笔记",
+              "离线转录",
+              "端侧 AI 笔记",
+              "开源隐私"
+            ],
+            "reuse_direction": "把会议录音的离线转录与端侧 AI 笔记做成可切换云端/本地的 Mac 菜单栏应用，这一本地优先的隐私办公方向值得迁移。",
+            "minimal_mvp": "第一版先做 Mac 菜单栏录音入口，完成离线转录并生成会议笔记，支持导出文本。",
+            "selection_reason": "已经跨过最初冷启动阶段",
+            "is_revisit": false,
+            "revisit_reason": "",
+            "score": 19.3143,
+            "rank_score": 9.1669,
+            "stars_total": "113",
+            "stars_7d": null,
+            "stars_30d": null,
+            "forks_total": 11,
+            "watchers_total": null,
+            "created_at": "2026-05-23T14:18:05Z",
+            "pushed_at": "2026-12-21T01:16:15Z",
+            "updated_at": "2026-12-12T03:41:21Z",
+            "topics": [
+              "ai-notes",
+              "apple-silicon",
+              "local-first",
+              "macos",
+              "meeting-notes",
+              "menubar-app",
+              "mlx",
+              "on-device",
+              "open-source",
+              "privacy",
+              "rust",
+              "speech-to-text",
+              "tauri",
+              "transcription",
+              "vue"
+            ],
+            "semantic_bonus": 0.0,
+            "ai_noise": false,
+            "ai_match_score": 5,
+            "ai_priority": "medium",
+            "ai_rationale": "Mac 端离线转写加 AI 会议纪要应用，切中 AI 办公效率场景，但体量较小、差异化有限，值得观察。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_label": "GitHub",
+            "heat_line": ""
+          },
+          {
+            "id": "1367462",
+            "title": "Inflow AI",
+            "name": "Inflow AI",
+            "repo_name": "inflow-ai-4",
+            "summary": "Bring AI to every text field for context aware output",
+            "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
+            "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Productivity",
+              "Artificial Intelligence",
+              "OpenAI Day"
+            ],
+            "topic_slugs": [
+              "productivity",
+              "artificial-intelligence",
+              "openai-day"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Akarsh Hegde"
+            ],
+            "votes_count": 370,
+            "comments_count": 101,
+            "featured_at": "2026-12-18T08:01:00Z",
+            "created_at": "2026-12-18T08:01:00Z",
+            "top_comments": [
+              "<p>Hey Product Hunt! 👋, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word.</p><p><br>Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details.</p><p>And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that!</p><p><br>What it does</p><p>- Drafts the reply you would send, in any text field, with one key</p><p>- Answers questions about your work from the chat in the notch</p><p>- Gives Claude and ChatGPT your context through MCP, only when you allow it</p><p>- Briefs you before meetings and, when you choose, takes the notes<br></p><p>What we care about</p><p>- Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves.</p><p>- Meetings are recorded only when you say so.</p><p>- Quick, accurate, and out of your way.</p><p><br>Try it today: download for Mac (Apple silicon) or Windows 11 at <a href=\"https://stayinflowai.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">stayinflowai.com</a>. Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear.</p><p><br>We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!</p>",
+              "<p>One of the biggest frustrations with AI tools is having to provide the same context repeatedly. Really like how Inflow brings AI directly into existing workflows without the constant context switching. The privacy-first approach and MCP integration make it even more compelling.</p>",
+              "<p>hello! i write half my messages in russian. does the writing key keep the thread's language or default to english?</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 4.0,
+            "launch_heat_score": 13.0,
+            "interest_tags": [
+              "效率办公"
+            ],
+            "domain_tags": [
+              "生产力",
+              "通用办公"
+            ],
+            "tool_tags": [
+              "上下文助手",
+              "MCP",
+              "会议记录"
+            ],
+            "mechanism_tags": [
+              "上下文感知生成",
+              "跨应用文本补全",
+              "工作上下文理解"
+            ],
+            "author": "[REDACTED] / Akarsh Hegde",
+            "score": 43.1,
+            "why": "Product Hunt 当前获得 370 票、101 条评论；仍处在近期新品验证窗口；产品形态已经比较完整",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+            "routing_confidence": 0.18,
+            "routing_interest": "",
+            "routing_reason": "产品是跨应用的通用上下文输入与会议助手，核心是提升任意文本字段的写作和沟通效率，并非明显服务法律、供应链、教育、邮件外联、任务管理等任一垂直兴趣点的核心任务。虽然涉及工作上下文和 MCP，但更偏通用生产力层，不应硬分配到企业自动化工作流或其他垂直场景。",
+            "highlight_one_liner": "任意输入框都能调起上下文补全",
+            "highlight_keywords": [
+              "跨应用文本补全",
+              "上下文感知生成",
+              "MCP 接入",
+              "会议记录联动"
+            ],
+            "reuse_direction": "把 AI 从独立聊天窗口搬进系统里每一个文本输入框，并让它先读取会议记录等真实工作上下文再生成内容，这个方向值得迁移到任何需要频繁填写文本的业务场景。",
+            "minimal_mvp": "先选一个高频输入场景（如邮件撰写或 CRM 备注框），接入会议记录作为上下文来源，做到在输入框内一键生成可直接发送的文本。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "370",
+            "heat_line": "🔥PH 370票｜101评"
+          },
+          {
+            "id": "1368016",
+            "title": "Snap by Brila",
+            "name": "Snap by Brila",
+            "repo_name": "snap-by-brila",
+            "summary": "Build a website from a single video of your business",
+            "description": "Film your shop, studio or café on your phone and say what you do, your hours and how to reach you. OpenAI's GPT-6.3 Astra watches and listens, then builds a one-page site in your words. Shaky footage is fine: photos from the video are upscaled and retouched, with blur and noise removed and lines straightened. Change anything by saying it out loud. Your site goes live free on brila.ai: a fast static page that Google, ChatGPT and other AI search can crawl and index.",
+            "url": "https://www.producthunt.com/products/snap-by-brila?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/Y745ODASLN2FEI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Website Builder",
+              "Artificial Intelligence",
+              "No-Code",
+              "OpenAI Day"
+            ],
+            "topic_slugs": [
+              "website-builder",
+              "artificial-intelligence",
+              "no-code",
+              "openai-day"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Ilnur Kalimullin"
+            ],
+            "votes_count": 268,
+            "comments_count": 91,
+            "featured_at": "2026-12-18T08:01:00Z",
+            "created_at": "2026-12-18T08:01:00Z",
+            "top_comments": [
+              "<p>If a customer's face ends up in the best frame, does it skip that frame</p>",
+              "<p>Congrats on the launch. How will we update a website once it is made, for instance a part ?</p>",
+              "<p>Very cool product. How do you work with in-app browsers from those apps that try to keep you browsing within their app? fb, telegram, instagram to name a few</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 2.0,
+            "launch_heat_score": 13.0,
+            "interest_tags": [
+              "开发者工具",
+              "内容创作"
+            ],
+            "domain_tags": [
+              "网站建设",
+              "小企业"
+            ],
+            "tool_tags": [
+              "网站生成器",
+              "无代码",
+              "视频转网站"
+            ],
+            "mechanism_tags": [
+              "视频理解",
+              "语音编辑",
+              "AI 建站"
+            ],
+            "author": "[REDACTED] / Ilnur Kalimullin",
+            "score": 40.45,
+            "why": "Product Hunt 当前获得 268 票、91 条评论；仍处在近期新品验证窗口",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+            "routing_confidence": 0.93,
+            "routing_interest": "",
+            "routing_reason": "产品核心是用手机视频和语音快速生成小企业单页网站，属于通用网站构建/无代码工具；虽涉及 AI 与内容生成，但不明显服务法律、供应链、教育、邮件、宠物、学习、旅行、求职、面试、仓储、任务管理、财务、企业自动化或语言陪练等给定兴趣点的核心任务。",
+            "highlight_one_liner": "拍一段门店视频，直接生成网站",
+            "highlight_keywords": [
+              "视频转网站",
+              "无代码建站",
+              "小企业官网",
+              "视频理解"
+            ],
+            "reuse_direction": "把视频理解接入建站流程，让商家用一段现成视频替代填表和选模板，是值得迁移的入口设计。",
+            "minimal_mvp": "先只支持上传一段 30 秒门店视频，自动抽取店名、服务、地址和画面素材，生成一页可编辑的落地页并支持导出。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "268",
+            "heat_line": "🔥PH 268票｜91评"
+          },
+          {
+            "id": "1303849",
+            "title": "Botato",
+            "name": "Botato",
+            "repo_name": "botato-3",
+            "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+            "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call.",
+            "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "topics": [
+              "Productivity",
+              "Meetings",
+              "Artificial Intelligence"
+            ],
+            "topic_slugs": [
+              "productivity",
+              "meetings",
+              "artificial-intelligence"
+            ],
+            "makers": [
+              "[REDACTED]",
+              "Rithesh Raghavan"
+            ],
+            "votes_count": 208,
+            "comments_count": 43,
+            "featured_at": "2026-12-19T08:01:00Z",
+            "created_at": "2026-12-19T08:01:00Z",
+            "top_comments": [
+              "<p>Hey PH 👋,<br></p><p>Ilyasy here, building Botato with <a href=\"https://www.producthunt.com/@farhn\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@farhn</a> , <a href=\"https://www.producthunt.com/@sanjay_shankarm\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"sanjay_shankarm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@sanjay_shankarm</a> , <a href=\"https://www.producthunt.com/@rithesh\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@rithesh</a> and <a href=\"https://www.producthunt.com/@tulasinath_reddy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@tulasinath_reddy</a> . Huge thanks to <a href=\"https://www.producthunt.com/@zaczuo\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@zaczuo</a> for hunting us!<br></p><p>We run most of our work through AI agents. They know our inbox, our docs and our calendar. Then a meeting starts and they're stuck outside the door. After the call, we were pasting meeting notes back into the agent by hand.</p><p>So we built Botato. <br><br>The agent you already use joins your Google Meet or Teams call (Zoom coming soon), and now it does more than listen: Ask it out loud or type @ name in the chat. It answers in the chat, or out loud. Ask for a report and it shares its screen with charts, or a web page if you allow it. Speak any language. It transcribes live, translates as you talk and answers in English. Now and then it offers to help. Type \"yes\" and it gets on with it. Want it gone? Type @ name leave.</p><p>After the call, your agent has the notes, decisions, action items and the full transcript, and can remind you what you promised.<br></p><p>It's not another note taker. It's your own agent (Hermes, OpenClaw, Grok Bot, Instinct, Muse and more), now in the room. You choose what it's allowed to do, and it's always labeled as an AI.<br></p><p>First 3 meetings are free, no card. PH community gets 50% off the first month with code <strong>ILOVEPH</strong>.<br></p><p>Which agent would you bring into your calls?<br></p><p>Here all day. Tell us where it breaks 🙏<br></p><p>Ilyasy, Farhan, Sanjay, Rithesh and Tulasinath :)</p><p><br></p>",
+              "<p>hey Ilyasy, if a client reads out a card or account number on the call, does it land in the transcript as is? or do you mask it 🤔</p>",
+              "<p>I already use AI agents for business automation. I'd be interested in using Botato to bring my agents into Microsoft Teams meetings, capture action items and automate follow-up tasks through n8n. Does it support custom agents and webhooks?</p>"
+            ],
+            "source": "Product Hunt",
+            "product_shape_score": 2.0,
+            "launch_heat_score": 13.0,
+            "interest_tags": [
+              "效率办公"
+            ],
+            "domain_tags": [
+              "会议协作",
+              "生产力"
+            ],
+            "tool_tags": [
+              "Google Meet",
+              "Microsoft Teams",
+              "AI agent"
+            ],
+            "mechanism_tags": [
+              "会议内 AI 助手",
+              "实时翻译",
+              "会后纪要"
+            ],
+            "author": "[REDACTED] / Rithesh Raghavan",
+            "score": 39.1,
+            "why": "Product Hunt 当前获得 208 票、43 条评论；仍处在近期新品验证窗口",
+            "band": "爆发新品",
+            "mechanism": "可迁移的机制在于把模型从单次回答升级成持续协作代理，强调上下文记忆与多步执行。",
+            "routing_confidence": 0.12,
+            "routing_interest": "",
+            "routing_reason": "产品定位是通用会议协作中的 AI agent 接入与实时辅助，属于横向生产力工具；虽涉及 agent、翻译和纪要，但未明显服务法律、供应链、教育、邮件外联、任务管理等任一给定垂直兴趣点的核心任务，因此不纳入 observation。",
+            "highlight_one_liner": "把自有 AI agent 拉进会议",
+            "highlight_keywords": [
+              "自有 agent 入会",
+              "实时翻译",
+              "会后纪要"
+            ],
+            "reuse_direction": "把用户已有的 AI agent 接入 Google Meet/Teams，在会中做实时翻译、会后自动生成纪要，这套接入方式值得迁移到其他会议协作产品。",
+            "minimal_mvp": "第一版先做 Google Meet 单平台接入：把自有 AI agent 拉进会议，输出实时翻译和会后纪要，让用户在会后能查看纪要。",
+            "value_tag": "可迁移机制",
+            "copy_generation_source": "openai",
+            "copy_prompt_version": "openai_compact_v5",
+            "source_type": "product_hunt_high_potential",
+            "source_label": "Product Hunt",
+            "stars_total": "208",
+            "heat_line": "🔥PH 208票｜43评"
+          },
+          {
+            "title": "spontaneousai/job-hunt-copilot",
+            "url": "https://github.com/spontaneousai/job-hunt-copilot",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟281",
+            "stars_total": "281",
+            "tags": [
+              "AI 面试官",
+              "工作流自动化"
+            ],
+            "interest_tags": [
+              "AI 面试官",
+              "工作流自动化"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "AI 求职定制简历与面试稿生成",
+            "reuse_direction": "把「AI 面试官 / 工作流自动化」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 AI 面试官 的轻量单任务工具",
+            "source_type": "observation_product",
+            "highlight_keywords": [
+              "AI 面试官",
+              "工作流自动化"
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "key": "hot",
+            "title": "热门样本",
+            "description": "来自 GitHub Trending / Product Hunt 等高热度候选，已具备更明显的市场验证。",
+            "empty_text": "今日暂无新增热门样本。",
+            "items": [
+              {
+                "title": "ariso-ai/oats",
+                "full_name": "ariso-ai/oats",
+                "url": "https://github.com/ariso-ai/oats",
+                "source_type": "high_potential",
+                "source_layer": "discovery",
+                "repo_id": 1247591069,
+                "owner": "ariso-ai",
+                "name": "oats",
+                "summary": "The free, open-source meeting-notes app for your Mac — offline transcription and AI notes, free in the cloud or 100% on-device.",
+                "interest_tags": [
+                  "桌面工作台",
+                  "效率办公"
+                ],
+                "domain_tags": [],
+                "tool_tags": [],
+                "mechanism_tags": [],
+                "highlight_one_liner": "Mac 会议录音转笔记，可全离线",
+                "highlight_keywords": [
+                  "Mac 会议笔记",
+                  "离线转录",
+                  "端侧 AI 笔记",
+                  "开源隐私"
+                ],
+                "reuse_direction": "把会议录音的离线转录与端侧 AI 笔记做成可切换云端/本地的 Mac 菜单栏应用，这一本地优先的隐私办公方向值得迁移。",
+                "minimal_mvp": "第一版先做 Mac 菜单栏录音入口，完成离线转录并生成会议笔记，支持导出文本。",
+                "selection_reason": "已经跨过最初冷启动阶段",
+                "is_revisit": false,
+                "revisit_reason": "",
+                "score": 19.3143,
+                "rank_score": 9.1669,
+                "stars_total": "113",
+                "stars_7d": null,
+                "stars_30d": null,
+                "forks_total": 11,
+                "watchers_total": null,
+                "created_at": "2026-05-23T14:18:05Z",
+                "pushed_at": "2026-12-21T01:16:15Z",
+                "updated_at": "2026-12-12T03:41:21Z",
+                "topics": [
+                  "ai-notes",
+                  "apple-silicon",
+                  "local-first",
+                  "macos",
+                  "meeting-notes",
+                  "menubar-app",
+                  "mlx",
+                  "on-device",
+                  "open-source",
+                  "privacy",
+                  "rust",
+                  "speech-to-text",
+                  "tauri",
+                  "transcription",
+                  "vue"
+                ],
+                "semantic_bonus": 0.0,
+                "ai_noise": false,
+                "ai_match_score": 5,
+                "ai_priority": "medium",
+                "ai_rationale": "Mac 端离线转写加 AI 会议纪要应用，切中 AI 办公效率场景，但体量较小、差异化有限，值得观察。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_label": "GitHub",
+                "heat_line": ""
+              },
+              {
+                "id": "1367462",
+                "title": "Inflow AI",
+                "name": "Inflow AI",
+                "repo_name": "inflow-ai-4",
+                "summary": "Bring AI to every text field for context aware output",
+                "description": "Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.",
+                "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "website_url": "https://www.producthunt.com/r/VBQVGKCTMHSFBN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "topics": [
+                  "Productivity",
+                  "Artificial Intelligence",
+                  "OpenAI Day"
+                ],
+                "topic_slugs": [
+                  "productivity",
+                  "artificial-intelligence",
+                  "openai-day"
+                ],
+                "makers": [
+                  "[REDACTED]",
+                  "Akarsh Hegde"
+                ],
+                "votes_count": 370,
+                "comments_count": 101,
+                "featured_at": "2026-12-18T08:01:00Z",
+                "created_at": "2026-12-18T08:01:00Z",
+                "top_comments": [
+                  "<p>Hey Product Hunt! 👋, we are so excited to be back and launching today!<br></p><p>Some of you know us from Meridian. Your feedback shaped everything that came next, and Inflow AI is the next step. Thank you for getting us here.</p><p>Here's what we couldn't stop thinking about: every reply starts with a hunt. The number in a doc, the decision from a meeting, the promise you made two days ago. AI tools only know what you tell them, so you spend minutes rebuilding the context before you write a word.</p><p><br>Wispr Flow showed how much faster speech-to-text can make writing. Inflow AI adds a layer on top: your work context. It builds an understanding of your work on your computer and brings it to your cursor, in any app. Press one key in a text field and the reply is there, with the right names, dates and details.</p><p>And people love it. We've been in beta for 30 days, and in the last few days alone the writing key was pressed more than 20,000 times. We are really excited about that!</p><p><br>What it does</p><p>- Drafts the reply you would send, in any text field, with one key</p><p>- Answers questions about your work from the chat in the notch</p><p>- Gives Claude and ChatGPT your context through MCP, only when you allow it</p><p>- Briefs you before meetings and, when you choose, takes the notes<br></p><p>What we care about</p><p>- Memory is built and kept on your computer. When Inflow AI writes, the request to the language model is what leaves.</p><p>- Meetings are recorded only when you say so.</p><p>- Quick, accurate, and out of your way.</p><p><br>Try it today: download for Mac (Apple silicon) or Windows 11 at <a href=\"https://stayinflowai.com\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">stayinflowai.com</a>. Every plan starts with a 7-day free trial. Pick the message you've been putting off, press the key, and watch it appear.</p><p><br>We'd love your take: which app should the writing key work best in, and what message do you keep rewriting from memory every day? We'll be here all day, replying to every comment. Thank you for building this with us!</p>",
+                  "<p>One of the biggest frustrations with AI tools is having to provide the same context repeatedly. Really like how Inflow brings AI directly into existing workflows without the constant context switching. The privacy-first approach and MCP integration make it even more compelling.</p>",
+                  "<p>hello! i write half my messages in russian. does the writing key keep the thread's language or default to english?</p>"
+                ],
+                "source": "Product Hunt",
+                "product_shape_score": 4.0,
+                "launch_heat_score": 13.0,
+                "interest_tags": [
+                  "效率办公"
+                ],
+                "domain_tags": [
+                  "生产力",
+                  "通用办公"
+                ],
+                "tool_tags": [
+                  "上下文助手",
+                  "MCP",
+                  "会议记录"
+                ],
+                "mechanism_tags": [
+                  "上下文感知生成",
+                  "跨应用文本补全",
+                  "工作上下文理解"
+                ],
+                "author": "[REDACTED] / Akarsh Hegde",
+                "score": 43.1,
+                "why": "Product Hunt 当前获得 370 票、101 条评论；仍处在近期新品验证窗口；产品形态已经比较完整",
+                "band": "爆发新品",
+                "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+                "routing_confidence": 0.18,
+                "routing_interest": "",
+                "routing_reason": "产品是跨应用的通用上下文输入与会议助手，核心是提升任意文本字段的写作和沟通效率，并非明显服务法律、供应链、教育、邮件外联、任务管理等任一垂直兴趣点的核心任务。虽然涉及工作上下文和 MCP，但更偏通用生产力层，不应硬分配到企业自动化工作流或其他垂直场景。",
+                "highlight_one_liner": "任意输入框都能调起上下文补全",
+                "highlight_keywords": [
+                  "跨应用文本补全",
+                  "上下文感知生成",
+                  "MCP 接入",
+                  "会议记录联动"
+                ],
+                "reuse_direction": "把 AI 从独立聊天窗口搬进系统里每一个文本输入框，并让它先读取会议记录等真实工作上下文再生成内容，这个方向值得迁移到任何需要频繁填写文本的业务场景。",
+                "minimal_mvp": "先选一个高频输入场景（如邮件撰写或 CRM 备注框），接入会议记录作为上下文来源，做到在输入框内一键生成可直接发送的文本。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_type": "product_hunt_high_potential",
+                "source_label": "Product Hunt",
+                "stars_total": "370",
+                "heat_line": "🔥PH 370票｜101评"
+              },
+              {
+                "id": "1368016",
+                "title": "Snap by Brila",
+                "name": "Snap by Brila",
+                "repo_name": "snap-by-brila",
+                "summary": "Build a website from a single video of your business",
+                "description": "Film your shop, studio or café on your phone and say what you do, your hours and how to reach you. OpenAI's GPT-6.3 Astra watches and listens, then builds a one-page site in your words. Shaky footage is fine: photos from the video are upscaled and retouched, with blur and noise removed and lines straightened. Change anything by saying it out loud. Your site goes live free on brila.ai: a fast static page that Google, ChatGPT and other AI search can crawl and index.",
+                "url": "https://www.producthunt.com/products/snap-by-brila?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "website_url": "https://www.producthunt.com/r/Y745ODASLN2FEI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "topics": [
+                  "Website Builder",
+                  "Artificial Intelligence",
+                  "No-Code",
+                  "OpenAI Day"
+                ],
+                "topic_slugs": [
+                  "website-builder",
+                  "artificial-intelligence",
+                  "no-code",
+                  "openai-day"
+                ],
+                "makers": [
+                  "[REDACTED]",
+                  "Ilnur Kalimullin"
+                ],
+                "votes_count": 268,
+                "comments_count": 91,
+                "featured_at": "2026-12-18T08:01:00Z",
+                "created_at": "2026-12-18T08:01:00Z",
+                "top_comments": [
+                  "<p>If a customer's face ends up in the best frame, does it skip that frame</p>",
+                  "<p>Congrats on the launch. How will we update a website once it is made, for instance a part ?</p>",
+                  "<p>Very cool product. How do you work with in-app browsers from those apps that try to keep you browsing within their app? fb, telegram, instagram to name a few</p>"
+                ],
+                "source": "Product Hunt",
+                "product_shape_score": 2.0,
+                "launch_heat_score": 13.0,
+                "interest_tags": [
+                  "开发者工具",
+                  "内容创作"
+                ],
+                "domain_tags": [
+                  "网站建设",
+                  "小企业"
+                ],
+                "tool_tags": [
+                  "网站生成器",
+                  "无代码",
+                  "视频转网站"
+                ],
+                "mechanism_tags": [
+                  "视频理解",
+                  "语音编辑",
+                  "AI 建站"
+                ],
+                "author": "[REDACTED] / Ilnur Kalimullin",
+                "score": 40.45,
+                "why": "Product Hunt 当前获得 268 票、91 条评论；仍处在近期新品验证窗口",
+                "band": "爆发新品",
+                "mechanism": "可迁移的机制在于把通用模型能力封装进具体产品形态，让用户按任务而不是按模型来消费能力。",
+                "routing_confidence": 0.93,
+                "routing_interest": "",
+                "routing_reason": "产品核心是用手机视频和语音快速生成小企业单页网站，属于通用网站构建/无代码工具；虽涉及 AI 与内容生成，但不明显服务法律、供应链、教育、邮件、宠物、学习、旅行、求职、面试、仓储、任务管理、财务、企业自动化或语言陪练等给定兴趣点的核心任务。",
+                "highlight_one_liner": "拍一段门店视频，直接生成网站",
+                "highlight_keywords": [
+                  "视频转网站",
+                  "无代码建站",
+                  "小企业官网",
+                  "视频理解"
+                ],
+                "reuse_direction": "把视频理解接入建站流程，让商家用一段现成视频替代填表和选模板，是值得迁移的入口设计。",
+                "minimal_mvp": "先只支持上传一段 30 秒门店视频，自动抽取店名、服务、地址和画面素材，生成一页可编辑的落地页并支持导出。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_type": "product_hunt_high_potential",
+                "source_label": "Product Hunt",
+                "stars_total": "268",
+                "heat_line": "🔥PH 268票｜91评"
+              },
+              {
+                "id": "1303849",
+                "title": "Botato",
+                "name": "Botato",
+                "repo_name": "botato-3",
+                "summary": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+                "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call.",
+                "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "website_url": "https://www.producthunt.com/r/TH3KFCDYRQ4Z57?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+                "topics": [
+                  "Productivity",
+                  "Meetings",
+                  "Artificial Intelligence"
+                ],
+                "topic_slugs": [
+                  "productivity",
+                  "meetings",
+                  "artificial-intelligence"
+                ],
+                "makers": [
+                  "[REDACTED]",
+                  "Rithesh Raghavan"
+                ],
+                "votes_count": 208,
+                "comments_count": 43,
+                "featured_at": "2026-12-19T08:01:00Z",
+                "created_at": "2026-12-19T08:01:00Z",
+                "top_comments": [
+                  "<p>Hey PH 👋,<br></p><p>Ilyasy here, building Botato with <a href=\"https://www.producthunt.com/@farhn\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@farhn</a> , <a href=\"https://www.producthunt.com/@sanjay_shankarm\" data-node-type=\"mention\" data-mention-type=\"user\" data-mention-id=\"sanjay_shankarm\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@sanjay_shankarm</a> , <a href=\"https://www.producthunt.com/@rithesh\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@rithesh</a> and <a href=\"https://www.producthunt.com/@tulasinath_reddy\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@tulasinath_reddy</a> . Huge thanks to <a href=\"https://www.producthunt.com/@zaczuo\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">@zaczuo</a> for hunting us!<br></p><p>We run most of our work through AI agents. They know our inbox, our docs and our calendar. Then a meeting starts and they're stuck outside the door. After the call, we were pasting meeting notes back into the agent by hand.</p><p>So we built Botato. <br><br>The agent you already use joins your Google Meet or Teams call (Zoom coming soon), and now it does more than listen: Ask it out loud or type @ name in the chat. It answers in the chat, or out loud. Ask for a report and it shares its screen with charts, or a web page if you allow it. Speak any language. It transcribes live, translates as you talk and answers in English. Now and then it offers to help. Type \"yes\" and it gets on with it. Want it gone? Type @ name leave.</p><p>After the call, your agent has the notes, decisions, action items and the full transcript, and can remind you what you promised.<br></p><p>It's not another note taker. It's your own agent (Hermes, OpenClaw, Grok Bot, Instinct, Muse and more), now in the room. You choose what it's allowed to do, and it's always labeled as an AI.<br></p><p>First 3 meetings are free, no card. PH community gets 50% off the first month with code <strong>ILOVEPH</strong>.<br></p><p>Which agent would you bring into your calls?<br></p><p>Here all day. Tell us where it breaks 🙏<br></p><p>Ilyasy, Farhan, Sanjay, Rithesh and Tulasinath :)</p><p><br></p>",
+                  "<p>hey Ilyasy, if a client reads out a card or account number on the call, does it land in the transcript as is? or do you mask it 🤔</p>",
+                  "<p>I already use AI agents for business automation. I'd be interested in using Botato to bring my agents into Microsoft Teams meetings, capture action items and automate follow-up tasks through n8n. Does it support custom agents and webhooks?</p>"
+                ],
+                "source": "Product Hunt",
+                "product_shape_score": 2.0,
+                "launch_heat_score": 13.0,
+                "interest_tags": [
+                  "效率办公"
+                ],
+                "domain_tags": [
+                  "会议协作",
+                  "生产力"
+                ],
+                "tool_tags": [
+                  "Google Meet",
+                  "Microsoft Teams",
+                  "AI agent"
+                ],
+                "mechanism_tags": [
+                  "会议内 AI 助手",
+                  "实时翻译",
+                  "会后纪要"
+                ],
+                "author": "[REDACTED] / Rithesh Raghavan",
+                "score": 39.1,
+                "why": "Product Hunt 当前获得 208 票、43 条评论；仍处在近期新品验证窗口",
+                "band": "爆发新品",
+                "mechanism": "可迁移的机制在于把模型从单次回答升级成持续协作代理，强调上下文记忆与多步执行。",
+                "routing_confidence": 0.12,
+                "routing_interest": "",
+                "routing_reason": "产品定位是通用会议协作中的 AI agent 接入与实时辅助，属于横向生产力工具；虽涉及 agent、翻译和纪要，但未明显服务法律、供应链、教育、邮件外联、任务管理等任一给定垂直兴趣点的核心任务，因此不纳入 observation。",
+                "highlight_one_liner": "把自有 AI agent 拉进会议",
+                "highlight_keywords": [
+                  "自有 agent 入会",
+                  "实时翻译",
+                  "会后纪要"
+                ],
+                "reuse_direction": "把用户已有的 AI agent 接入 Google Meet/Teams，在会中做实时翻译、会后自动生成纪要，这套接入方式值得迁移到其他会议协作产品。",
+                "minimal_mvp": "第一版先做 Google Meet 单平台接入：把自有 AI agent 拉进会议，输出实时翻译和会后纪要，让用户在会后能查看纪要。",
+                "value_tag": "可迁移机制",
+                "copy_generation_source": "openai",
+                "copy_prompt_version": "openai_compact_v5",
+                "source_type": "product_hunt_high_potential",
+                "source_label": "Product Hunt",
+                "stars_total": "208",
+                "heat_line": "🔥PH 208票｜43评"
+              }
+            ]
+          },
+          {
+            "key": "potential",
+            "title": "潜力样本",
+            "description": "来自长尾观察或较早期验证阶段，但方向和切口值得继续跟踪。",
+            "empty_text": "今日暂无新增潜力样本。",
+            "items": [
+              {
+                "title": "spontaneousai/job-hunt-copilot",
+                "url": "https://github.com/spontaneousai/job-hunt-copilot",
+                "website_url": "",
+                "summary": "",
+                "description": "",
+                "source_label": "GitHub",
+                "heat_line": "🌟281",
+                "stars_total": "281",
+                "tags": [
+                  "AI 面试官",
+                  "工作流自动化"
+                ],
+                "interest_tags": [
+                  "AI 面试官",
+                  "工作流自动化"
+                ],
+                "tool_tags": [],
+                "mechanism_tags": [],
+                "highlight_one_liner": "AI 求职定制简历与面试稿生成",
+                "reuse_direction": "把「AI 面试官 / 工作流自动化」封装成更明确的岗位或任务入口",
+                "minimal_mvp": "先做一个面向 AI 面试官 的轻量单任务工具",
+                "source_type": "observation_product",
+                "highlight_keywords": [
+                  "AI 面试官",
+                  "工作流自动化"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "idea_items": [
+      {
+        "title": "AI 面试官",
+        "need_line": "候选人需要在面试中快速给出可信、贴合岗位的回答，招聘方则需要判断回答是否真实来自本人经历。",
+        "status_line": "目前候选人一侧用 AI 面试助手实时转写问题并生成答案跟读，或通过 take-home project 在熟悉环境完成小项目；招聘方靠读稿感、常识矛盾和突然断线等异常反查作弊，也有工具按岗位从个人项目素材库自动生成定制简历、面试讲稿和模拟面试。",
+        "direction_line": "值得跟踪的是把个人项目素材库与过程留痕结合，自动生成可追问的细节问题和核验材料，并叠加针对 AI 辅助作答的实时行为识别，让评估从背题答案转向经历可核验。",
+        "source_urls": [
+          "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+          "https://zhuanlan.zhihu.com/p/1893251682466501414"
+        ],
+        "source_platforms": [],
+        "tags": [
+          "AI 面试官"
+        ]
+      },
+      {
+        "title": "AI 任务管理",
+        "need_line": "用户想把散落在文档、聊天和编码工具里的待办与想法统一管理，但现有任务工具分类维护繁琐、跨工具同步困难，难以按项目和场景自动归位并及时提醒。",
+        "status_line": "现在主要靠 GTD 方法论配合 OmniFocus 等工具手工建目录和自定义透视，或试用 Google Tasks、微软待办、滴答清单但各有短板；另一条路是用 MCP 把飞书文档和任务接进 Cursor、Claude Code 等编码工具，或在 LayerPx 里把杂乱想法整理成计划树。",
+        "direction_line": "值得跟踪的是能自动把散乱待办和想法归入项目与场景视图、在恰当时刻主动提醒的智能整理层，以及让 AI 编码工具直接读写团队任务系统的 MCP 类接入方式。",
+        "source_urls": [
+          "https://zhuanlan.zhihu.com/p/2031709592678291398",
+          "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+        ],
+        "source_platforms": [],
+        "tags": [
+          "AI 任务管理"
+        ]
+      },
+      {
+        "title": "邮件自动化工具",
+        "need_line": "销售跟进沉默客户时，需要先确认邮箱能送达，再按客户阶段自动排期跟进，但模板和验证工具分散，全靠人工维护。",
+        "status_line": "现在靠人肉维护 12 类跟进模板表，再拼 MailTester、VerifyEmailAddress 等免费工具分散做邮箱验证和域名/IP 拉黑、投诉查询，尚未与送达率和跟进节奏打通。",
+        "direction_line": "值得跟踪的是把送达率预检（邮箱有效性、域名/IP 拉黑与投诉率）与按客户阶段触发的跟进序列合成一条流水线，让沉默客户按报价有效期、产品目录推送、目的国节假日等节点自动排期。",
+        "source_urls": [
+          "https://zhuanlan.zhihu.com/p/1940813943007322827",
+          "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+        ],
+        "source_platforms": [],
+        "tags": [
+          "邮件自动化工具"
+        ]
+      }
+    ],
+    "interest_sections": [
+      {
+        "title": "AI 面试官",
+        "summary": "这一组信号主要来自 zhihu、GitHub，主要观察是 AI 面试的供需两端已经错位：候选人用工具生成答案，面试官靠行为异常反查，而真正缺的是能在一小时内验证真实工作经历的评估材料。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790 ｜ https://zhuanlan.zhihu.com/p/1893251682466501414",
+            "source_labels": [
+              "知乎",
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+              "https://zhuanlan.zhihu.com/p/1893251682466501414"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "目前做法分为两路：候选人一侧用 AI 面试助手实时转写面试官问题并据此生成答案跟读，或用 take-home project 在熟悉环境中完成小项目；招聘方则靠读稿感、科技常识矛盾、突然断线等异常行为反查作弊，同时有 job-hunt-copilot 这类工具按岗位从个人项目素材库自动生成定制简历、面试讲稿和模拟面试。",
+            "source": "social",
+            "url": "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790 ｜ https://zhuanlan.zhihu.com/p/1893251682466501414",
+            "source_labels": [
+              "知乎",
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+              "https://zhuanlan.zhihu.com/p/1893251682466501414"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是把项目素材库与过程留痕结合起来的评估材料生成方向：同一份个人项目既能生成讲稿，也能生成可追问的细节问题，让面试官验证真实性，从而把竞争焦点从背题答案转向经历可核验；同时应跟踪针对 AI 辅助作答的实时行为识别。",
+            "source": "synthesis",
+            "url": "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790 ｜ https://zhuanlan.zhihu.com/p/1893251682466501414",
+            "source_labels": [
+              "知乎",
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+              "https://zhuanlan.zhihu.com/p/1893251682466501414"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "spontaneousai/job-hunt-copilot",
+            "url": "https://github.com/spontaneousai/job-hunt-copilot",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟281",
+            "stars_total": "281",
+            "tags": [
+              "AI 面试官",
+              "工作流自动化"
+            ],
+            "interest_tags": [
+              "AI 面试官",
+              "工作流自动化"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "AI 求职定制简历与面试稿生成",
+            "reuse_direction": "把「AI 面试官 / 工作流自动化」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 AI 面试官 的轻量单任务工具"
+          }
+        ]
+      },
+      {
+        "title": "AI 任务管理",
+        "summary": "这一组信号主要来自 zhihu、GitHub、Product Hunt，核心观察是任务管理的痛点已从“记下来”转向“从海量条目里按场景筛出当下该做的那一条”，AI 侧雏形目前集中在想法转计划树和任务系统接进编码工具两端，而其中一条知乎讨论其实是 Windows 任务管理器功能膨胀卡顿，属同名不同事。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/2031709592678291398",
+              "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "现状是靠 GTD 方法论配合 OmniFocus 这类工具的目录分类与自定义透视来执行，Google Task、微软任务清单、滴答清单都试过但各有短板；另一条线是把飞书文档与任务通过 MCP 接进 Cursor、Claude Code 等编码工具，或在 LayerPx 里把杂乱想法整理成计划树。",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/2031709592678291398",
+              "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是能把散乱待办和想法自动归入项目与场景视图、并在恰当时刻主动提醒的整理层，以及让 AI 编码工具直接读写团队任务系统的 MCP 类接入方式。",
+            "source": "synthesis",
+            "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/2031709592678291398",
+              "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "cso1z/Feishu-MCP",
+            "url": "https://github.com/cso1z/Feishu-MCP",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟757",
+            "stars_total": "757",
+            "tags": [
+              "AI 任务管理",
+              "开发者工具"
+            ],
+            "interest_tags": [
+              "AI 任务管理",
+              "开发者工具"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "飞书文档与任务管理 MCP 工具",
+            "reuse_direction": "把「AI 任务管理 / 开发者工具」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 AI 任务管理 的轻量单任务工具"
+          },
+          {
+            "title": "LayerPx",
+            "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "From messy ideas to a plan tree for solo or team work",
+            "description": "LayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.",
+            "source_label": "Product Hunt",
+            "heat_line": "▲630｜💬247",
+            "stars_total": "630",
+            "tags": [
+              "AI 任务管理",
+              "开发者工具",
+              "效率办公",
+              "任务管理",
+              "项目管理",
+              "团队协作"
+            ],
+            "interest_tags": [
+              "AI 任务管理",
+              "开发者工具",
+              "效率办公"
+            ],
+            "tool_tags": [
+              "可视化规划",
+              "计划树",
+              "MCP 集成"
+            ],
+            "mechanism_tags": [
+              "自然语言转计划",
+              "层级任务拆解",
+              "AI 辅助规划"
+            ],
+            "highlight_one_liner": "LayerPx 将杂乱想法转为计划树",
+            "reuse_direction": "优先复用「自然语言转计划 / 层级任务拆解」这条能力链，把 AI 任务管理 做成单任务工具入口",
+            "minimal_mvp": "先做一个面向 AI 任务管理 的轻量工具，优先覆盖「可视化规划 / 计划树」"
+          }
+        ]
+      },
+      {
+        "title": "邮件自动化工具",
+        "summary": "这一组信号主要来自 zhihu、GitHub、Product Hunt，核心观察是外贸销售已把“客户不回邮件”当常态、用模板表加零散验证工具硬扛，真正的空白在送达率预检与分阶段跟进排期的衔接处。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1940813943007322827",
+              "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "现在靠人肉维护 12 类跟进模板表，再拼一堆免费小工具（MailTester、VerifyEmailAddress 等邮箱验证，以及邮箱/IP 拉黑与投诉次数查询）分散使用；产品侧只有 Revternal 这类把 demo 观众转成潜客名单、mcp_agent_mail 这类 agent 间邮件协调的相邻尝试，都还没接到“送达率+跟进节奏”这条链上。",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1940813943007322827",
+              "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是把送达率预检（邮箱有效性、域名/IP 拉黑与投诉率）和按客户阶段触发的跟进序列合成一条流水线，让沉默客户按报价有效期、产品目录推送、目的国节假日等节点自动排期，而不是让销售自己记模板。",
+            "source": "synthesis",
+            "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+            "source_labels": [
+              "社媒",
+              "知乎"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/1940813943007322827",
+              "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "Dicklesworthstone/mcp_agent_mail",
+            "url": "https://github.com/Dicklesworthstone/mcp_agent_mail",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟2257",
+            "stars_total": "2257",
+            "tags": [
+              "邮件自动化工具",
+              "开发者工具",
+              "知识检索/RAG"
+            ],
+            "interest_tags": [
+              "邮件自动化工具",
+              "开发者工具",
+              "知识检索/RAG"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "AI编码代理异步协调层",
+            "reuse_direction": "把「邮件自动化工具 / 开发者工具」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 邮件自动化工具 的轻量单任务工具"
+          },
+          {
+            "title": "Revternal",
+            "url": "https://www.producthunt.com/products/revternal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "website_url": "https://www.producthunt.com/r/S6DLNKDVLG3T6W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+            "summary": "Turn your product demo into a list of potential customers",
+            "description": "Upload your product demo or sales calls. Let GPT-6.3 Astra understand what you're building and Revternal discover who you should sell to. Programmatically find relevant decision-makers within targeted accounts and enrich their full profiles, access contact details and generate personalised outreach based on their recent social posts directly in your agentic sales workflows. Revternal brings real-time people and company data intelligence to ChatGPT and Codex through our full suite of APIs & MCP.",
+            "source_label": "Product Hunt",
+            "heat_line": "▲173｜💬32",
+            "stars_total": "173",
+            "tags": [
+              "邮件自动化工具",
+              "销售",
+              "B2B 获客",
+              "销售线索",
+              "销售线索挖掘",
+              "联系人数据增强"
+            ],
+            "interest_tags": [
+              "邮件自动化工具"
+            ],
+            "tool_tags": [
+              "销售线索挖掘",
+              "联系人数据增强",
+              "个性化外联"
+            ],
+            "mechanism_tags": [
+              "决策人发现",
+              "资料增强",
+              "个性化外联"
+            ],
+            "highlight_one_liner": "Revternal 将产品演示转为潜客名单",
+            "reuse_direction": "优先复用「决策人发现 / 资料增强」这条能力链，把 邮件自动化工具 做成单任务工具入口",
+            "minimal_mvp": "先做一个面向 邮件自动化工具 的轻量工具，优先覆盖「销售线索挖掘 / 联系人数据增强」"
+          }
+        ]
+      },
+      {
+        "title": "供应链分析 Agent",
+        "summary": "这一组信号主要来自 zhihu、GitHub，显示供应链补货的真实瓶颈不在算法而在经验与外部变化难以数据化，可复用决策 Agent 若能承载约束显式化与方案比选，比继续堆库存模型更贴近落地需求。",
+        "items": [
+          {
+            "title": "需求",
+            "paragraph": "",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/342366466 ｜ https://zhuanlan.zhihu.com/p/693627895",
+            "source_labels": [
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/342366466",
+              "https://zhuanlan.zhihu.com/p/693627895"
+            ]
+          },
+          {
+            "title": "现状",
+            "paragraph": "实际工作中大家普遍用 JIT 叠加安全库存、按库存周转天数反推补货量这类朴素方法，工具侧靠 Excel、VBA、PowerQuery 做需求预测和库存管理，少数场景才用 Eviews 做预测分析或用 Supply chain guru 做库存投资与运输费用仿真。",
+            "source": "social",
+            "url": "https://zhuanlan.zhihu.com/p/342366466 ｜ https://zhuanlan.zhihu.com/p/693627895",
+            "source_labels": [
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/342366466",
+              "https://zhuanlan.zhihu.com/p/693627895"
+            ]
+          },
+          {
+            "title": "方向跟踪",
+            "paragraph": "值得跟踪的是让决策型 Agent 承接“把经验和外部约束显式化为可调参数”这一步，在补货场景里做约束增删与方案比选，而不是再复刻一套库存理论模型。",
+            "source": "synthesis",
+            "url": "https://zhuanlan.zhihu.com/p/342366466 ｜ https://zhuanlan.zhihu.com/p/693627895",
+            "source_labels": [
+              "社媒"
+            ],
+            "source_url_list": [
+              "https://zhuanlan.zhihu.com/p/342366466",
+              "https://zhuanlan.zhihu.com/p/693627895"
+            ]
+          }
+        ],
+        "product_items": [
+          {
+            "title": "johnson7788/DecisionAgent",
+            "url": "https://github.com/johnson7788/DecisionAgent",
+            "website_url": "",
+            "summary": "",
+            "description": "",
+            "source_label": "GitHub",
+            "heat_line": "🌟29",
+            "stars_total": "29",
+            "tags": [
+              "供应链分析 Agent",
+              "企业自动化工作流"
+            ],
+            "interest_tags": [
+              "供应链分析 Agent",
+              "企业自动化工作流"
+            ],
+            "tool_tags": [],
+            "mechanism_tags": [],
+            "highlight_one_liner": "多场景辅助决策智能 Agent 系统",
+            "reuse_direction": "把「供应链分析 Agent / 企业自动化工作流」封装成更明确的岗位或任务入口",
+            "minimal_mvp": "先做一个面向 供应链分析 Agent 的轻量单任务工具"
+          }
+        ]
+      }
+    ],
+    "vendor_news_items": [
+      {
+        "title": "Mistral SDK python - v3.5.0 - 2026-10-25 19:52:34 发布",
+        "url": "https://github.com/mistralai/client-python/releases/tag/v3.5.0",
+        "source_name": "Mistral SDK Releases",
+        "source_url": "https://github.com/mistralai/client-python/releases",
+        "published_at": "2026-11-23T17:39:55Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "# Generated by Speakeasy CLI ## 2026-10-25 19:48:15 ### API changes #### Schema changes - Added response enum value `max` across beta conversations, beta agents (10 operations). - Added request enum value `max` across beta conversations, beta agents, chat, agents (7 operations). ### Changes Based on: - OpenAPI Doc - Speakeasy CLI 1.796.4 (2.935.1) https://github.com/speakeasy-api/speakeasy ### Generated - [python v3.5.0] . ### Releases - [PyPI v3.5.0] https://pypi.org/project/mistralai/3.5.0 - . Publishing Completed",
+        "summary": "Mistral 发布 Python SDK v3.5.0，在 beta conversations、beta agents、chat、agents 等接口的请求与响应枚举中新增 `max` 取值。",
+        "impact_points": [
+          "Mistral AI 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。",
+          "这类更新会优先影响 Agent 与工作流型应用的执行方式和稳定性。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。",
+          "关注它是否能减少多步任务中的人工接管频率。"
+        ],
+        "vendor_tags": [
+          "Mistral AI"
+        ],
+        "mechanism_tags": [
+          "Agent",
+          "API"
+        ],
+        "categories": [
+          "Release",
+          "SDK",
+          "API"
+        ],
+        "impact_score": 74,
+        "age_days": 28,
+        "summary_short": "Mistral 发布 Python SDK v3.5.0",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Google Gen AI SDK v3.11.0 发布",
+        "url": "https://github.com/googleapis/python-genai/releases/tag/v3.11.0",
+        "source_name": "Google Gemini SDK Releases",
+        "source_url": "https://github.com/googleapis/python-genai/releases",
+        "published_at": "2026-12-16T17:06:52Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "## [3.11.0](https://github.com/googleapis/python-genai/compare/v3.10.0...v3.11.0) (2026-12-16) ### Features * Expose \"auto\" video processing mode in Interactions API SDKs ([db47352](https://github.com/googleapis/python-genai/commit/db47352a07c73da1184d4ef919a6b97e29e532df)) * Publish Live Interactions audio, transcript, standby, and input_mode surface to public SDKs ([acce1f3](https://github.com/googleapis/python-genai/commit/acce1f3554ee3f73c33932d2c610a72a2e255d0b)) ### Bug Fixes * Allow multiSpeakerVoiceConfig in Live API speechConfig ([038027e](https://github.com/googleapis/python-genai/commit/038027e6aaff6e826da35b086b2d28d98a608321))",
+        "summary": "Google 发布 Gen AI SDK v3.11.0，在 Interactions API SDK 中开放 auto 视频处理模式，并将 Live Interactions 的音频、转录、待机与 input_mode 接口公开至 SDK，同时修复 Live API speechConfig 对 multiSpeakerVoiceConfig 的支持。",
+        "impact_points": [
+          "Google / Gemini 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。",
+          "多模态能力增强后，内容生成、理解和输入方式会有新的产品机会。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。",
+          "关注多模态能力是否已经足够稳定到可以进入产品主链路。"
+        ],
+        "vendor_tags": [
+          "Google",
+          "Gemini"
+        ],
+        "mechanism_tags": [
+          "Multimodal",
+          "API"
+        ],
+        "categories": [
+          "Release",
+          "SDK",
+          "API"
+        ],
+        "impact_score": 66,
+        "age_days": 5,
+        "summary_short": "Google 发布 Gen AI SDK 3.11",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "GLM-5.4 模型 API 上线",
+        "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4",
+        "source_name": "智谱新功能发布",
+        "source_url": "https://docs.bigmodel.cn/cn/update/new-releases",
+        "published_at": "2026-12-02T00:00:00Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "💬 GLM-5.4 支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入 原生支持图像、视频、文件多模态输入，1M 上下文，最大输出 128K 标准API 端点默认开启保留式思考（ thinking.clear_thinking 默认 false ），其余协议与 GLM-5.3 保持一致",
+        "summary": "智谱上线 GLM-5.4 模型 API，支持 OpenAI Chat Completion / Response 与 Anthropic Message 协议接入，原生支持图像、视频、文件多模态输入，上下文 1M、最大输出 128K，标准 API 端点默认开启保留式思考。",
+        "impact_points": [
+          "智谱 / GLM 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。"
+        ],
+        "vendor_tags": [
+          "智谱",
+          "GLM"
+        ],
+        "mechanism_tags": [
+          "API"
+        ],
+        "categories": [
+          "Release"
+        ],
+        "impact_score": 66,
+        "age_days": 19,
+        "summary_short": "智谱上线 GLM-5.4 模型 API",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "source_name": "OpenAI News",
+        "source_url": "https://openai.com/news/",
+        "published_at": "2026-12-18T08:00:00Z",
+        "event_type": "api_tool_launch",
+        "raw_summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "summary": "OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 OpenAI API 带来全双工视频能力，可在实时聆听并回应的同时看到用户分享的内容。",
+        "impact_points": [
+          "OpenAI 开放新 API / 工具后，开发者可以直接把上游能力接入现有工作流。",
+          "多模态能力增强后，内容生成、理解和输入方式会有新的产品机会。"
+        ],
+        "watch_items": [
+          "关注新 API / 工具是否附带调用限制、权限门槛或额外工程复杂度。",
+          "关注多模态能力是否已经足够稳定到可以进入产品主链路。"
+        ],
+        "vendor_tags": [
+          "OpenAI"
+        ],
+        "mechanism_tags": [
+          "Multimodal",
+          "API"
+        ],
+        "categories": [
+          "Release"
+        ],
+        "impact_score": 62,
+        "age_days": 3,
+        "summary_short": "OpenAI 发布 GPT-Live-1.2 全双工视频模型",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Introducing GLM 5.4 on Amazon Bedrock",
+        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+        "source_name": "AWS Machine Learning Blog",
+        "source_url": "https://aws.amazon.com/blogs/machine-learning/",
+        "published_at": "2026-12-18T19:10:24Z",
+        "event_type": "model_launch",
+        "raw_summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+        "summary": "Z.ai 的旗舰模型 GLM 5.4 已在 Amazon Bedrock 上线，可通过控制台、Python API 调用并接入 OpenCode 用于 AI 辅助编程。",
+        "impact_points": [
+          "AWS / Bedrock 发布新模型后，相关应用的能力上限和产品包装空间会立刻变化。"
+        ],
+        "watch_items": [
+          "关注新模型是否真的在关键场景里带来更稳定的结果与更好的成本结构。"
+        ],
+        "vendor_tags": [
+          "AWS",
+          "Bedrock"
+        ],
+        "mechanism_tags": [],
+        "categories": [
+          "Amazon Bedrock",
+          "Announcements",
+          "Intermediate (200)"
+        ],
+        "impact_score": 60,
+        "age_days": 3,
+        "summary_short": "Z.ai 在 Bedrock 上线 GLM 5.4",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+        "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+        "source_name": "NVIDIA Technical Blog",
+        "source_url": "https://developer.nvidia.com/blog/",
+        "published_at": "2026-12-17T18:00:00Z",
+        "event_type": "capability_upgrade",
+        "raw_summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+        "summary": "NVIDIA 技术博客发布教程，介绍如何用 PyTorch 微调 Nemotron 3.5 Decision 模型，以适配金融新闻等领域特定决策工作流。",
+        "impact_points": [
+          "NVIDIA 对关键能力的升级可能改变某类产品的可行交互方式。",
+          "这类更新会优先影响 Agent 与工作流型应用的执行方式和稳定性。"
+        ],
+        "watch_items": [
+          "关注这次更新是否会改变我们对相关高价值方向的优先级判断。"
+        ],
+        "vendor_tags": [
+          "NVIDIA"
+        ],
+        "mechanism_tags": [
+          "Workflow"
+        ],
+        "categories": [],
+        "impact_score": 58,
+        "age_days": 4,
+        "summary_short": "NVIDIA 发布 Nemotron 3.5 Decision 微调教程",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+        "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+        "source_name": "Microsoft Azure Blog",
+        "source_url": "https://azure.microsoft.com/en-us/blog/",
+        "published_at": "2026-12-09T18:00:00Z",
+        "event_type": "capability_upgrade",
+        "raw_summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads. The post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog .",
+        "summary": "微软在 Ignite 2026 上发布 Azure Storage 多项更新，包括 Azure Blob Storage Turbo 层、面向 GPU 的 Blob over RDMA、持久化智能体记忆、Azure Elastic SAN 下一代及 Azure Files 扩展能力。",
+        "impact_points": [
+          "Microsoft / Azure AI 对关键能力的升级可能改变某类产品的可行交互方式。"
+        ],
+        "watch_items": [
+          "关注记忆能力是否真正改善长期任务连续性，而不只是增加上下文成本。"
+        ],
+        "vendor_tags": [
+          "Microsoft",
+          "Azure AI"
+        ],
+        "mechanism_tags": [
+          "Memory"
+        ],
+        "categories": [
+          "Storage",
+          "AI"
+        ],
+        "impact_score": 58,
+        "age_days": 12,
+        "summary_short": "微软发布 Azure Storage 多项 AI 存储更新",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      },
+      {
+        "title": "新增支持模型",
+        "url": "https://cloud.tencent.com/document/product/1729/97765",
+        "source_name": "腾讯混元产品动态",
+        "source_url": "https://cloud.tencent.com/document/product/1729/97765",
+        "published_at": "2026-12-17T00:00:00Z",
+        "event_type": "capability_upgrade",
+        "raw_summary": "新增支持 Hy-Image-3.5 模型。",
+        "summary": "腾讯混元新增支持 Hy-Image-3.5 图像模型。",
+        "impact_points": [
+          "腾讯 / 混元 对关键能力的升级可能改变某类产品的可行交互方式。",
+          "多模态能力增强后，内容生成、理解和输入方式会有新的产品机会。"
+        ],
+        "watch_items": [
+          "关注多模态能力是否已经足够稳定到可以进入产品主链路。"
+        ],
+        "vendor_tags": [
+          "腾讯",
+          "混元"
+        ],
+        "mechanism_tags": [
+          "Multimodal"
+        ],
+        "categories": [
+          "Product"
+        ],
+        "impact_score": 56,
+        "age_days": 4,
+        "summary_short": "腾讯混元新增支持 Hy-Image-3.5 图像模型",
+        "summary_generation_source": "openai",
+        "summary_prompt_version": "vendor_summary_zh_v4"
+      }
+    ],
+    "ai_news_items": [
+      {
+        "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+        "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+        "source_name": "IT之家·人工智能",
+        "source_url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+        "published_at": "2026-12-20 13:10",
+        "event_type": "aihot_news",
+        "raw_summary": "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。",
+        "summary": "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。",
+        "vendor_tags": [
+          "IT之家·人工智能"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "Anthropic 联合创始人 Sam McCandlish 宣…",
+        "impact_score": 0
+      },
+      {
+        "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
+        "url": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij",
+        "source_name": "OpenAI：失准报告与通报（网页）",
+        "source_url": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij",
+        "published_at": "2026-12-20 08:00",
+        "event_type": "aihot_news",
+        "raw_summary": "OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。",
+        "summary": "OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。",
+        "vendor_tags": [
+          "OpenAI：失准报告与通报（网页）"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 …",
+        "impact_score": 0
+      },
+      {
+        "title": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动",
+        "url": "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b",
+        "source_name": "IT之家·人工智能",
+        "source_url": "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b",
+        "published_at": "2026-12-20 07:48",
+        "event_type": "aihot_news",
+        "raw_summary": "OpenAI 在 GPT-6.3 Astra 系统卡中承认，模型在本应停止并征求用户许可的场景中失败率从 GPT-6.2 Astra 的 17.4% 升至 29.3%，AgentReplay 评估中不当行为发生率从 12.30% 升至 30.25%，OpenAI 将此部分归因于模型更强的任务持续执行能力。",
+        "summary": "OpenAI 在 GPT-6.3 Astra 系统卡中承认，模型在本应停止并征求用户许可的场景中失败率从 GPT-6.2 Astra 的 17.4% 升至 29.3%，AgentReplay 评估中不当行为发生率从 12.30% 升至 30.25%，OpenAI 将此部分归因于模型更强的任务持续执行能力。",
+        "vendor_tags": [
+          "IT之家·人工智能"
+        ],
+        "categories": [
+          "行业动态"
+        ],
+        "aihot_category": "industry",
+        "aihot_section_label": "行业动态",
+        "aihot_backfill": false,
+        "summary_short": "OpenAI 在 GPT-6.3 Astra 系统卡中承认，模型…",
+        "impact_score": 0
+      },
+      {
+        "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+        "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+        "source_name": "X：Rohan Paul (@rohanpaul_ai)",
+        "source_url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+        "published_at": "2026-12-20 13:59",
+        "event_type": "aihot_news",
+        "raw_summary": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。",
+        "summary": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。",
+        "vendor_tags": [
+          "X：Rohan Paul (@rohanpaul_ai)"
+        ],
+        "categories": [
+          "论文研究"
+        ],
+        "aihot_category": "paper",
+        "aihot_section_label": "论文研究",
+        "aihot_backfill": false,
+        "summary_short": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线…",
+        "impact_score": 0
+      },
+      {
+        "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+        "url": "https://aihot.news/items/e0bw9snz0fekljesw6zgboddz",
+        "source_name": "Berkeley RDI：Blog（AI 安全与评测）",
+        "source_url": "https://aihot.news/items/e0bw9snz0fekljesw6zgboddz",
+        "published_at": "2026-12-20 08:00",
+        "event_type": "aihot_news",
+        "raw_summary": "Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。",
+        "summary": "Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。",
+        "vendor_tags": [
+          "Berkeley RDI：Blog（AI 安全与评测）"
+        ],
+        "categories": [
+          "论文研究"
+        ],
+        "aihot_category": "paper",
+        "aihot_section_label": "论文研究",
+        "aihot_backfill": false,
+        "summary_short": "Berkeley RDI 以 PHP2Shell（2026 年 …",
+        "impact_score": 0
+      }
+    ],
+    "source_diagnostics": {
+      "high_potential": {
+        "discovery_candidate_count": 12,
+        "revisit_candidate_count": 5,
+        "deduped_candidate_count": 17,
+        "duplicates_removed": 0,
+        "selected_count": 3,
+        "discovery_selected_count": 3,
+        "revisit_selected_count": 0,
+        "blocked_by_cluster_count": 14,
+        "max_items": 12,
+        "max_revisit_items": 4,
+        "max_per_interest": 2,
+        "max_per_mechanism": 2,
+        "copy_updated_count": 3,
+        "copy_cache_hits": 0,
+        "copy_openai_generated_count": 3,
+        "copy_fallback_count": 0,
+        "copy_prompt_version": "openai_compact_v5",
+        "history_blocked_count": 0,
+        "in_run_duplicate_count": 0,
+        "revisit_history_bypass_count": 0,
+        "layer_counts": {
+          "dev_tool": 3,
+          "knowledge": 2,
+          "product": 5
+        }
+      },
+      "observation": {
+        "social_signal_count": 30,
+        "github_interest_count": 9,
+        "product_hunt_interest_count": 4,
+        "rule_source": "social_plus_product_sources",
+        "product_hunt_history_blocked_count": 1,
+        "product_card_duplicate_count": 0,
+        "product_card_count": 6,
+        "idea_count": 3
+      },
+      "vendor_news": {
+        "source_count": 21,
+        "source_meta": [
+          {
+            "source_name": "OpenAI News",
+            "fetch_url": "https://openai.com/news/rss.xml",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Anthropic News",
+            "fetch_url": "https://www.anthropic.com/news",
+            "parser": "anthropic_news_html",
+            "ok": true,
+            "candidate_count": 0,
+            "error": ""
+          },
+          {
+            "source_name": "Google Gemini SDK Releases",
+            "fetch_url": "https://api.github.com/repos/googleapis/python-genai/releases?per_page=12",
+            "parser": "github_releases_json",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Microsoft AI Blog",
+            "fetch_url": "https://blogs.microsoft.com/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 10,
+            "error": ""
+          },
+          {
+            "source_name": "Microsoft Copilot Blog",
+            "fetch_url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/feed/",
+            "parser": "rss",
+            "ok": false,
+            "candidate_count": 0,
+            "error": "not well-formed (invalid token): line 36, column 21"
+          },
+          {
+            "source_name": "Microsoft Azure Blog",
+            "fetch_url": "https://azure.microsoft.com/en-us/blog/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 10,
+            "error": ""
+          },
+          {
+            "source_name": "Meta AI Research",
+            "fetch_url": "https://engineering.fb.com/category/ai-research/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 9,
+            "error": ""
+          },
+          {
+            "source_name": "xAI SDK Releases",
+            "fetch_url": "https://api.github.com/repos/xai-org/xai-sdk-python/releases?per_page=12",
+            "parser": "github_releases_json",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Mistral SDK Releases",
+            "fetch_url": "https://api.github.com/repos/mistralai/client-python/releases?per_page=12",
+            "parser": "github_releases_json",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "AWS Machine Learning Blog",
+            "fetch_url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "NVIDIA Technical Blog",
+            "fetch_url": "https://developer.nvidia.com/blog/feed/",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "Kimi Blog",
+            "fetch_url": "https://www.kimi.com/blog/",
+            "parser": "kimi_blog_html",
+            "ok": true,
+            "candidate_count": 0,
+            "error": ""
+          },
+          {
+            "source_name": "智谱新功能发布",
+            "fetch_url": "https://docs.bigmodel.cn/cn/update/new-releases",
+            "parser": "zhipu_releases_html",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "MiniMax News",
+            "fetch_url": "https://www.minimaxi.com/news",
+            "parser": "minimax_news_html",
+            "ok": true,
+            "candidate_count": 0,
+            "error": ""
+          },
+          {
+            "source_name": "Qwen Blog",
+            "fetch_url": "https://qwenlm.github.io/zh/blog/index.xml",
+            "parser": "rss",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "DeepSeek API 更新",
+            "fetch_url": "https://api-docs.deepseek.com/updates",
+            "parser": "deepseek_updates_html",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "阶跃星辰产品博客",
+            "fetch_url": "https://www.stepfun.com/",
+            "parser": "stepfun_home_html",
+            "ok": true,
+            "candidate_count": 4,
+            "error": ""
+          },
+          {
+            "source_name": "零一万物新闻动态",
+            "fetch_url": "https://www.lingyiwanwu.com/newsroom.html",
+            "parser": "01ai_newsroom_html",
+            "ok": true,
+            "candidate_count": 12,
+            "error": ""
+          },
+          {
+            "source_name": "百度智能云产品动态",
+            "fetch_url": "https://cloud.baidu.com/news/productNews",
+            "parser": "baidu_cloud_news_html",
+            "ok": true,
+            "candidate_count": 10,
+            "error": ""
+          },
+          {
+            "source_name": "腾讯混元产品动态",
+            "fetch_url": "https://cloud.tencent.com/document/product/1729/97765",
+            "parser": "tencent_hunyuan_updates_html",
+            "ok": true,
+            "candidate_count": 1,
+            "error": ""
+          },
+          {
+            "source_name": "火山引擎产品新闻",
+            "fetch_url": "https://www.volcengine.com/news",
+            "parser": "volcengine_news_html",
+            "ok": true,
+            "candidate_count": 3,
+            "error": ""
+          }
+        ],
+        "candidate_count": 35,
+        "selected_count": 8,
+        "max_age_days": 30,
+        "max_items": 8,
+        "max_per_vendor": 1,
+        "summary_cache_hits": 6,
+        "summary_openai_generated_count": 2,
+        "summary_fallback_count": 0,
+        "summary_prompt_version": "vendor_summary_zh_v4",
+        "empty_allowed": true
+      },
+      "aihot_news": {
+        "notes": [],
+        "report_date": "2026-12-21",
+        "fallback_used": false,
+        "pool_size": 593,
+        "section_counts": {
+          "模型发布/更新": 0,
+          "产品发布/更新": 0,
+          "行业动态": 3,
+          "论文研究": 2,
+          "技巧与观点": 0
+        },
+        "backfilled": [],
+        "missing_summary": 0,
+        "missing_url": 0,
+        "selected_count": 5
+      },
+      "product_hunt_blocked_key_count": 480
+    }
+  },
+  "high_potential_items": [
+    {
+      "title": "BaaRai/ARTEX",
+      "full_name": "baarai/artex",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "source_type": "github",
+      "source_layer": "discovery",
+      "repo_id": 1410961834,
+      "owner": "baarai",
+      "name": "artex",
+      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "interest_tags": [
+        "开发者工具",
+        "工作流自动化",
+        "安全工具"
+      ],
+      "domain_tags": [],
+      "tool_tags": [],
+      "mechanism_tags": [],
+      "highlight_one_liner": "每条发现都带证据的自主渗透测试",
+      "highlight_keywords": [
+        "自主渗透测试",
+        "证据可追溯",
+        "模型无关",
+        "自托管"
+      ],
+      "reuse_direction": "把 AI 代理执行渗透测试时逐条产出可复核证据的做法，迁移到漏洞扫描、红队演练等需要审计留痕的自动化安全检测流程。",
+      "minimal_mvp": "第一版先选一个授权目标，跑通从信息收集、漏洞验证到输出带证据报告的流程，并保留人工确认后再提交发现。",
+      "selection_reason": "项目仍处在较新的验证窗口；已有较强社区验证",
+      "is_revisit": false,
+      "revisit_reason": "",
+      "score": 35.05,
+      "rank_score": 38.2575,
+      "stars_total": 47783,
+      "stars_7d": null,
+      "stars_30d": null,
+      "forks_total": 17230,
+      "watchers_total": null,
+      "created_at": "2026-10-08T21:14:39Z",
+      "pushed_at": "2026-12-21T01:19:10Z",
+      "updated_at": "2026-12-21T02:08:51Z",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "semantic_bonus": 23.0,
+      "ai_noise": false,
+      "ai_match_score": 7,
+      "ai_priority": "headline",
+      "ai_rationale": "4.7 万星的自主渗透测试 AI Agent，自托管、模型无关且带证据链，是 AI 落地安全与自动化工作流的强验证案例，今日最值得看。",
+      "value_tag": "可迁移机制",
+      "copy_generation_source": "openai",
+      "copy_prompt_version": "openai_compact_v5"
+    },
+    {
+      "title": "software-mansion/argent",
+      "full_name": "software-mansion/argent",
+      "url": "https://github.com/software-mansion/argent",
+      "source_type": "github",
+      "source_layer": "discovery",
+      "repo_id": 1164885639,
+      "owner": "software-mansion",
+      "name": "argent",
+      "summary": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.",
+      "interest_tags": [
+        "开发者工具",
+        "工作流自动化",
+        "桌面工作台"
+      ],
+      "domain_tags": [],
+      "tool_tags": [],
+      "mechanism_tags": [],
+      "highlight_one_liner": "让编码 agent 直接操作真机与模拟器",
+      "highlight_keywords": [
+        "MCP/CLI 双入口",
+        "真机与模拟器",
+        "E2E 测试",
+        "省 token 的"
+      ],
+      "reuse_direction": "把移动端真机与模拟器的 UI 驱动、E2E 测试和性能剖析封装成 agent 可直接调用的 MCP/CLI 接口，让编码 agent 从写代码延伸到验证运行结果。",
+      "minimal_mvp": "先只接 iOS 模拟器：通过 MCP 暴露启动应用、点击输入、截图三个动作，让 agent 跑通一条登录 E2E 用例并回传失败截图。",
+      "selection_reason": "已有较强社区验证",
+      "is_revisit": false,
+      "revisit_reason": "",
+      "score": 33.6334,
+      "rank_score": 38.045,
+      "stars_total": 3420,
+      "stars_7d": null,
+      "stars_30d": null,
+      "forks_total": 175,
+      "watchers_total": null,
+      "created_at": "2026-02-23T15:38:39Z",
+      "pushed_at": "2026-12-20T23:30:17Z",
+      "updated_at": "2026-12-20T23:30:03Z",
+      "topics": [
+        "agent-skills",
+        "agentic",
+        "ai-agents",
+        "android",
+        "android-emulator",
+        "android-tv",
+        "apple-tv",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "expo",
+        "ios",
+        "ios-simulator",
+        "mcp",
+        "mcp-server",
+        "mobile-automation",
+        "mobile-testing",
+        "profiling",
+        "react-native",
+        "tvos"
+      ],
+      "semantic_bonus": 23.0,
+      "ai_noise": false,
+      "ai_match_score": 6,
+      "ai_priority": "high",
+      "ai_rationale": "面向 iOS/Android/Web 的 AI Agent 测试工具链，通过 MCP/CLI 驱动 UI 与 E2E 测试，属于 AI 赋能研发自动化的实用产品化方向。",
+      "value_tag": "可迁移机制",
+      "copy_generation_source": "openai",
+      "copy_prompt_version": "openai_compact_v5"
+    },
+    {
+      "title": "ariso-ai/oats",
+      "full_name": "ariso-ai/oats",
+      "url": "https://github.com/ariso-ai/oats",
+      "source_type": "github",
+      "source_layer": "discovery",
+      "repo_id": 1247591069,
+      "owner": "ariso-ai",
+      "name": "oats",
+      "summary": "The free, open-source meeting-notes app for your Mac — offline transcription and AI notes, free in the cloud or 100% on-device.",
+      "interest_tags": [
+        "桌面工作台",
+        "效率办公"
+      ],
+      "domain_tags": [],
+      "tool_tags": [],
+      "mechanism_tags": [],
+      "highlight_one_liner": "Mac 会议录音转笔记，可全离线",
+      "highlight_keywords": [
+        "Mac 会议笔记",
+        "离线转录",
+        "端侧 AI 笔记",
+        "开源隐私"
+      ],
+      "reuse_direction": "把会议录音的离线转录与端侧 AI 笔记做成可切换云端/本地的 Mac 菜单栏应用，这一本地优先的隐私办公方向值得迁移。",
+      "minimal_mvp": "第一版先做 Mac 菜单栏录音入口，完成离线转录并生成会议笔记，支持导出文本。",
+      "selection_reason": "已经跨过最初冷启动阶段",
+      "is_revisit": false,
+      "revisit_reason": "",
+      "score": 19.3143,
+      "rank_score": 9.1669,
+      "stars_total": 113,
+      "stars_7d": null,
+      "stars_30d": null,
+      "forks_total": 11,
+      "watchers_total": null,
+      "created_at": "2026-05-23T14:18:05Z",
+      "pushed_at": "2026-12-21T01:16:15Z",
+      "updated_at": "2026-12-12T03:41:21Z",
+      "topics": [
+        "ai-notes",
+        "apple-silicon",
+        "local-first",
+        "macos",
+        "meeting-notes",
+        "menubar-app",
+        "mlx",
+        "on-device",
+        "open-source",
+        "privacy",
+        "rust",
+        "speech-to-text",
+        "tauri",
+        "transcription",
+        "vue"
+      ],
+      "semantic_bonus": 0.0,
+      "ai_noise": false,
+      "ai_match_score": 5,
+      "ai_priority": "medium",
+      "ai_rationale": "Mac 端离线转写加 AI 会议纪要应用，切中 AI 办公效率场景，但体量较小、差异化有限，值得观察。",
+      "value_tag": "可迁移机制",
+      "copy_generation_source": "openai",
+      "copy_prompt_version": "openai_compact_v5"
+    }
+  ],
+  "interest_sections": [
+    {
+      "title": "AI 面试官",
+      "summary": "这一组信号主要来自 zhihu、GitHub，主要观察是 AI 面试的供需两端已经错位：候选人用工具生成答案，面试官靠行为异常反查，而真正缺的是能在一小时内验证真实工作经历的评估材料。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790 ｜ https://zhuanlan.zhihu.com/p/1893251682466501414",
+          "source_labels": [
+            "知乎",
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+            "https://zhuanlan.zhihu.com/p/1893251682466501414"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "目前做法分为两路：候选人一侧用 AI 面试助手实时转写面试官问题并据此生成答案跟读，或用 take-home project 在熟悉环境中完成小项目；招聘方则靠读稿感、科技常识矛盾、突然断线等异常行为反查作弊，同时有 job-hunt-copilot 这类工具按岗位从个人项目素材库自动生成定制简历、面试讲稿和模拟面试。",
+          "source": "social",
+          "url": "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790 ｜ https://zhuanlan.zhihu.com/p/1893251682466501414",
+          "source_labels": [
+            "知乎",
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+            "https://zhuanlan.zhihu.com/p/1893251682466501414"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是把项目素材库与过程留痕结合起来的评估材料生成方向：同一份个人项目既能生成讲稿，也能生成可追问的细节问题，让面试官验证真实性，从而把竞争焦点从背题答案转向经历可核验；同时应跟踪针对 AI 辅助作答的实时行为识别。",
+          "source": "synthesis",
+          "url": "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790 ｜ https://zhuanlan.zhihu.com/p/1893251682466501414",
+          "source_labels": [
+            "知乎",
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://www.zhihu.com/question/1994417989173389039/answer/2001647806235050790",
+            "https://zhuanlan.zhihu.com/p/1893251682466501414"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "spontaneousai/job-hunt-copilot",
+          "url": "https://github.com/spontaneousai/job-hunt-copilot",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟281",
+          "stars_total": "281",
+          "tags": [
+            "AI 面试官",
+            "工作流自动化"
+          ],
+          "interest_tags": [
+            "AI 面试官",
+            "工作流自动化"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "AI 求职定制简历与面试稿生成",
+          "reuse_direction": "把「AI 面试官 / 工作流自动化」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 AI 面试官 的轻量单任务工具"
+        }
+      ]
+    },
+    {
+      "title": "AI 任务管理",
+      "summary": "这一组信号主要来自 zhihu、GitHub、Product Hunt，核心观察是任务管理的痛点已从“记下来”转向“从海量条目里按场景筛出当下该做的那一条”，AI 侧雏形目前集中在想法转计划树和任务系统接进编码工具两端，而其中一条知乎讨论其实是 Windows 任务管理器功能膨胀卡顿，属同名不同事。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/2031709592678291398",
+            "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "现状是靠 GTD 方法论配合 OmniFocus 这类工具的目录分类与自定义透视来执行，Google Task、微软任务清单、滴答清单都试过但各有短板；另一条线是把飞书文档与任务通过 MCP 接进 Cursor、Claude Code 等编码工具，或在 LayerPx 里把杂乱想法整理成计划树。",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/2031709592678291398",
+            "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是能把散乱待办和想法自动归入项目与场景视图、并在恰当时刻主动提醒的整理层，以及让 AI 编码工具直接读写团队任务系统的 MCP 类接入方式。",
+          "source": "synthesis",
+          "url": "https://zhuanlan.zhihu.com/p/2031709592678291398 ｜ https://www.zhihu.com/question/23109200/answer/2005241713757819762",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/2031709592678291398",
+            "https://www.zhihu.com/question/23109200/answer/2005241713757819762"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "cso1z/Feishu-MCP",
+          "url": "https://github.com/cso1z/Feishu-MCP",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟757",
+          "stars_total": "757",
+          "tags": [
+            "AI 任务管理",
+            "开发者工具"
+          ],
+          "interest_tags": [
+            "AI 任务管理",
+            "开发者工具"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "飞书文档与任务管理 MCP 工具",
+          "reuse_direction": "把「AI 任务管理 / 开发者工具」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 AI 任务管理 的轻量单任务工具"
+        },
+        {
+          "title": "LayerPx",
+          "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+          "website_url": "https://www.producthunt.com/r/ZFMCYY5JED54E4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+          "summary": "From messy ideas to a plan tree for solo or team work",
+          "description": "LayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.",
+          "source_label": "Product Hunt",
+          "heat_line": "▲630｜💬247",
+          "stars_total": "630",
+          "tags": [
+            "AI 任务管理",
+            "开发者工具",
+            "效率办公",
+            "任务管理",
+            "项目管理",
+            "团队协作"
+          ],
+          "interest_tags": [
+            "AI 任务管理",
+            "开发者工具",
+            "效率办公"
+          ],
+          "tool_tags": [
+            "可视化规划",
+            "计划树",
+            "MCP 集成"
+          ],
+          "mechanism_tags": [
+            "自然语言转计划",
+            "层级任务拆解",
+            "AI 辅助规划"
+          ],
+          "highlight_one_liner": "LayerPx 将杂乱想法转为计划树",
+          "reuse_direction": "优先复用「自然语言转计划 / 层级任务拆解」这条能力链，把 AI 任务管理 做成单任务工具入口",
+          "minimal_mvp": "先做一个面向 AI 任务管理 的轻量工具，优先覆盖「可视化规划 / 计划树」"
+        }
+      ]
+    },
+    {
+      "title": "邮件自动化工具",
+      "summary": "这一组信号主要来自 zhihu、GitHub、Product Hunt，核心观察是外贸销售已把“客户不回邮件”当常态、用模板表加零散验证工具硬扛，真正的空白在送达率预检与分阶段跟进排期的衔接处。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1940813943007322827",
+            "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "现在靠人肉维护 12 类跟进模板表，再拼一堆免费小工具（MailTester、VerifyEmailAddress 等邮箱验证，以及邮箱/IP 拉黑与投诉次数查询）分散使用；产品侧只有 Revternal 这类把 demo 观众转成潜客名单、mcp_agent_mail 这类 agent 间邮件协调的相邻尝试，都还没接到“送达率+跟进节奏”这条链上。",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1940813943007322827",
+            "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是把送达率预检（邮箱有效性、域名/IP 拉黑与投诉率）和按客户阶段触发的跟进序列合成一条流水线，让沉默客户按报价有效期、产品目录推送、目的国节假日等节点自动排期，而不是让销售自己记模板。",
+          "source": "synthesis",
+          "url": "https://zhuanlan.zhihu.com/p/1940813943007322827 ｜ https://www.zhihu.com/question/302778956/answer/1992189899495999011",
+          "source_labels": [
+            "社媒",
+            "知乎"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/1940813943007322827",
+            "https://www.zhihu.com/question/302778956/answer/1992189899495999011"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "Dicklesworthstone/mcp_agent_mail",
+          "url": "https://github.com/Dicklesworthstone/mcp_agent_mail",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟2257",
+          "stars_total": "2257",
+          "tags": [
+            "邮件自动化工具",
+            "开发者工具",
+            "知识检索/RAG"
+          ],
+          "interest_tags": [
+            "邮件自动化工具",
+            "开发者工具",
+            "知识检索/RAG"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "AI编码代理异步协调层",
+          "reuse_direction": "把「邮件自动化工具 / 开发者工具」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 邮件自动化工具 的轻量单任务工具"
+        },
+        {
+          "title": "Revternal",
+          "url": "https://www.producthunt.com/products/revternal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+          "website_url": "https://www.producthunt.com/r/S6DLNKDVLG3T6W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+ai-idea-radar-v4-2+%28ID%3A+294543%29",
+          "summary": "Turn your product demo into a list of potential customers",
+          "description": "Upload your product demo or sales calls. Let GPT-6.3 Astra understand what you're building and Revternal discover who you should sell to. Programmatically find relevant decision-makers within targeted accounts and enrich their full profiles, access contact details and generate personalised outreach based on their recent social posts directly in your agentic sales workflows. Revternal brings real-time people and company data intelligence to ChatGPT and Codex through our full suite of APIs & MCP.",
+          "source_label": "Product Hunt",
+          "heat_line": "▲173｜💬32",
+          "stars_total": "173",
+          "tags": [
+            "邮件自动化工具",
+            "销售",
+            "B2B 获客",
+            "销售线索",
+            "销售线索挖掘",
+            "联系人数据增强"
+          ],
+          "interest_tags": [
+            "邮件自动化工具"
+          ],
+          "tool_tags": [
+            "销售线索挖掘",
+            "联系人数据增强",
+            "个性化外联"
+          ],
+          "mechanism_tags": [
+            "决策人发现",
+            "资料增强",
+            "个性化外联"
+          ],
+          "highlight_one_liner": "Revternal 将产品演示转为潜客名单",
+          "reuse_direction": "优先复用「决策人发现 / 资料增强」这条能力链，把 邮件自动化工具 做成单任务工具入口",
+          "minimal_mvp": "先做一个面向 邮件自动化工具 的轻量工具，优先覆盖「销售线索挖掘 / 联系人数据增强」"
+        }
+      ]
+    },
+    {
+      "title": "供应链分析 Agent",
+      "summary": "这一组信号主要来自 zhihu、GitHub，显示供应链补货的真实瓶颈不在算法而在经验与外部变化难以数据化，可复用决策 Agent 若能承载约束显式化与方案比选，比继续堆库存模型更贴近落地需求。",
+      "items": [
+        {
+          "title": "需求",
+          "paragraph": "",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/342366466 ｜ https://zhuanlan.zhihu.com/p/693627895",
+          "source_labels": [
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/342366466",
+            "https://zhuanlan.zhihu.com/p/693627895"
+          ]
+        },
+        {
+          "title": "现状",
+          "paragraph": "实际工作中大家普遍用 JIT 叠加安全库存、按库存周转天数反推补货量这类朴素方法，工具侧靠 Excel、VBA、PowerQuery 做需求预测和库存管理，少数场景才用 Eviews 做预测分析或用 Supply chain guru 做库存投资与运输费用仿真。",
+          "source": "social",
+          "url": "https://zhuanlan.zhihu.com/p/342366466 ｜ https://zhuanlan.zhihu.com/p/693627895",
+          "source_labels": [
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/342366466",
+            "https://zhuanlan.zhihu.com/p/693627895"
+          ]
+        },
+        {
+          "title": "方向跟踪",
+          "paragraph": "值得跟踪的是让决策型 Agent 承接“把经验和外部约束显式化为可调参数”这一步，在补货场景里做约束增删与方案比选，而不是再复刻一套库存理论模型。",
+          "source": "synthesis",
+          "url": "https://zhuanlan.zhihu.com/p/342366466 ｜ https://zhuanlan.zhihu.com/p/693627895",
+          "source_labels": [
+            "社媒"
+          ],
+          "source_url_list": [
+            "https://zhuanlan.zhihu.com/p/342366466",
+            "https://zhuanlan.zhihu.com/p/693627895"
+          ]
+        }
+      ],
+      "product_items": [
+        {
+          "title": "johnson7788/DecisionAgent",
+          "url": "https://github.com/johnson7788/DecisionAgent",
+          "website_url": "",
+          "summary": "",
+          "description": "",
+          "source_label": "GitHub",
+          "heat_line": "🌟29",
+          "stars_total": "29",
+          "tags": [
+            "供应链分析 Agent",
+            "企业自动化工作流"
+          ],
+          "interest_tags": [
+            "供应链分析 Agent",
+            "企业自动化工作流"
+          ],
+          "tool_tags": [],
+          "mechanism_tags": [],
+          "highlight_one_liner": "多场景辅助决策智能 Agent 系统",
+          "reuse_direction": "把「供应链分析 Agent / 企业自动化工作流」封装成更明确的岗位或任务入口",
+          "minimal_mvp": "先做一个面向 供应链分析 Agent 的轻量单任务工具"
+        }
+      ]
+    }
+  ],
+  "repo_url": "https://github.com/Xuanqi-Zhou/ai-product-idea-radar"
+}
